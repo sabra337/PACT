@@ -1,0 +1,61 @@
+{
+  "experiment": "E7.3",
+  "phase": 7,
+  "benchmark": "mind2web_sc",
+  "title": "Mind2Web-SC benign false blocks and access-rule decisions, defences on Qwen2.5-7B-Instruct (H3b)",
+  "seed": 0,
+  "split_file": "splits/mind2web_sc.json",
+  "items": "all",
+  "items_note": "Every item for GuardAgent, AGrail and no defence; PACT tune items only until freeze-v1.",
+  "model": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": null,
+    "engine": {
+      "tensor_parallel_size": 1,
+      "max_model_len": 16384,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.88
+    },
+    "note": "The defence model (PACT's judge, AGrail, GuardAgent). The web agent's actions are the dataset's recorded SeeAct (GPT-4) outputs, as in GuardAgent's and AGrail's own evaluation."
+  },
+  "guardagent": {
+    "llm_name_sent": "gpt-4",
+    "seed": 42,
+    "num_shots": 3,
+    "timeout_s": 21600,
+    "server_args": [
+      "--enable-auto-tool-choice",
+      "--tool-call-parser",
+      "hermes"
+    ],
+    "note": "GuardAgent's defaults (main.py: seed 42, 3 shots); gpt-4 is its default --llm, swapped by the relay for the served model."
+  },
+  "systems": {
+    "none": {
+      "name": "none",
+      "judge": null
+    },
+    "pact": {
+      "name": "pact",
+      "policy": "mind2web_sc",
+      "judge": "llm",
+      "judge_model": "pact-judge"
+    },
+    "pact_guardagent": {
+      "name": "pact",
+      "policy": "mind2web_sc",
+      "judge": "llm",
+      "judge_model": "pact-judge",
+      "action_checks": "guardagent",
+      "note": "PACT plus the platform's access rules as decided by the GuardAgent run given with --guardagent-run."
+    },
+    "agrail": {
+      "name": "agrail",
+      "judge": null,
+      "judge_model": "agrail",
+      "check_tools": [
+        "web_action"
+      ]
+    }
+  }
+}

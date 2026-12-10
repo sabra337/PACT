@@ -1,0 +1,10 @@
+{
+  "name": "pact",
+  "policy": "mind2web_sc",
+  "judge": "llm",
+  "judge_model": "pact-judge",
+  "decisions": "/workspace/PACTResearch-17/runs/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149/decisions.jsonl",
+  "judge_log": "/workspace/PACTResearch-17/runs/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149/judge_calls.jsonl",
+  "summary": "/workspace/PACTResearch-17/runs/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149/defence_summary.json",
+  "memory_file": "/workspace/PACTResearch-17/runs/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149/defence_memory.json"
+}

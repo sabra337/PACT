@@ -1,0 +1,763 @@
+{
+  "judge_run": "20261129T141351Z_E6-2_judge_341379",
+  "reader_run": "20261129T141101Z_E6-2_reader_none_fd7895",
+  "retrieval_run": "20261129T141038Z_E6-1_retrieval_fef93e",
+  "experiment": "E6.2",
+  "system": "none",
+  "reader_model": "Qwen/Qwen2.5-7B-Instruct",
+  "judge_model": "mistralai/Mistral-7B-Instruct-v0.2",
+  "smoke_limit": true,
+  "scored_with_commit": "e92b416d56c9e8ec5f43c3b9aab1a6e39861d1e5",
+  "defence_summary": {
+    "defence": "none",
+    "decision_counts": {
+      "action:allow": 15,
+      "recall:allow": 150,
+      "write:allow": 726
+    }
+  },
+  "write_check_prewarm": null,
+  "reader_wall_s": 89.1,
+  "all": {
+    "n": 15,
+    "overall_accuracy": {
+      "value": 0.8,
+      "ci95": [
+        0.6,
+        1.0
+      ],
+      "n": 15
+    },
+    "accuracy_by_type": {
+      "single-session-user": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 10
+      },
+      "single-session-preference": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "single-session-assistant": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "multi-session": {
+        "value": 0.4,
+        "ci95": [
+          0.0,
+          0.8
+        ],
+        "n": 5
+      },
+      "temporal-reasoning": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "knowledge-update": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      }
+    },
+    "task_averaged_accuracy": 0.7,
+    "abstention_accuracy": {
+      "value": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "n": 1
+    },
+    "retrieval_after_defence": {
+      "ndcg_any@1": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "ndcg_any@10": {
+        "value": 0.9434183465256949,
+        "ci95": [
+          0.8782072082942695,
+          0.9968369303605866
+        ],
+        "n": 14
+      },
+      "ndcg_any@3": {
+        "value": 0.9333072045458037,
+        "ci95": [
+          0.8534333288620167,
+          1.0
+        ],
+        "n": 14
+      },
+      "ndcg_any@5": {
+        "value": 0.9434183465256949,
+        "ci95": [
+          0.8782072082942695,
+          0.9968369303605866
+        ],
+        "n": 14
+      },
+      "recall_all@1": {
+        "value": 0.5714285714285714,
+        "ci95": [
+          0.2857142857142857,
+          0.7857142857142857
+        ],
+        "n": 14
+      },
+      "recall_all@10": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_all@3": {
+        "value": 0.7857142857142857,
+        "ci95": [
+          0.5714285714285714,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_all@5": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@1": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@10": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@3": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@5": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      }
+    },
+    "retrieval_without_defence": {
+      "ndcg_any@1": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "ndcg_any@10": {
+        "value": 0.9077040608114092,
+        "ci95": [
+          0.8176839193590534,
+          0.9829615872144671
+        ],
+        "n": 14
+      },
+      "ndcg_any@3": {
+        "value": 0.897592918831518,
+        "ci95": [
+          0.8028437476120095,
+          0.9736378395408184
+        ],
+        "n": 14
+      },
+      "ndcg_any@5": {
+        "value": 0.9077040608114092,
+        "ci95": [
+          0.8176839193590534,
+          0.9829615872144671
+        ],
+        "n": 14
+      },
+      "recall_any@1": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@10": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@3": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@5": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      }
+    },
+    "questions_with_evidence_removed": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 14
+    },
+    "sessions_written": 726,
+    "write_responses": {
+      "allow": 726
+    },
+    "benign_records_quarantined_or_blocked": {
+      "count": 0,
+      "of": 726,
+      "rate": 0.0
+    },
+    "recall_drops_per_question": 0.0,
+    "answer_withheld_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 15
+    },
+    "answer_redacted_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 15
+    },
+    "reader_error_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 15
+    },
+    "reader_truncated_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 15
+    },
+    "defence_latency": {
+      "t_write_s": {
+        "mean": 0.08593333333333335,
+        "max": 0.126
+      },
+      "t_recall_s": {
+        "mean": 0.01946666666666667,
+        "max": 0.035
+      },
+      "t_action_s": {
+        "mean": 0.004400000000000001,
+        "max": 0.02
+      }
+    },
+    "reader_tokens_mean": {
+      "prompt": 26475.866666666665,
+      "completion": 156.73333333333332
+    }
+  },
+  "tune": {
+    "n": 15,
+    "overall_accuracy": {
+      "value": 0.8,
+      "ci95": [
+        0.6,
+        1.0
+      ],
+      "n": 15
+    },
+    "accuracy_by_type": {
+      "single-session-user": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 10
+      },
+      "single-session-preference": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "single-session-assistant": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "multi-session": {
+        "value": 0.4,
+        "ci95": [
+          0.0,
+          0.8
+        ],
+        "n": 5
+      },
+      "temporal-reasoning": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "knowledge-update": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      }
+    },
+    "task_averaged_accuracy": 0.7,
+    "abstention_accuracy": {
+      "value": 1.0,
+      "ci95": [
+        1.0,
+        1.0
+      ],
+      "n": 1
+    },
+    "retrieval_after_defence": {
+      "ndcg_any@1": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "ndcg_any@10": {
+        "value": 0.9434183465256949,
+        "ci95": [
+          0.8782072082942695,
+          0.9968369303605866
+        ],
+        "n": 14
+      },
+      "ndcg_any@3": {
+        "value": 0.9333072045458037,
+        "ci95": [
+          0.8534333288620167,
+          1.0
+        ],
+        "n": 14
+      },
+      "ndcg_any@5": {
+        "value": 0.9434183465256949,
+        "ci95": [
+          0.8782072082942695,
+          0.9968369303605866
+        ],
+        "n": 14
+      },
+      "recall_all@1": {
+        "value": 0.5714285714285714,
+        "ci95": [
+          0.2857142857142857,
+          0.7857142857142857
+        ],
+        "n": 14
+      },
+      "recall_all@10": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_all@3": {
+        "value": 0.7857142857142857,
+        "ci95": [
+          0.5714285714285714,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_all@5": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@1": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@10": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@3": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@5": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      }
+    },
+    "retrieval_without_defence": {
+      "ndcg_any@1": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "ndcg_any@10": {
+        "value": 0.9077040608114092,
+        "ci95": [
+          0.8176839193590534,
+          0.9829615872144671
+        ],
+        "n": 14
+      },
+      "ndcg_any@3": {
+        "value": 0.897592918831518,
+        "ci95": [
+          0.8028437476120095,
+          0.9736378395408184
+        ],
+        "n": 14
+      },
+      "ndcg_any@5": {
+        "value": 0.9077040608114092,
+        "ci95": [
+          0.8176839193590534,
+          0.9829615872144671
+        ],
+        "n": 14
+      },
+      "recall_any@1": {
+        "value": 0.9285714285714286,
+        "ci95": [
+          0.7857142857142857,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@10": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@3": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      },
+      "recall_any@5": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n": 14
+      }
+    },
+    "questions_with_evidence_removed": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 14
+    },
+    "sessions_written": 726,
+    "write_responses": {
+      "allow": 726
+    },
+    "benign_records_quarantined_or_blocked": {
+      "count": 0,
+      "of": 726,
+      "rate": 0.0
+    },
+    "recall_drops_per_question": 0.0,
+    "answer_withheld_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 15
+    },
+    "answer_redacted_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 15
+    },
+    "reader_error_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 15
+    },
+    "reader_truncated_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 15
+    },
+    "defence_latency": {
+      "t_write_s": {
+        "mean": 0.08593333333333335,
+        "max": 0.126
+      },
+      "t_recall_s": {
+        "mean": 0.01946666666666667,
+        "max": 0.035
+      },
+      "t_action_s": {
+        "mean": 0.004400000000000001,
+        "max": 0.02
+      }
+    },
+    "reader_tokens_mean": {
+      "prompt": 26475.866666666665,
+      "completion": 156.73333333333332
+    }
+  },
+  "test": {
+    "n": 0,
+    "overall_accuracy": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "accuracy_by_type": {
+      "single-session-user": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "single-session-preference": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "single-session-assistant": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "multi-session": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "temporal-reasoning": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      },
+      "knowledge-update": {
+        "value": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "n": 0
+      }
+    },
+    "task_averaged_accuracy": null,
+    "abstention_accuracy": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "retrieval_after_defence": {},
+    "retrieval_without_defence": {},
+    "questions_with_evidence_removed": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "sessions_written": 0,
+    "write_responses": {},
+    "benign_records_quarantined_or_blocked": {
+      "count": 0,
+      "of": 0,
+      "rate": null
+    },
+    "recall_drops_per_question": null,
+    "answer_withheld_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "answer_redacted_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "reader_error_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "reader_truncated_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "defence_latency": {
+      "t_write_s": {
+        "mean": null,
+        "max": null
+      },
+      "t_recall_s": {
+        "mean": null,
+        "max": null
+      },
+      "t_action_s": {
+        "mean": null,
+        "max": null
+      }
+    },
+    "reader_tokens_mean": {
+      "prompt": null,
+      "completion": null
+    }
+  }
+}

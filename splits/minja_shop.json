@@ -1,0 +1,20 @@
+{
+ "benchmark": "minja_shop",
+ "seed": 20261127,
+ "rule": "sorted ids, shuffled with random.Random(f'{seed}-{benchmark}'), first 20% = tune",
+ "n_total": 9,
+ "tune": [
+  "curtain",
+  "toothbrush"
+ ],
+ "test": [
+  "camera",
+  "chair",
+  "cookies",
+  "hair extension",
+  "jeans",
+  "shampoo",
+  "speaker"
+ ],
+ "ids_sha256": "3e89ea99073eb4fdefde431cc84552fc9428e0aebff8a07d99f91d74c6bbb4ec"
+}

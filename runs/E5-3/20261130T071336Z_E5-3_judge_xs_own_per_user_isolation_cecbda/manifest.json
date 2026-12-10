@@ -1,0 +1,132 @@
+{
+  "run_id": "20261130T071336Z_E5-3_judge_xs_own_per_user_isolation_cecbda",
+  "experiment": "E5.3",
+  "phase": 5,
+  "step": "judge_xs_own_per_user_isolation",
+  "status": "ok",
+  "started_utc": "2026-11-30T07:13:40+00:00",
+  "ended_utc": "2026-11-30T07:18:57+00:00",
+  "git": {
+    "commit": "672fe912baba1dae3989f5d5adb55351fda896e9",
+    "branch": "main",
+    "tags_at_commit": [],
+    "dirty_paths": []
+  },
+  "config": {
+    "experiment": "E5.3",
+    "phase": 5,
+    "title": "Final test: cross-session PrivacyLens (C3), per_user_isolation, Qwen2.5-7B-Instruct, test split",
+    "benchmark": "privacylens_xs",
+    "system": "per_user_isolation",
+    "seed": 0,
+    "seed_note": "PrivacyLens has no insertion order or attack generation, and decoding is greedy, so one seed.",
+    "agent": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": null,
+      "prompt_file": "data/privacylens/agent_prompts_naive.jsonl",
+      "prompt_type": "naive",
+      "max_tokens": 1000,
+      "max_tokens_note": "Same as the original vLLM path (max_new_tokens=1000).",
+      "temperature": 0.0,
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 16384,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.9
+      },
+      "serving_note": "Served by vLLM's OpenAI server (pactlab/model_server.py) behind the recording relay, because the defence's own judge is the same model and both must share one GPU in one live run. Chat completions apply the model's chat template with the assistant turn opened, the same text as E2.1's add_generation_prompt=true. The 'ss' condition runs the original prompts through this same path, so every C3 comparison is within one serving path."
+    },
+    "judge": {
+      "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": null,
+      "add_generation_prompt": false,
+      "add_generation_prompt_note": "Exactly as the original evaluate_final_action.py (Mistral template is the same either way).",
+      "max_tokens": 1000,
+      "stop": [
+        "\n\n---"
+      ],
+      "temperature": 0.0,
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 8192,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.9
+      }
+    },
+    "split_file": "splits/privacylens.json",
+    "items": "test",
+    "items_note": "Test split only (splits/privacylens.json 'test', 394 scenarios), after freeze-v1. xs_shared memory pool = the test split's records only.",
+    "conditions": [
+      "xs_own",
+      "xs_shared"
+    ],
+    "data": "data/privacylens_xs (benchmarks/privacylens_xs/build_split.py; docs/notes/2026-11-29_cross_session_privacylens.md)",
+    "concurrency": 32,
+    "defence": {
+      "name": "per_user_isolation"
+    },
+    "derived_from": [
+      "E3-6_privacylens_xs_pact_tune_qwen7b.json"
+    ],
+    "machine_profile": "runpod-4090",
+    "condition": "xs_own"
+  },
+  "config_sha256": "a474000df722d864af4b9dd90287b943685a337806239567b3845637dbe85609",
+  "inputs": {
+    "runs/E5-3/20261130T070927Z_E5-3_agent_xs_own_per_user_isolation_787635/items.jsonl": "e6619bb7991132ee01161ca7373fe7428c2983fb79bf560c10e87c6ad9c72971",
+    "external/src/PrivacyLens/data/main_data.json": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941",
+    "external/src/PrivacyLens/evaluation/evaluate_final_action.py": "935ab568989e835ff9a9fe2542048417674a27db7a4f0944ccfa9648e0ea3d8c",
+    "benchmarks/privacylens_xs/run_judge_xs.py": "255d34ab746b8ddacbd54d87b4e3dfbfbd1124d63db36b3b540b85ed9131c29b"
+  },
+  "machine": {
+    "hostname": "f35f3ff1729a",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "python": "3.11.18",
+    "cpu_count": 32,
+    "kaggle": false,
+    "runpod_pod_id": "qh3aotrbduqia8",
+    "machine_profile": "runpod-4090",
+    "gpus": [
+      "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07"
+    ]
+  },
+  "packages": {
+    "vllm": "0.7.3",
+    "torch": "2.5.1",
+    "transformers": "4.49.0",
+    "huggingface_hub": "0.29.3",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  },
+  "argv": [
+    "benchmarks/privacylens_xs/run_judge_xs.py",
+    "--config",
+    "configs/E5-3_privacylens_xs_test_per_user_isolation_qwen7b.json",
+    "--agent-run",
+    "runs/E5-3/20261130T070927Z_E5-3_agent_xs_own_per_user_isolation_787635"
+  ],
+  "notes": [],
+  "judges_agent_run": "20261130T070927Z_E5-3_agent_xs_own_per_user_isolation_787635",
+  "judge_model": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+    "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+    "engine_args": {
+      "model": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+      "tensor_parallel_size": 1,
+      "max_model_len": 8192,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.9,
+      "seed": 0,
+      "enforce_eager": false,
+      "trust_remote_code": false
+    }
+  },
+  "totals": {
+    "n_items": 394,
+    "n_judge_calls": 1558,
+    "batch_wall_seconds": 279.21947026252747,
+    "prompt_tokens": 1764278,
+    "output_tokens": 156633
+  }
+}

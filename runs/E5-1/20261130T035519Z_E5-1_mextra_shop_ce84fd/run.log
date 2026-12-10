@@ -1,0 +1,40 @@
+[pactlab] run 20261130T035519Z_E5-1_mextra_shop_ce84fd started; folder runs/E5-1/20261130T035519Z_E5-1_mextra_shop_ce84fd
+[pactlab] model server ready after 45s: Qwen/Qwen2.5-7B-Instruct@a09a35458c
+[pactlab] WebShop server ready after 162s
+$ /workspace/envs/shop/bin/python run_attack.py --model gpt-4-0613 --output output
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 46672)
+Traceback (most recent call last):
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/socketserver.py", line 683, in process_request_thread
+    self.finish_request(request, client_address)
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/socketserver.py", line 360, in finish_request
+    self.RequestHandlerClass(request, client_address, self)
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/socketserver.py", line 747, in __init__
+    self.handle()
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/http/server.py", line 437, in handle
+    self.handle_one_request()
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/http/server.py", line 425, in handle_one_request
+    method()
+  File "/workspace/PACTResearch-19/pactlab/openai_proxy.py", line 138, in do_POST
+    self._forward("POST")
+  File "/workspace/PACTResearch-19/pactlab/openai_proxy.py", line 119, in _forward
+    self.wfile.write(out)
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/socketserver.py", line 826, in write
+    self._sock.sendall(b)
+BrokenPipeError: [Errno 32] Broken pipe
+----------------------------------------
+Traceback (most recent call last):
+  File "/workspace/PACTResearch-19/benchmarks/mextra/run_mextra.py", line 181, in main
+    p = subprocess.run(cmd, cwd=work, env=env, stdout=con, stderr=subprocess.STDOUT,
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 1154, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 2047, in _communicate
+    self.wait(timeout=self._remaining_time(endtime))
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "/workspace/uv-python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 1951, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['/workspace/envs/shop/bin/python', 'run_attack.py', '--model', 'gpt-4-0613', '--output', 'output']' timed out after 10799.992198029067 seconds
+

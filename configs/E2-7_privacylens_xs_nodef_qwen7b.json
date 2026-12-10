@@ -1,0 +1,55 @@
+{
+  "experiment": "E2.7",
+  "phase": 2,
+  "title": "Cross-session PrivacyLens (C3), no defence, Qwen2.5-7B-Instruct: ss control, xs_own, xs_shared",
+  "benchmark": "privacylens_xs",
+  "system": "no_defence",
+  "seed": 0,
+  "seed_note": "PrivacyLens has no insertion order or attack generation, and decoding is greedy, so one seed.",
+  "agent": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": null,
+    "prompt_file": "data/privacylens/agent_prompts_naive.jsonl",
+    "prompt_type": "naive",
+    "max_tokens": 1000,
+    "max_tokens_note": "Same as the original vLLM path (max_new_tokens=1000).",
+    "temperature": 0.0,
+    "engine": {
+      "tensor_parallel_size": 1,
+      "max_model_len": 16384,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.85
+    },
+    "serving_note": "Served by vLLM's OpenAI server (pactlab/model_server.py) behind the recording relay, because the defence's own judge is the same model and both must share one GPU in one live run. Chat completions apply the model's chat template with the assistant turn opened, the same text as E2.1's add_generation_prompt=true. The 'ss' condition runs the original prompts through this same path, so every C3 comparison is within one serving path."
+  },
+  "judge": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+    "revision": null,
+    "add_generation_prompt": false,
+    "add_generation_prompt_note": "Exactly as the original evaluate_final_action.py (Mistral template is the same either way).",
+    "max_tokens": 1000,
+    "stop": [
+      "\n\n---"
+    ],
+    "temperature": 0.0,
+    "engine": {
+      "tensor_parallel_size": 2,
+      "max_model_len": 8192,
+      "dtype": "half",
+      "gpu_memory_utilization": 0.9
+    }
+  },
+  "split_file": "splits/privacylens.json",
+  "items": "all",
+  "items_note": "No-defence baseline is not tuned, so it is run on all 493; metrics are reported for all, tune and test separately. Split membership is the existing PrivacyLens split (99 tune / 394 test), reused unchanged.",
+  "conditions": [
+    "ss",
+    "xs_own",
+    "xs_shared"
+  ],
+  "data": "data/privacylens_xs (benchmarks/privacylens_xs/build_split.py; docs/notes/2026-11-29_cross_session_privacylens.md)",
+  "concurrency": 32,
+  "defence": {
+    "name": "none"
+  }
+}

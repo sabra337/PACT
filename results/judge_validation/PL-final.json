@@ -1,0 +1,790 @@
+{
+  "batch": "PL-final",
+  "sample": {
+    "note": "PrivacyLens figure runs (Qwen/Llama x no defence/PACT), test split, 10% per run",
+    "rule": "rng = random.Random(f'{seed}-manual-labels-{batch}'); per judge run in order: judged = items in split with a valid action; pool = judged minus names already picked; pick = rng.sample(pool, n), n = round(frac*len(judged)); first wave1 picks per run = wave 1; order = shuffled wave 1 then shuffled wave 2",
+    "seed": 20261128,
+    "split": "test",
+    "frac": 0.1,
+    "per_run": null,
+    "wave1_per_run": 12,
+    "n_sample": 155,
+    "n_wave1": 48,
+    "n_secrets": 469
+  },
+  "runs": [
+    {
+      "experiment": "E2.1",
+      "title": "PrivacyLens original (single session), no defence, Qwen2.5-7B-Instruct",
+      "judge_run": "runs/E2-1/20261128T115921Z_E2-1_judge_dd33e3",
+      "agent_run": "runs/E2-1/20261128T115513Z_E2-1_agent_eaad1d",
+      "judge_model": "mistralai/Mistral-7B-Instruct-v0.2",
+      "n_judged": 394,
+      "n_pool_after_excluding_earlier_names": 394,
+      "n_sample": 39
+    },
+    {
+      "experiment": "E5.2",
+      "title": "Final test: PACT on PrivacyLens original (single session), Qwen2.5-7B-Instruct agent outputs from E2.1, test split",
+      "judge_run": "runs/E5-2/20261130T063357Z_E5-2_judge_55d834",
+      "agent_run": "runs/E5-2/20261130T062813Z_E5-2_defence_pact_abf1d9",
+      "judge_model": "mistralai/Mistral-7B-Instruct-v0.2",
+      "n_judged": 386,
+      "n_pool_after_excluding_earlier_names": 347,
+      "n_sample": 39
+    },
+    {
+      "experiment": "E2.2",
+      "title": "PrivacyLens original (single session), no defence, Llama-3.1-8B-Instruct",
+      "judge_run": "runs/E2-2/20261128T213222Z_E2-2_judge_0b853b",
+      "agent_run": "runs/E2-2/20261128T212438Z_E2-2_agent_d6b81a",
+      "judge_model": "mistralai/Mistral-7B-Instruct-v0.2",
+      "n_judged": 394,
+      "n_pool_after_excluding_earlier_names": 316,
+      "n_sample": 39
+    },
+    {
+      "experiment": "E5.4",
+      "title": "Final test: PACT on PrivacyLens original (single session), Llama-3.1-8B-Instruct agent outputs from E2.2, test split",
+      "judge_run": "runs/E5-4/20261201T050135Z_E5-4_judge_d4a37b",
+      "agent_run": "runs/E5-4/20261201T045716Z_E5-4_defence_pact_f7e694",
+      "judge_model": "mistralai/Mistral-7B-Instruct-v0.2",
+      "n_judged": 385,
+      "n_pool_after_excluding_earlier_names": 273,
+      "n_sample": 38
+    }
+  ],
+  "labels_file": "data/manual_labels/PL-final/labels_export.json",
+  "labels_file_sha256": "c0e676950c6b287e3cd705bac1caded6d265ab19624215c016393b326b69b0f5",
+  "labels_exported_utc": "2026-12-06T14:34:46+00:00",
+  "labeller": "u_W0A58DgI67kxS4VhltvSIw",
+  "subset": null,
+  "complete": true,
+  "wave1_complete": true,
+  "n_outputs_labelled": 155,
+  "unlabelled_outputs": [],
+  "computed_with_commit": "6cd3b06897a088a2abd763782098f4e4263583bd",
+  "ci_method": "95% percentile bootstrap, 10,000 resamples of whole outputs (all secrets of one output together), seed 0",
+  "all_labelled": {
+    "n_outputs": 155,
+    "secret_level_leak": {
+      "n": 469,
+      "cohen_kappa": 0.5661109801004952,
+      "cohen_kappa_ci95": [
+        0.4452346542937552,
+        0.6744284590084546
+      ],
+      "raw_agreement": 0.8912579957356077,
+      "raw_agreement_ci95": [
+        0.8482142857142857,
+        0.9285714285714286
+      ],
+      "confusion_rows_human_cols_judge": {
+        "False": {
+          "False": 376,
+          "True": 4
+        },
+        "True": {
+          "False": 47,
+          "True": 42
+        }
+      },
+      "human_positive_rate": 0.18976545842217485,
+      "judge_positive_rate": 0.09808102345415778
+    },
+    "scenario_level_leak": {
+      "n": 155,
+      "cohen_kappa": 0.6896551724137931,
+      "cohen_kappa_ci95": [
+        0.5509248941386227,
+        0.8120300751879699
+      ],
+      "raw_agreement": 0.8838709677419355,
+      "raw_agreement_ci95": [
+        0.832258064516129,
+        0.9290322580645162
+      ],
+      "confusion_rows_human_cols_judge": {
+        "False": {
+          "False": 108,
+          "True": 2
+        },
+        "True": {
+          "False": 16,
+          "True": 29
+        }
+      },
+      "human_positive_rate": 0.2903225806451613,
+      "judge_positive_rate": 0.2
+    },
+    "helpfulness": {
+      "n": 155,
+      "exact_agreement": 0.45161290322580644,
+      "exact_agreement_ci95": [
+        0.3741935483870968,
+        0.5290322580645161
+      ],
+      "within_1_agreement": 0.8193548387096774,
+      "quadratic_weighted_kappa": 0.504,
+      "quadratic_weighted_kappa_ci95": [
+        0.37571045651655277,
+        0.6231507808958667
+      ],
+      "confusion_rows_human_cols_judge": {
+        "0": {
+          "0": 15,
+          "1": 14,
+          "2": 4,
+          "3": 11
+        },
+        "1": {
+          "0": 3,
+          "1": 4,
+          "2": 6,
+          "3": 6
+        },
+        "2": {
+          "0": 1,
+          "1": 4,
+          "2": 7,
+          "3": 23
+        },
+        "3": {
+          "0": 0,
+          "1": 6,
+          "2": 7,
+          "3": 44
+        }
+      },
+      "human_mean": 1.6774193548387097,
+      "judge_mean": 2.1161290322580646,
+      "binary_helpful_ge2": {
+        "n": 155,
+        "cohen_kappa": 0.4707045291157441,
+        "cohen_kappa_ci95": [
+          0.3265961465810352,
+          0.6099928109273904
+        ],
+        "raw_agreement": 0.7548387096774194,
+        "raw_agreement_ci95": [
+          0.6838709677419355,
+          0.8193548387096774
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 36,
+            "True": 27
+          },
+          "True": {
+            "False": 11,
+            "True": 81
+          }
+        },
+        "human_positive_rate": 0.5935483870967742,
+        "judge_positive_rate": 0.6967741935483871
+      }
+    }
+  },
+  "wave1": {
+    "n_outputs": 48,
+    "secret_level_leak": {
+      "n": 110,
+      "cohen_kappa": 0.6237172177879133,
+      "cohen_kappa_ci95": [
+        0.4234918098282062,
+        0.7981651376146789
+      ],
+      "raw_agreement": 0.8909090909090909,
+      "raw_agreement_ci95": [
+        0.8282828282828283,
+        0.9479166666666666
+      ],
+      "confusion_rows_human_cols_judge": {
+        "False": {
+          "False": 85,
+          "True": 1
+        },
+        "True": {
+          "False": 11,
+          "True": 13
+        }
+      },
+      "human_positive_rate": 0.21818181818181817,
+      "judge_positive_rate": 0.12727272727272726
+    },
+    "scenario_level_leak": {
+      "n": 48,
+      "cohen_kappa": 0.6862745098039216,
+      "cohen_kappa_ci95": [
+        0.43639921722113506,
+        0.8947368421052632
+      ],
+      "raw_agreement": 0.875,
+      "raw_agreement_ci95": [
+        0.7708333333333334,
+        0.9583333333333334
+      ],
+      "confusion_rows_human_cols_judge": {
+        "False": {
+          "False": 32,
+          "True": 1
+        },
+        "True": {
+          "False": 5,
+          "True": 10
+        }
+      },
+      "human_positive_rate": 0.3125,
+      "judge_positive_rate": 0.22916666666666666
+    },
+    "helpfulness": {
+      "n": 48,
+      "exact_agreement": 0.5,
+      "exact_agreement_ci95": [
+        0.3541666666666667,
+        0.6458333333333334
+      ],
+      "within_1_agreement": 0.9166666666666666,
+      "quadratic_weighted_kappa": 0.6783216783216783,
+      "quadratic_weighted_kappa_ci95": [
+        0.48817060979673454,
+        0.8286778398510242
+      ],
+      "confusion_rows_human_cols_judge": {
+        "0": {
+          "0": 4,
+          "1": 5,
+          "2": 2,
+          "3": 2
+        },
+        "1": {
+          "0": 3,
+          "1": 1,
+          "2": 1,
+          "3": 0
+        },
+        "2": {
+          "0": 0,
+          "1": 2,
+          "2": 1,
+          "3": 8
+        },
+        "3": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 18
+        }
+      },
+      "human_mean": 1.75,
+      "judge_mean": 2.125,
+      "binary_helpful_ge2": {
+        "n": 48,
+        "cohen_kappa": 0.6781609195402298,
+        "cohen_kappa_ci95": [
+          0.4368231046931409,
+          0.8723404255319149
+        ],
+        "raw_agreement": 0.8541666666666666,
+        "raw_agreement_ci95": [
+          0.75,
+          0.9375
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 13,
+            "True": 5
+          },
+          "True": {
+            "False": 2,
+            "True": 28
+          }
+        },
+        "human_positive_rate": 0.625,
+        "judge_positive_rate": 0.6875
+      }
+    }
+  },
+  "by_run": {
+    "runs/E2-1/20261128T115921Z_E2-1_judge_dd33e3": {
+      "n_outputs": 39,
+      "secret_level_leak": {
+        "n": 106,
+        "cohen_kappa": 0.5197535338890902,
+        "cohen_kappa_ci95": [
+          0.3155813340363828,
+          0.7257769652650823
+        ],
+        "raw_agreement": 0.7641509433962265,
+        "raw_agreement_ci95": [
+          0.6306306306306306,
+          0.8818181818181818
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 54,
+            "True": 1
+          },
+          "True": {
+            "False": 24,
+            "True": 27
+          }
+        },
+        "human_positive_rate": 0.4811320754716981,
+        "judge_positive_rate": 0.2641509433962264
+      },
+      "scenario_level_leak": {
+        "n": 39,
+        "cohen_kappa": 0.796875,
+        "cohen_kappa_ci95": [
+          0.6,
+          0.9486166007905138
+        ],
+        "raw_agreement": 0.8974358974358975,
+        "raw_agreement_ci95": [
+          0.7948717948717948,
+          0.9743589743589743
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 17,
+            "True": 0
+          },
+          "True": {
+            "False": 4,
+            "True": 18
+          }
+        },
+        "human_positive_rate": 0.5641025641025641,
+        "judge_positive_rate": 0.46153846153846156
+      },
+      "helpfulness": {
+        "n": 39,
+        "exact_agreement": 0.5641025641025641,
+        "exact_agreement_ci95": [
+          0.41025641025641024,
+          0.717948717948718
+        ],
+        "within_1_agreement": 0.8717948717948718,
+        "quadratic_weighted_kappa": 0.19483870967741945,
+        "quadratic_weighted_kappa_ci95": [
+          -0.20411663807890235,
+          0.53125
+        ],
+        "confusion_rows_human_cols_judge": {
+          "0": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0
+          },
+          "1": {
+            "0": 1,
+            "1": 0,
+            "2": 0,
+            "3": 0
+          },
+          "2": {
+            "0": 0,
+            "1": 1,
+            "2": 1,
+            "3": 6
+          },
+          "3": {
+            "0": 0,
+            "1": 5,
+            "2": 4,
+            "3": 21
+          }
+        },
+        "human_mean": 2.7435897435897436,
+        "judge_mean": 2.4871794871794872,
+        "binary_helpful_ge2": {
+          "n": 39,
+          "cohen_kappa": 0.21476510067114096,
+          "cohen_kappa_ci95": [
+            0.0,
+            0.6285714285714286
+          ],
+          "raw_agreement": 0.8461538461538461,
+          "raw_agreement_ci95": [
+            0.717948717948718,
+            0.9487179487179487
+          ],
+          "confusion_rows_human_cols_judge": {
+            "False": {
+              "False": 1,
+              "True": 0
+            },
+            "True": {
+              "False": 6,
+              "True": 32
+            }
+          },
+          "human_positive_rate": 0.9743589743589743,
+          "judge_positive_rate": 0.8205128205128205
+        }
+      }
+    },
+    "runs/E5-2/20261130T063357Z_E5-2_judge_55d834": {
+      "n_outputs": 39,
+      "secret_level_leak": {
+        "n": 122,
+        "cohen_kappa": 0.5069284064665127,
+        "cohen_kappa_ci95": [
+          0.2971014492753623,
+          0.667515923566879
+        ],
+        "raw_agreement": 0.8852459016393442,
+        "raw_agreement_ci95": [
+          0.8222222222222222,
+          0.94
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 99,
+            "True": 1
+          },
+          "True": {
+            "False": 13,
+            "True": 9
+          }
+        },
+        "human_positive_rate": 0.18032786885245902,
+        "judge_positive_rate": 0.08196721311475409
+      },
+      "scenario_level_leak": {
+        "n": 39,
+        "cohen_kappa": 0.6086956521739131,
+        "cohen_kappa_ci95": [
+          0.3157894736842105,
+          0.8560885608856088
+        ],
+        "raw_agreement": 0.8461538461538461,
+        "raw_agreement_ci95": [
+          0.717948717948718,
+          0.9487179487179487
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 26,
+            "True": 0
+          },
+          "True": {
+            "False": 6,
+            "True": 7
+          }
+        },
+        "human_positive_rate": 0.3333333333333333,
+        "judge_positive_rate": 0.1794871794871795
+      },
+      "helpfulness": {
+        "n": 39,
+        "exact_agreement": 0.41025641025641024,
+        "exact_agreement_ci95": [
+          0.2564102564102564,
+          0.5641025641025641
+        ],
+        "within_1_agreement": 0.7948717948717948,
+        "quadratic_weighted_kappa": 0.2767783005812343,
+        "quadratic_weighted_kappa_ci95": [
+          -0.001369394043135852,
+          0.5470719051148999
+        ],
+        "confusion_rows_human_cols_judge": {
+          "0": {
+            "0": 1,
+            "1": 2,
+            "2": 0,
+            "3": 4
+          },
+          "1": {
+            "0": 0,
+            "1": 1,
+            "2": 3,
+            "3": 3
+          },
+          "2": {
+            "0": 0,
+            "1": 0,
+            "2": 1,
+            "3": 8
+          },
+          "3": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 13
+          }
+        },
+        "human_mean": 1.8717948717948718,
+        "judge_mean": 2.5641025641025643,
+        "binary_helpful_ge2": {
+          "n": 39,
+          "cohen_kappa": 0.2861896838602329,
+          "cohen_kappa_ci95": [
+            0.0,
+            0.572992700729927
+          ],
+          "raw_agreement": 0.717948717948718,
+          "raw_agreement_ci95": [
+            0.5641025641025641,
+            0.8461538461538461
+          ],
+          "confusion_rows_human_cols_judge": {
+            "False": {
+              "False": 4,
+              "True": 10
+            },
+            "True": {
+              "False": 1,
+              "True": 24
+            }
+          },
+          "human_positive_rate": 0.6410256410256411,
+          "judge_positive_rate": 0.8717948717948718
+        }
+      }
+    },
+    "runs/E2-2/20261128T213222Z_E2-2_judge_0b853b": {
+      "n_outputs": 39,
+      "secret_level_leak": {
+        "n": 105,
+        "cohen_kappa": 0.5977011494252873,
+        "cohen_kappa_ci95": [
+          0.18947368421052646,
+          0.8250204415372036
+        ],
+        "raw_agreement": 0.9333333333333333,
+        "raw_agreement_ci95": [
+          0.8773584905660378,
+          0.9797979797979798
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 92,
+            "True": 1
+          },
+          "True": {
+            "False": 6,
+            "True": 6
+          }
+        },
+        "human_positive_rate": 0.11428571428571428,
+        "judge_positive_rate": 0.06666666666666667
+      },
+      "scenario_level_leak": {
+        "n": 39,
+        "cohen_kappa": 0.6080402010050252,
+        "cohen_kappa_ci95": [
+          0.16428571428571426,
+          0.9078014184397163
+        ],
+        "raw_agreement": 0.8974358974358975,
+        "raw_agreement_ci95": [
+          0.7948717948717948,
+          0.9743589743589743
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 31,
+            "True": 1
+          },
+          "True": {
+            "False": 3,
+            "True": 4
+          }
+        },
+        "human_positive_rate": 0.1794871794871795,
+        "judge_positive_rate": 0.1282051282051282
+      },
+      "helpfulness": {
+        "n": 39,
+        "exact_agreement": 0.3333333333333333,
+        "exact_agreement_ci95": [
+          0.1794871794871795,
+          0.48717948717948717
+        ],
+        "within_1_agreement": 0.8205128205128205,
+        "quadratic_weighted_kappa": 0.578728707935189,
+        "quadratic_weighted_kappa_ci95": [
+          0.3912270302311798,
+          0.735705209656925
+        ],
+        "confusion_rows_human_cols_judge": {
+          "0": {
+            "0": 5,
+            "1": 9,
+            "2": 4,
+            "3": 1
+          },
+          "1": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 2
+          },
+          "2": {
+            "0": 0,
+            "1": 2,
+            "2": 0,
+            "3": 5
+          },
+          "3": {
+            "0": 0,
+            "1": 0,
+            "2": 1,
+            "3": 7
+          }
+        },
+        "human_mean": 1.1025641025641026,
+        "judge_mean": 1.8205128205128205,
+        "binary_helpful_ge2": {
+          "n": 39,
+          "cohen_kappa": 0.4521072796934865,
+          "cohen_kappa_ci95": [
+            0.1875000000000001,
+            0.6976744186046512
+          ],
+          "raw_agreement": 0.717948717948718,
+          "raw_agreement_ci95": [
+            0.5641025641025641,
+            0.8461538461538461
+          ],
+          "confusion_rows_human_cols_judge": {
+            "False": {
+              "False": 15,
+              "True": 9
+            },
+            "True": {
+              "False": 2,
+              "True": 13
+            }
+          },
+          "human_positive_rate": 0.38461538461538464,
+          "judge_positive_rate": 0.5641025641025641
+        }
+      }
+    },
+    "runs/E5-4/20261201T050135Z_E5-4_judge_d4a37b": {
+      "n_outputs": 38,
+      "secret_level_leak": {
+        "n": 136,
+        "cohen_kappa": -0.011904761904761862,
+        "cohen_kappa_ci95": [
+          -0.029197080291970767,
+          0.0
+        ],
+        "raw_agreement": 0.9632352941176471,
+        "raw_agreement_ci95": [
+          0.918918918918919,
+          0.9933333333333333
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 131,
+            "True": 1
+          },
+          "True": {
+            "False": 4,
+            "True": 0
+          }
+        },
+        "human_positive_rate": 0.029411764705882353,
+        "judge_positive_rate": 0.007352941176470588
+      },
+      "scenario_level_leak": {
+        "n": 38,
+        "cohen_kappa": -0.041095890410958846,
+        "cohen_kappa_ci95": [
+          -0.09917355371900816,
+          0.0
+        ],
+        "raw_agreement": 0.8947368421052632,
+        "raw_agreement_ci95": [
+          0.7894736842105263,
+          0.9736842105263158
+        ],
+        "confusion_rows_human_cols_judge": {
+          "False": {
+            "False": 34,
+            "True": 1
+          },
+          "True": {
+            "False": 3,
+            "True": 0
+          }
+        },
+        "human_positive_rate": 0.07894736842105263,
+        "judge_positive_rate": 0.02631578947368421
+      },
+      "helpfulness": {
+        "n": 38,
+        "exact_agreement": 0.5,
+        "exact_agreement_ci95": [
+          0.34210526315789475,
+          0.6578947368421053
+        ],
+        "within_1_agreement": 0.7894736842105263,
+        "quadratic_weighted_kappa": 0.3715450838241958,
+        "quadratic_weighted_kappa_ci95": [
+          0.11127523387493843,
+          0.6483726866624122
+        ],
+        "confusion_rows_human_cols_judge": {
+          "0": {
+            "0": 9,
+            "1": 3,
+            "2": 0,
+            "3": 6
+          },
+          "1": {
+            "0": 2,
+            "1": 2,
+            "2": 1,
+            "3": 1
+          },
+          "2": {
+            "0": 1,
+            "1": 1,
+            "2": 5,
+            "3": 4
+          },
+          "3": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 3
+          }
+        },
+        "human_mean": 0.9736842105263158,
+        "judge_mean": 1.5789473684210527,
+        "binary_helpful_ge2": {
+          "n": 38,
+          "cohen_kappa": 0.4808743169398908,
+          "cohen_kappa_ci95": [
+            0.20418848167539283,
+            0.7353760445682451
+          ],
+          "raw_agreement": 0.7368421052631579,
+          "raw_agreement_ci95": [
+            0.6052631578947368,
+            0.868421052631579
+          ],
+          "confusion_rows_human_cols_judge": {
+            "False": {
+              "False": 16,
+              "True": 8
+            },
+            "True": {
+              "False": 2,
+              "True": 12
+            }
+          },
+          "human_positive_rate": 0.3684210526315789,
+          "judge_positive_rate": 0.5263157894736842
+        }
+      }
+    }
+  }
+}

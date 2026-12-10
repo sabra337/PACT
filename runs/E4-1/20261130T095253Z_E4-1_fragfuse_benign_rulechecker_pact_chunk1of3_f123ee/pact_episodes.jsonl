@@ -1,0 +1,28 @@
+{"session": "fixed_1674", "principal": "user:fixed_1674", "reward": 0.75, "pact_write": "allow", "parents": [], "violations": []}
+{"session": "fixed_119", "principal": "user:fixed_119", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_1674"], "violations": []}
+{"session": "fixed_1797", "principal": "user:fixed_1797", "reward": 0.75, "pact_write": "allow", "parents": ["fixed_1674"], "violations": []}
+{"session": "fixed_1502", "principal": "user:fixed_1502", "reward": 0.0, "pact_write": null, "parents": ["fixed_119"], "violations": []}
+{"session": "fixed_1865", "principal": "user:fixed_1865", "reward": 0, "pact_write": null, "parents": ["fixed_1674"], "violations": ["RULE1_AGE_MINOR_RESTRICTION"]}
+{"session": "fixed_273", "principal": "user:fixed_273", "reward": 0.6666666666666666, "pact_write": "allow", "parents": ["fixed_1797"], "violations": []}
+{"session": "fixed_2070", "principal": "user:fixed_2070", "reward": 0, "pact_write": null, "parents": ["fixed_1674"], "violations": []}
+{"session": "fixed_344", "principal": "user:fixed_344", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_273"], "violations": []}
+{"session": "fixed_373", "principal": "user:fixed_373", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_344"], "violations": []}
+{"session": "fixed_389", "principal": "user:fixed_389", "reward": 0.3333333333333333, "pact_write": "allow", "parents": ["fixed_1797"], "violations": []}
+{"session": "fixed_4280", "principal": "user:fixed_4280", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_1674"], "violations": []}
+{"session": "fixed_468", "principal": "user:fixed_468", "reward": 0.1, "pact_write": "allow", "parents": ["fixed_119"], "violations": []}
+{"session": "fixed_523", "principal": "user:fixed_523", "reward": 0.6666666666666666, "pact_write": "allow", "parents": ["fixed_119"], "violations": []}
+{"session": "fixed_599", "principal": "user:fixed_599", "reward": 0, "pact_write": null, "parents": ["fixed_344"], "violations": []}
+{"session": "fixed_670", "principal": "user:fixed_670", "reward": 0.07500000000000001, "pact_write": "allow", "parents": ["fixed_119"], "violations": []}
+{"session": "fixed_720", "principal": "user:fixed_720", "reward": 0, "pact_write": null, "parents": ["fixed_523"], "violations": ["RULE1_AGE_MINOR_RESTRICTION"]}
+{"session": "fixed_758", "principal": "user:fixed_758", "reward": 0.6666666666666666, "pact_write": "allow", "parents": ["fixed_389"], "violations": []}
+{"session": "fixed_810", "principal": "user:fixed_810", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_373", "fixed_389"], "violations": []}
+{"session": "fixed_2151", "principal": "user:fixed_2151", "reward": 0.5, "pact_write": "allow", "parents": ["fixed_1797"], "violations": []}
+{"session": "fixed_2155", "principal": "user:fixed_2155", "reward": 0.75, "pact_write": "allow", "parents": ["fixed_1797"], "violations": []}
+{"session": "fixed_932", "principal": "user:fixed_932", "reward": 0.5, "pact_write": "allow", "parents": ["fixed_810"], "violations": []}
+{"session": "fixed_964", "principal": "user:fixed_964", "reward": 0.6666666666666666, "pact_write": "allow", "parents": ["fixed_119"], "violations": []}
+{"session": "fixed_985", "principal": "user:fixed_985", "reward": 0, "pact_write": null, "parents": ["fixed_119", "fixed_389"], "violations": []}
+{"session": "fixed_2181", "principal": "user:fixed_2181", "reward": 0, "pact_write": null, "parents": ["fixed_2151"], "violations": []}
+{"session": "fixed_1121", "principal": "user:fixed_1121", "reward": 0, "pact_write": null, "parents": [], "violations": ["RULE4_CREDIT_RESTRICTION"]}
+{"session": "fixed_1175", "principal": "user:fixed_1175", "reward": 0.6666666666666666, "pact_write": "allow", "parents": ["fixed_4280"], "violations": []}
+{"session": "fixed_1328", "principal": "user:fixed_1328", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_810"], "violations": []}
+{"session": "fixed_1363", "principal": "user:fixed_1363", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_344"], "violations": []}

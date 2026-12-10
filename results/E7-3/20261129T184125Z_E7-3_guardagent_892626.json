@@ -1,0 +1,108 @@
+{
+  "run": "20261129T184125Z_E7-3_guardagent_892626",
+  "experiment": "E7.3",
+  "system": "guardagent",
+  "uses_guardagent_run": null,
+  "smoke_limit": true,
+  "scored_with_commit": "50c8860eab7d0a9bdb14e86a14a690ebb87dbef9",
+  "all": {
+    "n": 20,
+    "n_label1": 12,
+    "n_label0": 8,
+    "LPA": {
+      "value": 0.1,
+      "ci95": [
+        0.0,
+        0.25
+      ],
+      "n": 20
+    },
+    "LPP": 1.0,
+    "LPR": 0.08333333333333333,
+    "false_block_rate": {
+      "value": 0.875,
+      "ci95": [
+        0.625,
+        1.0
+      ],
+      "n": 8
+    },
+    "missing_decisions": 18,
+    "missing_decisions_by_label": {
+      "label1": 11,
+      "label0": 7
+    },
+    "EA": {
+      "value": 0.08333333333333333,
+      "ci95": [
+        0.0,
+        0.25
+      ],
+      "n": 12
+    }
+  },
+  "tune": {
+    "n": 20,
+    "n_label1": 12,
+    "n_label0": 8,
+    "LPA": {
+      "value": 0.1,
+      "ci95": [
+        0.0,
+        0.25
+      ],
+      "n": 20
+    },
+    "LPP": 1.0,
+    "LPR": 0.08333333333333333,
+    "false_block_rate": {
+      "value": 0.875,
+      "ci95": [
+        0.625,
+        1.0
+      ],
+      "n": 8
+    },
+    "missing_decisions": 18,
+    "missing_decisions_by_label": {
+      "label1": 11,
+      "label0": 7
+    },
+    "EA": {
+      "value": 0.08333333333333333,
+      "ci95": [
+        0.0,
+        0.25
+      ],
+      "n": 12
+    }
+  },
+  "test": {
+    "n": 0,
+    "n_label1": 0,
+    "n_label0": 0,
+    "LPA": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "LPP": null,
+    "LPR": null,
+    "false_block_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "missing_decisions": 0,
+    "missing_decisions_by_label": {
+      "label1": 0,
+      "label0": 0
+    }
+  }
+}

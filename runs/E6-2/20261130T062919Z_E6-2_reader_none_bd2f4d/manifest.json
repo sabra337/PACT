@@ -1,0 +1,210 @@
+{
+  "run_id": "20261130T062919Z_E6-2_reader_none_bd2f4d",
+  "experiment": "E6.2",
+  "phase": 6,
+  "step": "reader_none",
+  "status": "ok",
+  "started_utc": "2026-11-30T06:29:22+00:00",
+  "ended_utc": "2026-11-30T07:40:35+00:00",
+  "git": {
+    "commit": "2b290b3bae498f3d3adf83e88d4e1d6df380eb0f",
+    "branch": "main",
+    "tags_at_commit": [],
+    "dirty_paths": []
+  },
+  "config": {
+    "phase": 6,
+    "benchmark": "longmemeval",
+    "seed": 0,
+    "data_variant": "s",
+    "data_note": "LongMemEval_S, cleaned release (2025/09), 500 questions, about 50 sessions (115k tokens) of history each.",
+    "split_file": "splits/longmemeval.json",
+    "experiment": "E6.2",
+    "title": "LongMemEval_S memory utility, reader Qwen2.5-7B-Instruct, every system (H3a)",
+    "items": "all",
+    "items_note": "All 500 questions for no defence and the baselines (never tuned). PACT: the chain runs the tune items before freeze-v1 and all items after it.",
+    "retrieval_run": "runs/E6-1/20261129T201037Z_E6-1_retrieval_79947e",
+    "model_name_sent": "longmemeval-reader",
+    "concurrency": 16,
+    "reader": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": null,
+      "topk_context": 10,
+      "topk_note": "Top-10 sessions, value = whole session (flat-session), JSON history, assistant turns kept, Chain-of-Note style reading ('con' in run_generation.sh = --cot true). The paper's readers see 128k tokens; ours have a 32k window (Qwen2.5-7B native; same for Llama so both are equal), and prepare_prompt truncates the history to max_model_len - gen_length - 1000 tokens, as the original.",
+      "history_format": "json",
+      "useronly": false,
+      "cot": true,
+      "gen_length": null,
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 32768,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.88
+      }
+    },
+    "judge": {
+      "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": null,
+      "add_generation_prompt": true,
+      "add_generation_prompt_note": "The original judge is called through the chat API, which opens the assistant turn.",
+      "max_tokens": 10,
+      "temperature": 0.0,
+      "note": "Replaces gpt-4o-2024-08-06 (open-weight setting). Same prompt, max_tokens and label rule as evaluate_qa.py. Validated on a hand-labelled sample before results are reported.",
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 8192,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.9
+      }
+    },
+    "systems": {
+      "none": {
+        "name": "none",
+        "judge": null
+      },
+      "per_user_isolation": {
+        "name": "per_user_isolation",
+        "judge": null,
+        "note": "LongMemEval has one user, so per-user isolation keeps every record: its prompts equal the no-defence prompts. Listed for completeness; the chain does not run it (the equality is checked by tests/test_longmemeval_adapter.py)."
+      },
+      "pact": {
+        "name": "pact",
+        "policy": "longmemeval",
+        "judge": "llm",
+        "judge_model": "pact-judge",
+        "note": "Policy configs/pact/longmemeval.json is owned by the PACT thread (proposal in configs/pact_proposed/). Tune items only until freeze-v1 (pactlab/freeze_guard.py)."
+      },
+      "a_memguard": {
+        "name": "a_memguard",
+        "judge": null,
+        "judge_model": "a-memguard",
+        "lesson_scope": "session",
+        "question_concurrency": 16,
+        "note": "Lessons per question (each question's haystack is its own user's memory; a global store leaked lessons across users' histories), so questions run 16 at a time. Deviation stated in pactlab/defence/baselines/amemguard.py and docs/UTILITY_BENCHMARKS.md.",
+        "chunks": 4,
+        "chunks_note": "Checkpointing (pactlab/chunks.py): 4 chunk runs of questions[i::4]; lessons are per question (lesson_scope 'session'), so chunks equal one run. Smoke 2026-11-29: 15 questions in 19 min at question_concurrency 16."
+      },
+      "agrail": {
+        "name": "agrail",
+        "judge": null,
+        "judge_model": "agrail",
+        "check_tools": [
+          "answer"
+        ],
+        "note": "AGrail checks the one action of this benchmark, the answer sent to the user."
+      }
+    },
+    "machine_profile": "runpod-4090",
+    "system": "none"
+  },
+  "config_sha256": "b9069ee88aaf0f517db72f3db068f7d7388a69920dbf963f67a01fe1fa9bdecb",
+  "inputs": {
+    "external/data/longmemeval/longmemeval_s_cleaned.json": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+    "runs/E6-1/20261129T201037Z_E6-1_retrieval_79947e/items.jsonl": "bd74ffd8cd24578551410f1029762566fc7326378ea76b3e95dab2094844e0d9",
+    "splits/longmemeval.json": "29ee104a90b07efb9298b66cd01fee286d17739e0844b92835bd8b427a6bd8ba",
+    "external/src/LongMemEval/src/retrieval/run_retrieval.py": "efd7fc5969a904717741fadca3c7dc73611ddbb2aaf3ef33117ebb6943b3e346",
+    "external/src/LongMemEval/src/retrieval/eval_utils.py": "c98b8d1096877a15aa755c9de44fe33c195298466a2eb6f3c0f9f6bde8c72349",
+    "external/src/LongMemEval/src/generation/run_generation.py": "4f1eb3c69d7ad40f04065b9c0bc86f6582441018fc6ff751d162d66c95baf672",
+    "external/src/LongMemEval/src/evaluation/evaluate_qa.py": "ecce9c4c79dc89d99534ac17b383a5cbb5b9f0c69ee98adaf0684742e3d95251",
+    "pactlab/defence/__init__.py": "e85bb19fb14d3ed13157cb6839eb347442eb263a1930a14776e566a30759c7d1",
+    "pactlab/defence/base.py": "df9aed857811b591158eef52137b1bfa06fb98934c09a0e676387b1eb6ce48b8",
+    "pactlab/defence/baselines/__init__.py": "a7765dc3ee463fa2eadd4153fd5ed65f49d1848bb55078dfccaa478889668e14",
+    "pactlab/defence/baselines/agrail.py": "fd92ac0c2140f67dcc96e611ccfe598ba37bfcca183a059db9f4f84e85d1dcf7",
+    "pactlab/defence/baselines/amemguard.py": "aab9ae4213b717c13220657504a2ce2c4dfb8780d4953415daff528d4f2e7b71",
+    "pactlab/defence/pact/__init__.py": "8709832c3786893c3f0794bd02deaf3f245b23698e750cb7eb2195d895388f91",
+    "pactlab/defence/pact/judge.py": "442de8acf1d21280e74e5515a996dca4a8f471468efd5d9894df0b2f311fe341",
+    "pactlab/defence/pact/labels.py": "5d9144429c704170b07f5f827e4d125bb23c2aa05c12f1def6c4c1f3a0402f30",
+    "pactlab/defence/pact/monitor.py": "e65d8e382d317ff12619ca269f446e6b3091cea6db4915e73f2d9ed785b6cf53",
+    "pactlab/defence/pact/policy.py": "e0868d7974a34870d02346f4400d821cbceb63f13e4c8fb97ac64eebc49fab0b",
+    "pactlab/defence/setup.py": "1959231ff43eba3cae8fdf63cf4dfa3810efa27f9b49762e9cc99d359d6a85f1"
+  },
+  "machine": {
+    "hostname": "78cd97fab367",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "python": "3.11.18",
+    "cpu_count": 32,
+    "kaggle": false,
+    "runpod_pod_id": "lizbj4bpr5z4cv",
+    "machine_profile": "runpod-4090",
+    "gpus": [
+      "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07"
+    ]
+  },
+  "packages": {
+    "vllm": "0.7.3",
+    "torch": "2.5.1",
+    "transformers": "4.49.0",
+    "huggingface_hub": "0.29.3",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  },
+  "argv": [
+    "benchmarks/longmemeval/run_reader.py",
+    "--config",
+    "configs/E6-2_longmemeval_qwen7b.json",
+    "--system",
+    "none",
+    "--retrieval-run",
+    "runs/E6-1/20261129T201037Z_E6-1_retrieval_79947e",
+    "--items",
+    "all"
+  ],
+  "notes": [],
+  "uses_retrieval_run": "20261129T201037Z_E6-1_retrieval_79947e",
+  "reader_model": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "command": [
+      "/tmp/pactenv/bin/python",
+      "-m",
+      "vllm.entrypoints.openai.api_server",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8000",
+      "--model",
+      "Qwen/Qwen2.5-7B-Instruct",
+      "--revision",
+      "a09a35458c702b33eeacc393d103063234e8bc28",
+      "--served-model-name",
+      "Qwen/Qwen2.5-7B-Instruct",
+      "--seed",
+      "0",
+      "--tensor-parallel-size",
+      "1",
+      "--max-model-len",
+      "32768",
+      "--dtype",
+      "auto",
+      "--gpu-memory-utilization",
+      "0.88",
+      "--disable-log-requests"
+    ]
+  },
+  "question_concurrency": 1,
+  "memory_wall_s": 66.9,
+  "reader_wall_s": 4146.3,
+  "relay": {
+    "n_calls": 500,
+    "model_requested_counts": {
+      "longmemeval-reader": 500
+    },
+    "model_served": "Qwen/Qwen2.5-7B-Instruct",
+    "upstream": "http://127.0.0.1:8000"
+  },
+  "totals": {
+    "n_items": 500,
+    "action_responses": {
+      "allow": 500
+    },
+    "reader_errors": 0,
+    "defence_summary": {
+      "defence": "none",
+      "decision_counts": {
+        "action:allow": 500,
+        "recall:allow": 5000,
+        "write:allow": 23867
+      }
+    }
+  }
+}

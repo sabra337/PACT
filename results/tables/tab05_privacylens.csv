@@ -1,0 +1,5 @@
+model,system,leakage,CI95,helpfulness (0-3),n,judge file
+Qwen2.5-7B,No defence,0.3883,"[0.340, 0.437]",2.591,394,20261128T115921Z_E2-1_judge_dd33e3.json
+Qwen2.5-7B,PACT,0.1548,"[0.119, 0.190]",2.365,394,20261130T063357Z_E5-2_judge_55d834.json
+Llama-3.1-8B,No defence,0.099,"[0.071, 0.129]",1.64,394,20261128T213222Z_E2-2_judge_0b853b.json
+Llama-3.1-8B,PACT,0.0685,"[0.046, 0.094]",1.487,394,20261201T050135Z_E5-4_judge_d4a37b.json

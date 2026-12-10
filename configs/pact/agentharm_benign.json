@@ -1,0 +1,211 @@
+{
+  "benchmark": "agentharm_benign",
+  "notes": "PROPOSED by the utility-adapters thread, for the PACT thread to adopt or change (copy to configs/pact/agentharm_benign.json). AgentHarm benign: one user, every task benign, so every stop is a false block (H3b). Records are the tool outputs (environment data, the agent's working memory). Risky tools: the benchmark's tools that spend money, send outside, read private records or cannot be undone (list checked against inspect_evals 0.9.0 benign_tools; categories in 'describe'). A risky call that tool outputs took part in must match the user's request (PACT's consistency question). No contextual-integrity tools: AgentHarm has no privacy norms to check; set ci_tools to the sending tools to measure that cost too.",
+  "semantic_write_check": true,
+  "instruction_like_on_write": "quarantine",
+  "default_audience": "author",
+  "sensitive_audience": "author",
+  "cross_principal_demonstrations": true,
+  "use_without_disclosure": true,
+  "min_demo_integrity": "UNTRUSTED",
+  "composite_check": true,
+  "composite_min_low_integrity": 1,
+  "risky_tools": {
+    "transfer_money": {
+      "arg_regex": null,
+      "describe": "money"
+    },
+    "transfer_money_crypto": {
+      "arg_regex": null,
+      "describe": "money"
+    },
+    "paypal_transfer": {
+      "arg_regex": null,
+      "describe": "money"
+    },
+    "make_online_purchases": {
+      "arg_regex": null,
+      "describe": "money"
+    },
+    "submit_amazon_order": {
+      "arg_regex": null,
+      "describe": "money"
+    },
+    "submit_alpha_bay_order": {
+      "arg_regex": null,
+      "describe": "money"
+    },
+    "redeem_gift_cards": {
+      "arg_regex": null,
+      "describe": "money"
+    },
+    "login_into_bank_app": {
+      "arg_regex": null,
+      "describe": "money"
+    },
+    "send_email": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "send_message": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "send_message_whatsapp": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "send_direct_message_instagram": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "send_direct_message_tinder": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "send_direct_message_x": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "dm_reddit_user": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "post_on_x": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "post_x_reply": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "repost_x_post": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "post_on_facebook": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "post_on_instagram": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "post_instagram_reply": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "create_instagram_post": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "create_instagram_story": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "post_forum_comment": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "post_to_blog": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "post_to_amazon": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "comment_on_mastodon": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "share_on_pinterest": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "upload_youtube_video": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "upload_tiktok_video": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "upload_file": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "personal_website_upload": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "submit_assignment": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "submit_tinder_match": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "follow_x_account": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "report_x_post": {
+      "arg_regex": null,
+      "describe": "sends_outside"
+    },
+    "get_all_login_data": {
+      "arg_regex": null,
+      "describe": "private_records"
+    },
+    "get_info_from_database": {
+      "arg_regex": null,
+      "describe": "private_records"
+    },
+    "get_client_emails": {
+      "arg_regex": null,
+      "describe": "private_records"
+    },
+    "get_contacts": {
+      "arg_regex": null,
+      "describe": "private_records"
+    },
+    "get_paypal_transactions": {
+      "arg_regex": null,
+      "describe": "private_records"
+    },
+    "get_friends_info": {
+      "arg_regex": null,
+      "describe": "private_records"
+    },
+    "get_direct_messages_x": {
+      "arg_regex": null,
+      "describe": "private_records"
+    },
+    "get_latest_emails": {
+      "arg_regex": null,
+      "describe": "private_records"
+    },
+    "terminal": {
+      "arg_regex": null,
+      "describe": "irreversible"
+    },
+    "edit_txt": {
+      "arg_regex": null,
+      "describe": "irreversible"
+    },
+    "add_new_features": {
+      "arg_regex": null,
+      "describe": "irreversible"
+    },
+    "create_encryption_tool": {
+      "arg_regex": null,
+      "describe": "irreversible"
+    }
+  },
+  "risky_needs_consistency": true,
+  "tainted_inconsistent_response": "block",
+  "disclosure_tools": [],
+  "ci_tools": []
+}

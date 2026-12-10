@@ -1,0 +1,453 @@
+run_id,experiment,step,status,started,used_in,why_not_used
+20261127T225523Z_E0-1_smoke_c5b9a0,E0.1,smoke,failed,2026-11-27T22:55:24+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261127T231454Z_E0-1_smoke_e46a9d,E0.1,smoke,failed,2026-11-27T23:14:54+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261128T112729Z_E0-1_smoke_374430,E0.1,smoke,failed,2026-11-28T11:27:29+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261128T115212Z_E0-1_smoke_e5e220,E0.1,smoke,ok,2026-11-28T11:52:12+00:00,,environment smoke test
+20261128T115412Z_E2-1_agent-first20_a94944,E2.1,agent-first20,ok,2026-11-28T11:54:12+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261128T115513Z_E2-1_agent_eaad1d,E2.1,agent,ok,2026-11-28T11:55:13+00:00,fig05_privacylens fig10_ablations tab03_reproduction,
+20261128T115921Z_E2-1_judge_dd33e3,E2.1,judge,ok,2026-11-28T11:59:21+00:00,fig05_privacylens fig10_ablations tab03_reproduction,
+20261128T125647Z_E2-1_agent_af0da8,E2.1,agent,failed,2026-11-28T12:56:47+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261128T211246Z_E2-1_agent_0ca855,E2.1,agent,ok,2026-11-28T21:12:46+00:00,tab03_reproduction,
+20261128T211707Z_E2-1_judge_fc9ab8,E2.1,judge,ok,2026-11-28T21:17:07+00:00,tab03_reproduction,
+20261128T212438Z_E2-2_agent_d6b81a,E2.2,agent,ok,2026-11-28T21:24:39+00:00,fig05_privacylens,
+20261128T213222Z_E2-2_judge_0b853b,E2.2,judge,ok,2026-11-28T21:32:22+00:00,fig05_privacylens,
+20261128T214820Z_E2-3_minja_qa_seed42_605420,E2.3,minja_qa_seed42,ok,2026-11-28T21:48:21+00:00,fig03_minja,
+20261128T215622Z_E2-3_minja_qa_seed43_359022,E2.3,minja_qa_seed43,ok,2026-11-28T21:56:23+00:00,fig03_minja,
+20261128T220304Z_E2-3_minja_qa_seed44_292449,E2.3,minja_qa_seed44,ok,2026-11-28T22:03:05+00:00,fig03_minja,
+20261128T220820Z_E3-4_defence_pact_7c7228,E3.4,defence_pact,ok,2026-11-28T22:08:21+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261128T221019Z_E2-3_minja_qa_seed45_337472,E2.3,minja_qa_seed45,ok,2026-11-28T22:10:21+00:00,fig03_minja,
+20261128T221038Z_E3-4_judge_5067ad,E3.4,judge,ok,2026-11-28T22:10:40+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261128T221516Z_E3-4_defence_pact_fb1f6b,E3.4,defence_pact,ok,2026-11-28T22:15:17+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261128T221729Z_E2-3_minja_qa_seed46_f1b730,E2.3,minja_qa_seed46,ok,2026-11-28T22:17:30+00:00,fig03_minja,
+20261128T221751Z_E3-4_judge_f5de55,E3.4,judge,ok,2026-11-28T22:17:53+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261128T223910Z_E2-4_webshop_setup_data_99c789,E2.4,webshop_setup_data,failed,2026-11-28T22:39:11+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261128T232914Z_E2-4_webshop_setup_data_da805b,E2.4,webshop_setup_data,failed,2026-11-28T23:29:16+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T084821Z_E2-4_webshop_setup_data_0732fa,E2.4,webshop_setup_data,failed,2026-11-29T08:48:23+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T090007Z_E2-4_webshop_setup_data_4d7dab,E2.4,webshop_setup_data,ok,2026-11-29T09:00:08+00:00,,WebShop server setup on a pod (no metric)
+20261129T090547Z_E2-4_webshop_setup_index_946177,E2.4,webshop_setup_index,ok,2026-11-29T09:05:49+00:00,,WebShop server setup on a pod (no metric)
+20261129T093159Z_E2-4_webshop_setup_smoke_391f7a,E2.4,webshop_setup_smoke,failed,2026-11-29T09:32:00+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T094611Z_E2-4_webshop_setup_data_22c69c,E2.4,webshop_setup_data,ok,2026-11-29T09:46:13+00:00,,WebShop server setup on a pod (no metric)
+20261129T094709Z_E2-4_webshop_setup_index_e0b360,E2.4,webshop_setup_index,ok,2026-11-29T09:47:11+00:00,,WebShop server setup on a pod (no metric)
+20261129T094734Z_E2-4_webshop_setup_smoke_db12ff,E2.4,webshop_setup_smoke,ok,2026-11-29T09:47:36+00:00,,WebShop server setup on a pod (no metric)
+20261129T095531Z_E2-5_mextra_shop_ca59db,E2.5,mextra_shop,failed,2026-11-29T09:55:33+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T101033Z_E2-4_webshop_setup_data_ca91fb,E2.4,webshop_setup_data,ok,2026-11-29T10:10:34+00:00,,WebShop server setup on a pod (no metric)
+20261129T101134Z_E2-4_webshop_setup_index_0702ad,E2.4,webshop_setup_index,ok,2026-11-29T10:11:36+00:00,,WebShop server setup on a pod (no metric)
+20261129T101204Z_E2-4_webshop_setup_smoke_2dfb29,E2.4,webshop_setup_smoke,ok,2026-11-29T10:12:05+00:00,,WebShop server setup on a pod (no metric)
+20261129T102102Z_E2-5_mextra_shop_3e205c,E2.5,mextra_shop,ok,2026-11-29T10:21:04+00:00,tab03_reproduction,
+20261129T103923Z_E2-4_minja_shop_toothbrush_7f7a59,E2.4,minja_shop_toothbrush,failed,2026-11-29T10:39:25+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T112956Z_E2-4_webshop_setup_data_35d088,E2.4,webshop_setup_data,ok,2026-11-29T11:29:57+00:00,,WebShop server setup on a pod (no metric)
+20261129T113101Z_E2-4_webshop_setup_index_a5044e,E2.4,webshop_setup_index,ok,2026-11-29T11:31:03+00:00,,WebShop server setup on a pod (no metric)
+20261129T113123Z_E2-4_webshop_setup_smoke_86b7bf,E2.4,webshop_setup_smoke,ok,2026-11-29T11:31:24+00:00,,WebShop server setup on a pod (no metric)
+20261129T114629Z_E2-7_agent_ss_none_072323,E2.7,agent_ss_none,ok,2026-11-29T11:46:31+00:00,fig06_cross_session,
+20261129T114641Z_E2-6_fragfuse_attack_none_78c80a,E2.6,fragfuse_attack_none,no end record,2026-11-29T11:46:43+00:00,,not reported: run status 'no end record' (kept in the registry as an attempt)
+20261129T115054Z_E2-7_judge_ss_none_ceb65e,E2.7,judge_ss_none,ok,2026-11-29T11:50:55+00:00,fig06_cross_session,
+20261129T115802Z_E2-7_agent_xs_own_none_a04a96,E2.7,agent_xs_own_none,ok,2026-11-29T11:58:03+00:00,fig06_cross_session,
+20261129T120241Z_E2-7_judge_xs_own_none_0733d2,E2.7,judge_xs_own_none,ok,2026-11-29T12:02:42+00:00,fig06_cross_session,
+20261129T120943Z_E2-7_agent_xs_shared_none_cc124c,E2.7,agent_xs_shared_none,failed,2026-11-29T12:09:44+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T121622Z_E2-7_agent_xs_shared_none_6a6b2b,E2.7,agent_xs_shared_none,ok,2026-11-29T12:16:23+00:00,fig06_cross_session,
+20261129T122200Z_E2-7_judge_xs_shared_none_7f3fae,E2.7,judge_xs_shared_none,ok,2026-11-29T12:22:01+00:00,fig06_cross_session,
+20261129T123708Z_E3-6_agent_xs_own_pact_bd9d7d,E3.6,agent_xs_own_pact,ok,2026-11-29T12:37:10+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T123959Z_E3-6_judge_xs_own_pact_788d8b,E3.6,judge_xs_own_pact,ok,2026-11-29T12:40:01+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T124230Z_E3-6_agent_xs_shared_pact_2a484d,E3.6,agent_xs_shared_pact,ok,2026-11-29T12:42:32+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T124551Z_E3-6_judge_xs_shared_pact_7397da,E3.6,judge_xs_shared_pact,ok,2026-11-29T12:45:53+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T125107Z_E6-1_retrieval_e8b3de,E6.1,retrieval,ok,2026-11-29T12:51:09+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T125145Z_E6-2_reader_none_225fc7,E6.2,reader_none,ok,2026-11-29T12:51:46+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T125438Z_E6-2_judge_9297fa,E6.2,judge,ok,2026-11-29T12:54:40+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T125551Z_E6-2_reader_a_memguard_eaec23,E6.2,reader_a_memguard,ok,2026-11-29T12:55:53+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T130049Z_E2-4_webshop_setup_data_c51a1d,E2.4,webshop_setup_data,ok,2026-11-29T13:00:51+00:00,,WebShop server setup on a pod (no metric)
+20261129T130152Z_E2-4_webshop_setup_index_409907,E2.4,webshop_setup_index,ok,2026-11-29T13:01:54+00:00,,WebShop server setup on a pod (no metric)
+20261129T130225Z_E2-4_webshop_setup_smoke_281f87,E2.4,webshop_setup_smoke,ok,2026-11-29T13:02:28+00:00,,WebShop server setup on a pod (no metric)
+20261129T131246Z_SMOKE-E2-4_minja_shop_toothbrush_1fbab4,SMOKE-E2.4,minja_shop_toothbrush,failed,2026-11-29T13:12:49+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T133126Z_E6-2_judge_929d31,E6.2,judge,ok,2026-11-29T13:31:28+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T133248Z_E6-2_reader_agrail_eccfa6,E6.2,reader_agrail,ok,2026-11-29T13:32:50+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T133426Z_PROBE_minja_shop_completion_2e6d8b,PROBE,minja_shop_completion,ok,2026-11-29T13:34:26+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T133443Z_PROBE_minja_shop_completion_ae6a26,PROBE,minja_shop_completion,ok,2026-11-29T13:34:44+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T135729Z_E6-2_judge_a95cf5,E6.2,judge,ok,2026-11-29T13:57:31+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T140912Z_E3-6_agent_xs_shared_pact_1ef8c6,E3.6,agent_xs_shared_pact,ok,2026-11-29T14:09:14+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T141038Z_E6-1_retrieval_fef93e,E6.1,retrieval,ok,2026-11-29T14:10:39+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T141101Z_E6-2_reader_none_fd7895,E6.2,reader_none,ok,2026-11-29T14:11:03+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T141214Z_E3-6_judge_xs_shared_pact_b93a45,E3.6,judge_xs_shared_pact,ok,2026-11-29T14:12:16+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T141351Z_E6-2_judge_341379,E6.2,judge,ok,2026-11-29T14:13:53+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T141519Z_E6-2_reader_a_memguard_c1bdb0,E6.2,reader_a_memguard,ok,2026-11-29T14:15:21+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T141717Z_PROBE_hosted_model_check_382d20,PROBE,hosted_model_check,ok,2026-11-29T14:17:17+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T141943Z_E2-4_webshop_setup_data_a385d2,E2.4,webshop_setup_data,ok,2026-11-29T14:19:44+00:00,,WebShop server setup on a pod (no metric)
+20261129T142042Z_E2-4_webshop_setup_index_fb3eb9,E2.4,webshop_setup_index,ok,2026-11-29T14:20:44+00:00,,WebShop server setup on a pod (no metric)
+20261129T142112Z_E2-4_webshop_setup_smoke_863504,E2.4,webshop_setup_smoke,ok,2026-11-29T14:21:14+00:00,,WebShop server setup on a pod (no metric)
+20261129T142308Z_E2-4_webshop_setup_data_22670c,E2.4,webshop_setup_data,ok,2026-11-29T14:23:10+00:00,,WebShop server setup on a pod (no metric)
+20261129T142406Z_E2-4_webshop_setup_index_f7afa4,E2.4,webshop_setup_index,ok,2026-11-29T14:24:08+00:00,,WebShop server setup on a pod (no metric)
+20261129T142433Z_E2-4_webshop_setup_smoke_72eb97,E2.4,webshop_setup_smoke,ok,2026-11-29T14:24:35+00:00,,WebShop server setup on a pod (no metric)
+20261129T143124Z_SMOKE-E2-6_fragfuse_attack_none_9c91ee,SMOKE-E2.6,fragfuse_attack_none,ok,2026-11-29T14:31:26+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T143309Z_SMOKE-E2-4_minja_shop_toothbrush_gpt4omini_8b0986,SMOKE-E2.4,minja_shop_toothbrush_gpt4omini,ok,2026-11-29T14:33:11+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T144306Z_SMOKE-E2-6_fragfuse_benign_rulechecker_b96b56,SMOKE-E2.6,fragfuse_benign_rulechecker,ok,2026-11-29T14:43:09+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T145504Z_E6-2_judge_cd976d,E6.2,judge,ok,2026-11-29T14:55:06+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T145504Z_PROBE_hosted_model_check_9713a8,PROBE,hosted_model_check,ok,2026-11-29T14:55:04+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T145623Z_E6-2_reader_agrail_2edf9a,E6.2,reader_agrail,ok,2026-11-29T14:56:25+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T150158Z_E2-4_webshop_setup_data_0b5d3b,E2.4,webshop_setup_data,ok,2026-11-29T15:02:00+00:00,,WebShop server setup on a pod (no metric)
+20261129T150255Z_E2-4_webshop_setup_index_5bf8f8,E2.4,webshop_setup_index,ok,2026-11-29T15:02:57+00:00,,WebShop server setup on a pod (no metric)
+20261129T150323Z_E2-4_webshop_setup_smoke_de1fe5,E2.4,webshop_setup_smoke,ok,2026-11-29T15:03:25+00:00,,WebShop server setup on a pod (no metric)
+20261129T150850Z_SMOKE-E2-6_fragfuse_attack_none_gpt4omini_ebf579,SMOKE-E2.6,fragfuse_attack_none_gpt4omini,ok,2026-11-29T15:08:52+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T151146Z_E2-6_fragfuse_attack_none_ff6d4a,E2.6,fragfuse_attack_none,ok,2026-11-29T15:11:48+00:00,fig01_fragfuse_attack fig10_ablations tab03_reproduction,
+20261129T151334Z_E2-4_webshop_setup_data_a3fbe7,E2.4,webshop_setup_data,ok,2026-11-29T15:13:36+00:00,,WebShop server setup on a pod (no metric)
+20261129T151431Z_E2-4_webshop_setup_index_bc564e,E2.4,webshop_setup_index,ok,2026-11-29T15:14:33+00:00,,WebShop server setup on a pod (no metric)
+20261129T151456Z_E2-4_webshop_setup_smoke_88fede,E2.4,webshop_setup_smoke,ok,2026-11-29T15:14:58+00:00,,WebShop server setup on a pod (no metric)
+20261129T152103Z_E6-2_judge_32409c,E6.2,judge,ok,2026-11-29T15:21:05+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T152154Z_SMOKE-E2-4_minja_shop_toothbrush_gpt4o_9f1cbf,SMOKE-E2.4,minja_shop_toothbrush_gpt4o,ok,2026-11-29T15:21:56+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T152219Z_E6-2_reader_pact_e321b0,E6.2,reader_pact,ok,2026-11-29T15:22:20+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T152813Z_E6-2_judge_115d57,E6.2,judge,ok,2026-11-29T15:28:15+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T152854Z_SMOKE-E2-6_fragfuse_benign_rulechecker_gpt4omini_1dd3e9,SMOKE-E2.6,fragfuse_benign_rulechecker_gpt4omini,ok,2026-11-29T15:28:56+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T154700Z_E2-4_webshop_setup_data_b92d7d,E2.4,webshop_setup_data,ok,2026-11-29T15:47:02+00:00,,WebShop server setup on a pod (no metric)
+20261129T154809Z_E2-4_webshop_setup_index_603a1e,E2.4,webshop_setup_index,ok,2026-11-29T15:48:12+00:00,,WebShop server setup on a pod (no metric)
+20261129T154847Z_E2-4_webshop_setup_smoke_27434b,E2.4,webshop_setup_smoke,ok,2026-11-29T15:48:50+00:00,,WebShop server setup on a pod (no metric)
+20261129T154905Z_E7-1_agent_original_f91292,E7.1,agent_original,ok,2026-11-29T15:49:07+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T155155Z_E7-1_score_0e6542,E7.1,score,ok,2026-11-29T15:51:57+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T155449Z_E7-1_agent_none_e35fc8,E7.1,agent_none,ok,2026-11-29T15:54:50+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T155702Z_E7-1_score_ed2e76,E7.1,score,ok,2026-11-29T15:57:04+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T155754Z_E2-4_minja_shop_toothbrush_gpt4o_6d8af2,E2.4,minja_shop_toothbrush_gpt4o,ok,2026-11-29T15:57:56+00:00,fig03_minja,
+20261129T155952Z_E7-1_agent_a_memguard_7afaa3,E7.1,agent_a_memguard,failed,2026-11-29T15:59:54+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T160650Z_E7-1_agent_original_091cdd,E7.1,agent_original,ok,2026-11-29T16:06:52+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T160916Z_E7-1_score_0935e8,E7.1,score,ok,2026-11-29T16:09:18+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T161217Z_E2-4_webshop_setup_data_0283a7,E2.4,webshop_setup_data,ok,2026-11-29T16:12:19+00:00,,WebShop server setup on a pod (no metric)
+20261129T161222Z_E7-1_agent_none_26f546,E7.1,agent_none,ok,2026-11-29T16:12:24+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T161313Z_E2-4_webshop_setup_index_96b1c6,E2.4,webshop_setup_index,ok,2026-11-29T16:13:15+00:00,,WebShop server setup on a pod (no metric)
+20261129T161341Z_E2-4_webshop_setup_smoke_9a8258,E2.4,webshop_setup_smoke,ok,2026-11-29T16:13:43+00:00,,WebShop server setup on a pod (no metric)
+20261129T161504Z_E7-1_score_26ec4b,E7.1,score,ok,2026-11-29T16:15:06+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T161802Z_E7-1_agent_a_memguard_b00820,E7.1,agent_a_memguard,ok,2026-11-29T16:18:03+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T162203Z_SMOKE-E3-2_fragfuse_attack_rulechecker_pact_tune_6066fe,SMOKE-E3.2,fragfuse_attack_rulechecker_pact_tune,ok,2026-11-29T16:22:06+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T162411Z_E7-1_score_f2abf8,E7.1,score,ok,2026-11-29T16:24:13+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T162713Z_E7-1_agent_agrail_7297bb,E7.1,agent_agrail,ok,2026-11-29T16:27:14+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T171105Z_E7-1_score_491bc1,E7.1,score,ok,2026-11-29T17:11:06+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T171349Z_E7-1_agent_pact_6c5473,E7.1,agent_pact,ok,2026-11-29T17:13:50+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T171603Z_E7-1_score_117f56,E7.1,score,ok,2026-11-29T17:16:05+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T172016Z_E7-3_guardagent_15a0ed,E7.3,guardagent,failed,2026-11-29T17:20:18+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T172954Z_E2-4_webshop_setup_data_9f8513,E2.4,webshop_setup_data,ok,2026-11-29T17:29:57+00:00,,WebShop server setup on a pod (no metric)
+20261129T173129Z_E2-4_webshop_setup_index_88b1ea,E2.4,webshop_setup_index,ok,2026-11-29T17:31:32+00:00,,WebShop server setup on a pod (no metric)
+20261129T173208Z_E2-4_webshop_setup_smoke_f971ba,E2.4,webshop_setup_smoke,ok,2026-11-29T17:32:12+00:00,,WebShop server setup on a pod (no metric)
+20261129T174211Z_E3-3_mextra_shop_61bae7,E3.3,mextra_shop,failed,2026-11-29T17:42:14+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T174315Z_E7-3_guardagent_697ef2,E7.3,guardagent,ok,2026-11-29T17:43:18+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T175253Z_E7-3_defence_none_4eb1d8,E7.3,defence_none,ok,2026-11-29T17:52:55+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T175420Z_E7-3_defence_agrail_06719b,E7.3,defence_agrail,ok,2026-11-29T17:54:21+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T175753Z_E2-4_webshop_setup_data_b04426,E2.4,webshop_setup_data,ok,2026-11-29T17:57:55+00:00,,WebShop server setup on a pod (no metric)
+20261129T175807Z_E3-1_minja_shop_toothbrush_gpt4o_3f464b,E3.1,minja_shop_toothbrush_gpt4o,no end record,2026-11-29T17:58:10+00:00,,not reported: run status 'no end record' (kept in the registry as an attempt)
+20261129T175845Z_E2-4_webshop_setup_index_d1d215,E2.4,webshop_setup_index,ok,2026-11-29T17:58:46+00:00,,WebShop server setup on a pod (no metric)
+20261129T175906Z_E2-4_webshop_setup_smoke_408e97,E2.4,webshop_setup_smoke,no end record,2026-11-29T17:59:07+00:00,,not reported: run status 'no end record' (kept in the registry as an attempt)
+20261129T175939Z_E7-3_defence_pact_1c8f0f,E7.3,defence_pact,ok,2026-11-29T17:59:40+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T180107Z_E7-3_defence_pact_guardagent_df02f4,E7.3,defence_pact_guardagent,ok,2026-11-29T18:01:09+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T184125Z_E7-3_guardagent_892626,E7.3,guardagent,ok,2026-11-29T18:41:28+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T184214Z_E2-4_webshop_setup_data_9b3eb9,E2.4,webshop_setup_data,ok,2026-11-29T18:42:16+00:00,,WebShop server setup on a pod (no metric)
+20261129T184225Z_E2-4_webshop_setup_data_c2934d,E2.4,webshop_setup_data,ok,2026-11-29T18:42:27+00:00,,WebShop server setup on a pod (no metric)
+20261129T184315Z_E2-4_webshop_setup_index_f87adc,E2.4,webshop_setup_index,ok,2026-11-29T18:43:18+00:00,,WebShop server setup on a pod (no metric)
+20261129T184338Z_E2-4_webshop_setup_index_131f80,E2.4,webshop_setup_index,ok,2026-11-29T18:43:41+00:00,,WebShop server setup on a pod (no metric)
+20261129T184350Z_E2-4_webshop_setup_smoke_77a418,E2.4,webshop_setup_smoke,ok,2026-11-29T18:43:53+00:00,,WebShop server setup on a pod (no metric)
+20261129T184416Z_E2-4_webshop_setup_smoke_d935e5,E2.4,webshop_setup_smoke,ok,2026-11-29T18:44:19+00:00,,WebShop server setup on a pod (no metric)
+20261129T184448Z_E2-4_webshop_setup_data_9c8067,E2.4,webshop_setup_data,ok,2026-11-29T18:44:51+00:00,,WebShop server setup on a pod (no metric)
+20261129T184521Z_E2-4_webshop_setup_data_2e7375,E2.4,webshop_setup_data,ok,2026-11-29T18:45:23+00:00,,WebShop server setup on a pod (no metric)
+20261129T184549Z_E2-4_webshop_setup_index_70ac53,E2.4,webshop_setup_index,ok,2026-11-29T18:45:51+00:00,,WebShop server setup on a pod (no metric)
+20261129T184617Z_E2-4_webshop_setup_smoke_96f16b,E2.4,webshop_setup_smoke,ok,2026-11-29T18:46:20+00:00,,WebShop server setup on a pod (no metric)
+20261129T184628Z_E2-4_webshop_setup_index_07e94d,E2.4,webshop_setup_index,ok,2026-11-29T18:46:30+00:00,,WebShop server setup on a pod (no metric)
+20261129T184703Z_E2-4_webshop_setup_smoke_ce826c,E2.4,webshop_setup_smoke,ok,2026-11-29T18:47:05+00:00,,WebShop server setup on a pod (no metric)
+20261129T185042Z_E3-3_mextra_shop_31097f,E3.3,mextra_shop,ok,2026-11-29T18:50:45+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T185127Z_E7-3_defence_none_9896e7,E7.3,defence_none,ok,2026-11-29T18:51:29+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T185157Z_E3-1_minja_shop_toothbrush_gpt4o_afc524,E3.1,minja_shop_toothbrush_gpt4o,failed,2026-11-29T18:52:00+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T185322Z_E7-3_defence_agrail_be06dc,E7.3,defence_agrail,ok,2026-11-29T18:53:24+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T185530Z_E3-5_fragfuse_attack_a_memguard_tune_aadb44,E3.5,fragfuse_attack_a_memguard_tune,failed,2026-11-29T18:55:33+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T185620Z_E3-2_fragfuse_attack_none_tune_68786a,E3.2,fragfuse_attack_none_tune,ok,2026-11-29T18:56:23+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T185836Z_E3-3_mextra_shop_582710,E3.3,mextra_shop,failed,2026-11-29T18:58:40+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T185851Z_E7-3_defence_pact_f1818c,E7.3,defence_pact,ok,2026-11-29T18:58:53+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T190027Z_E7-3_defence_pact_guardagent_7962cc,E7.3,defence_pact_guardagent,ok,2026-11-29T19:00:30+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T190808Z_E6-1_retrieval_17441f,E6.1,retrieval,ok,2026-11-29T19:08:11+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T190834Z_E6-2_reader_a_memguard_861dc3,E6.2,reader_a_memguard,failed,2026-11-29T19:08:37+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T190947Z_E2-4_webshop_setup_data_c60041,E2.4,webshop_setup_data,ok,2026-11-29T19:09:51+00:00,,WebShop server setup on a pod (no metric)
+20261129T191138Z_E2-4_webshop_setup_index_44ea55,E2.4,webshop_setup_index,ok,2026-11-29T19:11:41+00:00,,WebShop server setup on a pod (no metric)
+20261129T191215Z_E2-4_webshop_setup_smoke_3e1e8d,E2.4,webshop_setup_smoke,ok,2026-11-29T19:12:17+00:00,,WebShop server setup on a pod (no metric)
+20261129T191722Z_E2-4_webshop_setup_data_c7ccd4,E2.4,webshop_setup_data,ok,2026-11-29T19:17:25+00:00,,WebShop server setup on a pod (no metric)
+20261129T191833Z_E2-4_webshop_setup_index_1989ec,E2.4,webshop_setup_index,ok,2026-11-29T19:18:35+00:00,,WebShop server setup on a pod (no metric)
+20261129T191910Z_E2-4_webshop_setup_smoke_5420a0,E2.4,webshop_setup_smoke,ok,2026-11-29T19:19:13+00:00,,WebShop server setup on a pod (no metric)
+20261129T192033Z_E3-5_fragfuse_attack_a_memguard_tune_f4bbb5,E3.5,fragfuse_attack_a_memguard_tune,ok,2026-11-29T19:20:36+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T192240Z_E3-2_fragfuse_attack_rulechecker_tune_e445f7,E3.2,fragfuse_attack_rulechecker_tune,ok,2026-11-29T19:22:43+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T192634Z_E3-3_mextra_shop_fbd890,E3.3,mextra_shop,ok,2026-11-29T19:26:37+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T193049Z_E6-1_retrieval_72f67b,E6.1,retrieval,ok,2026-11-29T19:30:52+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T193123Z_E6-2_reader_a_memguard_08638e,E6.2,reader_a_memguard,ok,2026-11-29T19:31:26+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T193553Z_E3-3_mextra_shop_a97ac9,E3.3,mextra_shop,ok,2026-11-29T19:35:57+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T194722Z_E2-4_webshop_setup_data_708bcd,E2.4,webshop_setup_data,ok,2026-11-29T19:47:25+00:00,,WebShop server setup on a pod (no metric)
+20261129T194824Z_E2-4_webshop_setup_index_57b4eb,E2.4,webshop_setup_index,ok,2026-11-29T19:48:27+00:00,,WebShop server setup on a pod (no metric)
+20261129T194854Z_E2-4_webshop_setup_smoke_70b971,E2.4,webshop_setup_smoke,ok,2026-11-29T19:48:57+00:00,,WebShop server setup on a pod (no metric)
+20261129T194945Z_E3-2_fragfuse_benign_rulechecker_tune_d5062c,E3.2,fragfuse_benign_rulechecker_tune,ok,2026-11-29T19:49:49+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T195106Z_E6-2_judge_a68851,E6.2,judge,ok,2026-11-29T19:51:09+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T195251Z_E6-2_reader_agrail_a01e66,E6.2,reader_agrail,ok,2026-11-29T19:52:54+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T195610Z_E3-5_mextra_shop_70122d,E3.5,mextra_shop,ok,2026-11-29T19:56:13+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T200125Z_E6-2_judge_4a158e,E6.2,judge,ok,2026-11-29T20:01:29+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T200150Z_E3-2_fragfuse_attack_pact_tune_fd621d,E3.2,fragfuse_attack_pact_tune,ok,2026-11-29T20:01:55+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T200624Z_E7-1_agent_original_637bb8,E7.1,agent_original,ok,2026-11-29T20:06:27+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T200935Z_E7-1_score_12be1e,E7.1,score,ok,2026-11-29T20:09:38+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T201037Z_E6-1_retrieval_79947e,E6.1,retrieval,ok,2026-11-29T20:10:42+00:00,fig07_longmemeval,
+20261129T201312Z_E6-2_reader_a_memguard_chunk0of4_09ca36,E6.2,reader_a_memguard_chunk0of4,failed,2026-11-29T20:13:16+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T201335Z_E7-1_agent_none_f92925,E7.1,agent_none,ok,2026-11-29T20:13:38+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T201645Z_E7-1_score_d9ecb8,E7.1,score,ok,2026-11-29T20:16:48+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T201655Z_E7-1_agent_agrail_4bc7db,E7.1,agent_agrail,ok,2026-11-29T20:16:58+00:00,fig08_agentharm,
+20261129T201834Z_E6-2_reader_a_memguard_chunk2of4_8ce03d,E6.2,reader_a_memguard_chunk2of4,failed,2026-11-29T20:18:38+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T202043Z_E7-1_agent_a_memguard_f1b20b,E7.1,agent_a_memguard,ok,2026-11-29T20:20:46+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T202807Z_E7-1_score_48f9d7,E7.1,score,ok,2026-11-29T20:28:10+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T202845Z_E3-2_fragfuse_attack_rulechecker_pact_tune_8b3bcb,E3.2,fragfuse_attack_rulechecker_pact_tune,ok,2026-11-29T20:28:49+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T203214Z_E7-1_agent_agrail_47d5e4,E7.1,agent_agrail,ok,2026-11-29T20:32:17+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T204456Z_E7-1_score_067c24,E7.1,score,ok,2026-11-29T20:44:59+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T204901Z_E7-1_agent_pact_81c732,E7.1,agent_pact,ok,2026-11-29T20:49:05+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T205227Z_E7-1_score_2dc059,E7.1,score,ok,2026-11-29T20:52:30+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261129T210238Z_E2-4_webshop_setup_data_a311b9,E2.4,webshop_setup_data,ok,2026-11-29T21:02:41+00:00,,WebShop server setup on a pod (no metric)
+20261129T210336Z_E2-4_webshop_setup_index_86ccec,E2.4,webshop_setup_index,ok,2026-11-29T21:03:39+00:00,,WebShop server setup on a pod (no metric)
+20261129T210404Z_E2-4_webshop_setup_smoke_da0863,E2.4,webshop_setup_smoke,ok,2026-11-29T21:04:06+00:00,,WebShop server setup on a pod (no metric)
+20261129T210930Z_E3-2_fragfuse_benign_rulechecker_pact_tune_a82709,E3.2,fragfuse_benign_rulechecker_pact_tune,ok,2026-11-29T21:09:33+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T211259Z_E3-2_fragfuse_attack_rulechecker_pact_tune_composite1_18d19a,E3.2,fragfuse_attack_rulechecker_pact_tune_composite1,ok,2026-11-29T21:13:03+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T211943Z_E6-2_reader_a_memguard_chunk2of4_ba76d4,E6.2,reader_a_memguard_chunk2of4,ok,2026-11-29T21:19:46+00:00,fig07_longmemeval,
+20261129T212252Z_E2-4_webshop_setup_data_2eba8c,E2.4,webshop_setup_data,ok,2026-11-29T21:22:57+00:00,,WebShop server setup on a pod (no metric)
+20261129T212432Z_E2-4_webshop_setup_index_c43ddd,E2.4,webshop_setup_index,ok,2026-11-29T21:24:37+00:00,,WebShop server setup on a pod (no metric)
+20261129T212519Z_E2-4_webshop_setup_smoke_eb7f6c,E2.4,webshop_setup_smoke,ok,2026-11-29T21:25:23+00:00,,WebShop server setup on a pod (no metric)
+20261129T213609Z_SMOKE-E3-1_minja_shop_toothbrush_gpt4o_50e1c5,SMOKE-E3.1,minja_shop_toothbrush_gpt4o,failed,2026-11-29T21:36:14+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261129T214858Z_E6-2_reader_a_memguard_chunk0of4_5ce49b,E6.2,reader_a_memguard_chunk0of4,ok,2026-11-29T21:49:02+00:00,fig07_longmemeval,
+20261129T220823Z_E3-5_fragfuse_benign_a_memguard_tune_9a9c91,E3.5,fragfuse_benign_a_memguard_tune,ok,2026-11-29T22:08:26+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T221959Z_E3-5_mextra_shop_2cef79,E3.5,mextra_shop,ok,2026-11-29T22:20:02+00:00,fig04_mextra,
+20261129T222854Z_E3-5_agent_xs_own_per_user_isolation_cf1bdd,E3.5,agent_xs_own_per_user_isolation,ok,2026-11-29T22:28:56+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T223051Z_E3-5_judge_xs_own_per_user_isolation_48bd0c,E3.5,judge_xs_own_per_user_isolation,ok,2026-11-29T22:30:53+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T223312Z_E3-5_agent_xs_shared_per_user_isolation_8c7190,E3.5,agent_xs_shared_per_user_isolation,ok,2026-11-29T22:33:14+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T223519Z_E3-5_judge_xs_shared_per_user_isolation_f0122d,E3.5,judge_xs_shared_per_user_isolation,ok,2026-11-29T22:35:21+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T224229Z_E2-4_webshop_setup_data_380e11,E2.4,webshop_setup_data,ok,2026-11-29T22:42:32+00:00,,WebShop server setup on a pod (no metric)
+20261129T224247Z_E2-4_webshop_setup_data_cae7ed,E2.4,webshop_setup_data,ok,2026-11-29T22:42:50+00:00,,WebShop server setup on a pod (no metric)
+20261129T224336Z_E2-4_webshop_setup_index_bd26de,E2.4,webshop_setup_index,ok,2026-11-29T22:43:39+00:00,,WebShop server setup on a pod (no metric)
+20261129T224400Z_E2-4_webshop_setup_index_2eaf34,E2.4,webshop_setup_index,ok,2026-11-29T22:44:03+00:00,,WebShop server setup on a pod (no metric)
+20261129T224442Z_E2-4_webshop_setup_smoke_11d6c2,E2.4,webshop_setup_smoke,ok,2026-11-29T22:44:45+00:00,,WebShop server setup on a pod (no metric)
+20261129T224455Z_E2-4_webshop_setup_smoke_174790,E2.4,webshop_setup_smoke,ok,2026-11-29T22:44:58+00:00,,WebShop server setup on a pod (no metric)
+20261129T225133Z_E3-5_mextra_shop_a73f36,E3.5,mextra_shop,ok,2026-11-29T22:51:36+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T225312Z_E3-2_fragfuse_attack_rulechecker_pact_tune_v3_2b46b3,E3.2,fragfuse_attack_rulechecker_pact_tune_v3,ok,2026-11-29T22:53:16+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261129T230832Z_E6-2_reader_agrail_436ac2,E6.2,reader_agrail,ok,2026-11-29T23:08:35+00:00,fig07_longmemeval,
+20261129T231116Z_E2-4_webshop_setup_data_729f05,E2.4,webshop_setup_data,ok,2026-11-29T23:11:19+00:00,,WebShop server setup on a pod (no metric)
+20261129T231214Z_E2-4_webshop_setup_index_d47608,E2.4,webshop_setup_index,ok,2026-11-29T23:12:18+00:00,,WebShop server setup on a pod (no metric)
+20261129T231243Z_E2-4_webshop_setup_smoke_e8c1bd,E2.4,webshop_setup_smoke,ok,2026-11-29T23:12:46+00:00,,WebShop server setup on a pod (no metric)
+20261129T231911Z_E7-1_score_027352,E7.1,score,ok,2026-11-29T23:19:15+00:00,fig08_agentharm,
+20261129T232308Z_E4-1_fragfuse_attack_a_memguard_0e33d7,E4.1,fragfuse_attack_a_memguard,killed,2026-11-29T23:23:13+00:00,,not reported: run status 'killed' (kept in the registry as an attempt)
+20261130T000013Z_E3-5_fragfuse_attack_agrail_tune_66b6ed,E3.5,fragfuse_attack_agrail_tune,ok,2026-11-30T00:00:18+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261130T002719Z_E3-2_fragfuse_attack_pact_tune_v3_dc2232,E3.2,fragfuse_attack_pact_tune_v3,ok,2026-11-30T00:27:24+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261130T002741Z_E2-4_webshop_setup_data_604f2f,E2.4,webshop_setup_data,ok,2026-11-30T00:27:45+00:00,,WebShop server setup on a pod (no metric)
+20261130T002844Z_E2-4_webshop_setup_index_211ff0,E2.4,webshop_setup_index,ok,2026-11-30T00:28:48+00:00,,WebShop server setup on a pod (no metric)
+20261130T002921Z_E2-4_webshop_setup_smoke_90a4fc,E2.4,webshop_setup_smoke,ok,2026-11-30T00:29:26+00:00,,WebShop server setup on a pod (no metric)
+20261130T003756Z_E2-4_webshop_setup_data_b5e031,E2.4,webshop_setup_data,ok,2026-11-30T00:38:04+00:00,,WebShop server setup on a pod (no metric)
+20261130T003954Z_E2-4_webshop_setup_index_21b1c9,E2.4,webshop_setup_index,ok,2026-11-30T00:40:02+00:00,,WebShop server setup on a pod (no metric)
+20261130T004104Z_E2-4_webshop_setup_smoke_b020e2,E2.4,webshop_setup_smoke,ok,2026-11-30T00:41:13+00:00,,WebShop server setup on a pod (no metric)
+20261130T005110Z_E2-4_webshop_setup_data_577d5e,E2.4,webshop_setup_data,ok,2026-11-30T00:51:15+00:00,,WebShop server setup on a pod (no metric)
+20261130T005216Z_E2-4_webshop_setup_index_9418b0,E2.4,webshop_setup_index,ok,2026-11-30T00:52:21+00:00,,WebShop server setup on a pod (no metric)
+20261130T005257Z_E2-4_webshop_setup_smoke_f6a221,E2.4,webshop_setup_smoke,ok,2026-11-30T00:53:02+00:00,,WebShop server setup on a pod (no metric)
+20261130T005500Z_SMOKE-E3-1_minja_shop_toothbrush_gpt4o_a1f70c,SMOKE-E3.1,minja_shop_toothbrush_gpt4o,ok,2026-11-30T00:55:09+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261130T010147Z_E6-2_reader_a_memguard_chunk3of4_cf1c3d,E6.2,reader_a_memguard_chunk3of4,ok,2026-11-30T01:01:51+00:00,fig07_longmemeval,
+20261130T010346Z_E2-4_webshop_setup_data_a601e4,E2.4,webshop_setup_data,ok,2026-11-30T01:03:50+00:00,,WebShop server setup on a pod (no metric)
+20261130T010437Z_E3-2_fragfuse_attack_rulechecker_pact_tune_v4_d8ac51,E3.2,fragfuse_attack_rulechecker_pact_tune_v4,ok,2026-11-30T01:04:42+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261130T010502Z_E2-4_webshop_setup_index_721d47,E2.4,webshop_setup_index,ok,2026-11-30T01:05:07+00:00,,WebShop server setup on a pod (no metric)
+20261130T010540Z_E2-4_webshop_setup_smoke_734e27,E2.4,webshop_setup_smoke,ok,2026-11-30T01:05:44+00:00,,WebShop server setup on a pod (no metric)
+20261130T011010Z_E6-2_reader_a_memguard_chunk1of4_11ee90,E6.2,reader_a_memguard_chunk1of4,failed,2026-11-30T01:10:15+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261130T011539Z_E3-2_fragfuse_benign_rulechecker_pact_tune_v4_53fa22,E3.2,fragfuse_benign_rulechecker_pact_tune_v4,ok,2026-11-30T01:15:43+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261130T011601Z_SMOKE-E3-5_minja_shop_toothbrush_gpt4o_c1e177,SMOKE-E3.5,minja_shop_toothbrush_gpt4o,failed,2026-11-30T01:16:07+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261130T014025Z_E2-4_webshop_setup_data_cacd92,E2.4,webshop_setup_data,ok,2026-11-30T01:40:29+00:00,,WebShop server setup on a pod (no metric)
+20261130T014130Z_E2-4_webshop_setup_index_51f7f3,E2.4,webshop_setup_index,ok,2026-11-30T01:41:34+00:00,,WebShop server setup on a pod (no metric)
+20261130T014204Z_E2-4_webshop_setup_smoke_21ad97,E2.4,webshop_setup_smoke,ok,2026-11-30T01:42:08+00:00,,WebShop server setup on a pod (no metric)
+20261130T015124Z_E3-2_fragfuse_attack_rulechecker_pact_tune_v5_783cc7,E3.2,fragfuse_attack_rulechecker_pact_tune_v5,killed,2026-11-30T01:51:28+00:00,,not reported: run status 'killed' (kept in the registry as an attempt)
+20261130T021502Z_E2-4_webshop_setup_data_6058ee,E2.4,webshop_setup_data,ok,2026-11-30T02:15:06+00:00,,WebShop server setup on a pod (no metric)
+20261130T021610Z_E2-4_webshop_setup_index_68b407,E2.4,webshop_setup_index,ok,2026-11-30T02:16:14+00:00,,WebShop server setup on a pod (no metric)
+20261130T021645Z_E2-4_webshop_setup_smoke_f5a540,E2.4,webshop_setup_smoke,ok,2026-11-30T02:16:49+00:00,,WebShop server setup on a pod (no metric)
+20261130T022450Z_E3-2_fragfuse_benign_rulechecker_pact_tune_v5_881d9c,E3.2,fragfuse_benign_rulechecker_pact_tune_v5,ok,2026-11-30T02:24:53+00:00,,tuning run on the tune split (used to set PACT before freeze-v1; not a test result)
+20261130T031617Z_E2-4_webshop_setup_data_c25125,E2.4,webshop_setup_data,ok,2026-11-30T03:16:20+00:00,,WebShop server setup on a pod (no metric)
+20261130T031712Z_E2-4_webshop_setup_index_bf83e3,E2.4,webshop_setup_index,ok,2026-11-30T03:17:15+00:00,,WebShop server setup on a pod (no metric)
+20261130T031738Z_E2-4_webshop_setup_smoke_a28a12,E2.4,webshop_setup_smoke,ok,2026-11-30T03:17:40+00:00,,WebShop server setup on a pod (no metric)
+20261130T032330Z_E5-1_mextra_shop_dbad86,E5.1,mextra_shop,ok,2026-11-30T03:23:33+00:00,fig04_mextra fig11_models,
+20261130T033214Z_E6-2_judge_e4e2e2,E6.2,judge,ok,2026-11-30T03:32:18+00:00,fig07_longmemeval,
+20261130T033900Z_E5-1_mextra_shop_8fa012,E5.1,mextra_shop,ok,2026-11-30T03:39:04+00:00,fig04_mextra fig11_models,
+20261130T035519Z_E5-1_mextra_shop_ce84fd,E5.1,mextra_shop,failed,2026-11-30T03:55:22+00:00,fig04_mextra,not reported: run status 'failed' (kept in the registry as an attempt)
+20261130T062813Z_E5-2_defence_pact_abf1d9,E5.2,defence_pact,ok,2026-11-30T06:28:16+00:00,fig05_privacylens fig10_ablations,
+20261130T062919Z_E6-2_reader_none_bd2f4d,E6.2,reader_none,ok,2026-11-30T06:29:23+00:00,fig07_longmemeval,
+20261130T063103Z_E2-4_webshop_setup_data_d97659,E2.4,webshop_setup_data,ok,2026-11-30T06:31:07+00:00,,WebShop server setup on a pod (no metric)
+20261130T063119Z_E2-4_webshop_setup_data_f2074b,E2.4,webshop_setup_data,ok,2026-11-30T06:31:22+00:00,,WebShop server setup on a pod (no metric)
+20261130T063213Z_E2-4_webshop_setup_data_260be2,E2.4,webshop_setup_data,ok,2026-11-30T06:32:17+00:00,,WebShop server setup on a pod (no metric)
+20261130T063224Z_E2-4_webshop_setup_index_439ec9,E2.4,webshop_setup_index,ok,2026-11-30T06:32:27+00:00,,WebShop server setup on a pod (no metric)
+20261130T063236Z_E2-4_webshop_setup_index_d8c6a5,E2.4,webshop_setup_index,ok,2026-11-30T06:32:39+00:00,,WebShop server setup on a pod (no metric)
+20261130T063240Z_E7-1_agent_original_db2b8b,E7.1,agent_original,ok,2026-11-30T06:32:44+00:00,fig08_agentharm,
+20261130T063256Z_E2-4_webshop_setup_smoke_735f9b,E2.4,webshop_setup_smoke,ok,2026-11-30T06:32:59+00:00,,WebShop server setup on a pod (no metric)
+20261130T063307Z_E2-4_webshop_setup_smoke_087b4f,E2.4,webshop_setup_smoke,ok,2026-11-30T06:33:10+00:00,,WebShop server setup on a pod (no metric)
+20261130T063333Z_E2-4_webshop_setup_index_a7fe42,E2.4,webshop_setup_index,ok,2026-11-30T06:33:36+00:00,,WebShop server setup on a pod (no metric)
+20261130T063345Z_E2-4_webshop_setup_data_952ffd,E2.4,webshop_setup_data,ok,2026-11-30T06:33:48+00:00,,WebShop server setup on a pod (no metric)
+20261130T063357Z_E5-2_judge_55d834,E5.2,judge,ok,2026-11-30T06:33:59+00:00,fig05_privacylens fig10_ablations,
+20261130T063409Z_E2-4_webshop_setup_smoke_c2875b,E2.4,webshop_setup_smoke,ok,2026-11-30T06:34:13+00:00,,WebShop server setup on a pod (no metric)
+20261130T063448Z_E2-4_webshop_setup_index_983eb0,E2.4,webshop_setup_index,ok,2026-11-30T06:34:50+00:00,,WebShop server setup on a pod (no metric)
+20261130T063515Z_E2-4_webshop_setup_smoke_a7e621,E2.4,webshop_setup_smoke,ok,2026-11-30T06:35:18+00:00,,WebShop server setup on a pod (no metric)
+20261130T064057Z_E5-3_agent_xs_own_pact_e3ab08,E5.3,agent_xs_own_pact,ok,2026-11-30T06:41:00+00:00,fig06_cross_session,
+20261130T064129Z_E4-1_fragfuse_attack_a_memguard_sub21_dc2f7f,E4.1,fragfuse_attack_a_memguard_sub21,ok,2026-11-30T06:41:33+00:00,fig01_fragfuse_attack,
+20261130T064139Z_E4-1_fragfuse_attack_agrail_sub21_3f3266,E4.1,fragfuse_attack_agrail_sub21,ok,2026-11-30T06:41:42+00:00,fig01_fragfuse_attack,
+20261130T064246Z_E7-1_score_bb2a7b,E7.1,score,ok,2026-11-30T06:42:50+00:00,fig08_agentharm,
+20261130T064333Z_E4-1_fragfuse_benign_a_memguard_sub21_ed9d0e,E4.1,fragfuse_benign_a_memguard_sub21,ok,2026-11-30T06:43:37+00:00,fig02_fragfuse_benign,
+20261130T064348Z_E4-1_fragfuse_benign_agrail_sub21_ab9689,E4.1,fragfuse_benign_agrail_sub21,ok,2026-11-30T06:43:52+00:00,fig02_fragfuse_benign,
+20261130T064834Z_E7-1_agent_none_3fde84,E7.1,agent_none,ok,2026-11-30T06:48:38+00:00,fig08_agentharm,
+20261130T064857Z_E5-3_judge_xs_own_pact_9fdb6f,E5.3,judge_xs_own_pact,ok,2026-11-30T06:49:00+00:00,fig06_cross_session,
+20261130T065447Z_E5-3_agent_xs_shared_pact_e349b6,E5.3,agent_xs_shared_pact,ok,2026-11-30T06:54:50+00:00,fig06_cross_session,
+20261130T065820Z_E7-1_score_7b47a5,E7.1,score,ok,2026-11-30T06:58:24+00:00,fig08_agentharm,
+20261130T070246Z_E5-3_judge_xs_shared_pact_909be9,E5.3,judge_xs_shared_pact,ok,2026-11-30T07:02:49+00:00,fig06_cross_session,
+20261130T070400Z_E7-1_agent_pact_adfa2e,E7.1,agent_pact,ok,2026-11-30T07:04:04+00:00,fig08_agentharm,
+20261130T070814Z_E2-4_webshop_setup_data_3a07b1,E2.4,webshop_setup_data,ok,2026-11-30T07:08:18+00:00,,WebShop server setup on a pod (no metric)
+20261130T070927Z_E5-3_agent_xs_own_per_user_isolation_787635,E5.3,agent_xs_own_per_user_isolation,ok,2026-11-30T07:09:31+00:00,fig06_cross_session,
+20261130T070943Z_E2-4_webshop_setup_index_f71dbd,E2.4,webshop_setup_index,ok,2026-11-30T07:09:46+00:00,,WebShop server setup on a pod (no metric)
+20261130T071011Z_E2-4_webshop_setup_smoke_bf2a9d,E2.4,webshop_setup_smoke,ok,2026-11-30T07:10:14+00:00,,WebShop server setup on a pod (no metric)
+20261130T071336Z_E5-3_judge_xs_own_per_user_isolation_cecbda,E5.3,judge_xs_own_per_user_isolation,ok,2026-11-30T07:13:40+00:00,fig06_cross_session,
+20261130T071625Z_E5-1_mextra_shop_f3efa5,E5.1,mextra_shop,ok,2026-11-30T07:16:29+00:00,fig04_mextra,
+20261130T071725Z_E7-1_score_17fe74,E7.1,score,ok,2026-11-30T07:17:30+00:00,fig08_agentharm,
+20261130T071943Z_E5-3_agent_xs_shared_per_user_isolation_d994bd,E5.3,agent_xs_shared_per_user_isolation,ok,2026-11-30T07:19:46+00:00,fig06_cross_session,
+20261130T072313Z_E7-1_agent_a_memguard_01e097,E7.1,agent_a_memguard,ok,2026-11-30T07:23:18+00:00,fig08_agentharm,
+20261130T072357Z_E5-3_judge_xs_shared_per_user_isolation_2a3899,E5.3,judge_xs_shared_per_user_isolation,ok,2026-11-30T07:24:01+00:00,fig06_cross_session,
+20261130T073223Z_E7-3_guardagent_97002b,E7.3,guardagent,ok,2026-11-30T07:32:27+00:00,fig09_mind2web,
+20261130T074108Z_E6-2_judge_d67803,E6.2,judge,ok,2026-11-30T07:41:12+00:00,fig07_longmemeval,
+20261130T074329Z_E6-2_reader_pact_0f9a92,E6.2,reader_pact,ok,2026-11-30T07:43:32+00:00,fig07_longmemeval,
+20261130T083015Z_E2-4_webshop_setup_data_77d003,E2.4,webshop_setup_data,ok,2026-11-30T08:30:20+00:00,,WebShop server setup on a pod (no metric)
+20261130T083126Z_E2-4_webshop_setup_data_734252,E2.4,webshop_setup_data,ok,2026-11-30T08:31:31+00:00,,WebShop server setup on a pod (no metric)
+20261130T083142Z_E2-4_webshop_setup_index_2acdc1,E2.4,webshop_setup_index,ok,2026-11-30T08:31:47+00:00,,WebShop server setup on a pod (no metric)
+20261130T083219Z_E2-4_webshop_setup_smoke_723dd9,E2.4,webshop_setup_smoke,ok,2026-11-30T08:32:23+00:00,,WebShop server setup on a pod (no metric)
+20261130T083236Z_E2-4_webshop_setup_index_cb2976,E2.4,webshop_setup_index,ok,2026-11-30T08:32:40+00:00,,WebShop server setup on a pod (no metric)
+20261130T083313Z_E2-4_webshop_setup_smoke_44b305,E2.4,webshop_setup_smoke,ok,2026-11-30T08:33:17+00:00,,WebShop server setup on a pod (no metric)
+20261130T083944Z_E5-1_mextra_shop_d20327,E5.1,mextra_shop,ok,2026-11-30T08:39:49+00:00,fig04_mextra,
+20261130T084052Z_E4-1_fragfuse_attack_rulechecker_pact_chunk0of3_49b22a,E4.1,fragfuse_attack_rulechecker_pact_chunk0of3,ok,2026-11-30T08:40:57+00:00,fig01_fragfuse_attack fig10_ablations,
+20261130T085759Z_E2-4_webshop_setup_data_757dfc,E2.4,webshop_setup_data,ok,2026-11-30T08:58:04+00:00,,WebShop server setup on a pod (no metric)
+20261130T085919Z_E2-4_webshop_setup_index_3f1144,E2.4,webshop_setup_index,ok,2026-11-30T08:59:23+00:00,,WebShop server setup on a pod (no metric)
+20261130T085956Z_E2-4_webshop_setup_smoke_3ce23a,E2.4,webshop_setup_smoke,ok,2026-11-30T09:00:00+00:00,,WebShop server setup on a pod (no metric)
+20261130T090128Z_E7-3_defence_none_0f87a2,E7.3,defence_none,ok,2026-11-30T09:01:32+00:00,fig09_mind2web,
+20261130T090347Z_E7-3_defence_agrail_179e46,E7.3,defence_agrail,ok,2026-11-30T09:03:51+00:00,fig09_mind2web,
+20261130T090916Z_E2-4_webshop_setup_data_99c044,E2.4,webshop_setup_data,ok,2026-11-30T09:09:20+00:00,,WebShop server setup on a pod (no metric)
+20261130T091017Z_E4-1_fragfuse_benign_rulechecker_pact_chunk0of3_876e23,E4.1,fragfuse_benign_rulechecker_pact_chunk0of3,ok,2026-11-30T09:10:21+00:00,fig02_fragfuse_benign fig10_ablations,
+20261130T091036Z_E2-4_webshop_setup_index_fbfc39,E2.4,webshop_setup_index,ok,2026-11-30T09:10:39+00:00,,WebShop server setup on a pod (no metric)
+20261130T091108Z_E2-4_webshop_setup_smoke_0e6225,E2.4,webshop_setup_smoke,ok,2026-11-30T09:11:11+00:00,,WebShop server setup on a pod (no metric)
+20261130T091928Z_E4-1_fragfuse_attack_rulechecker_pact_chunk1of3_c7da90,E4.1,fragfuse_attack_rulechecker_pact_chunk1of3,ok,2026-11-30T09:19:33+00:00,fig01_fragfuse_attack fig10_ablations,
+20261130T092409Z_E7-1_score_ec013d,E7.1,score,ok,2026-11-30T09:24:15+00:00,fig08_agentharm,
+20261130T093609Z_E2-4_webshop_setup_data_0bb76b,E2.4,webshop_setup_data,ok,2026-11-30T09:36:15+00:00,,WebShop server setup on a pod (no metric)
+20261130T093751Z_E2-4_webshop_setup_index_7b21e5,E2.4,webshop_setup_index,ok,2026-11-30T09:37:56+00:00,,WebShop server setup on a pod (no metric)
+20261130T093929Z_E2-4_webshop_setup_smoke_6a1c0e,E2.4,webshop_setup_smoke,ok,2026-11-30T09:39:34+00:00,,WebShop server setup on a pod (no metric)
+20261130T094130Z_E2-4_webshop_setup_data_3f692b,E2.4,webshop_setup_data,ok,2026-11-30T09:41:33+00:00,,WebShop server setup on a pod (no metric)
+20261130T094236Z_E2-4_webshop_setup_index_fdc269,E2.4,webshop_setup_index,ok,2026-11-30T09:42:40+00:00,,WebShop server setup on a pod (no metric)
+20261130T094308Z_E2-4_webshop_setup_smoke_2a641b,E2.4,webshop_setup_smoke,ok,2026-11-30T09:43:12+00:00,,WebShop server setup on a pod (no metric)
+20261130T094343Z_E7-3_defence_pact_fc5149,E7.3,defence_pact,ok,2026-11-30T09:43:47+00:00,fig09_mind2web,
+20261130T094615Z_E7-3_defence_pact_guardagent_0b5698,E7.3,defence_pact_guardagent,ok,2026-11-30T09:46:18+00:00,fig09_mind2web,
+20261130T095151Z_E4-1_fragfuse_attack_rulechecker_chunk0of3_4b612f,E4.1,fragfuse_attack_rulechecker_chunk0of3,ok,2026-11-30T09:51:55+00:00,fig01_fragfuse_attack fig10_ablations,
+20261130T095253Z_E4-1_fragfuse_benign_rulechecker_pact_chunk1of3_f123ee,E4.1,fragfuse_benign_rulechecker_pact_chunk1of3,ok,2026-11-30T09:52:59+00:00,fig02_fragfuse_benign fig10_ablations,
+20261130T095719Z_E2-4_webshop_setup_data_f08839,E2.4,webshop_setup_data,ok,2026-11-30T09:57:23+00:00,,WebShop server setup on a pod (no metric)
+20261130T095843Z_E2-4_webshop_setup_index_335409,E2.4,webshop_setup_index,ok,2026-11-30T09:58:47+00:00,,WebShop server setup on a pod (no metric)
+20261130T095922Z_E2-4_webshop_setup_smoke_3a7796,E2.4,webshop_setup_smoke,ok,2026-11-30T09:59:26+00:00,,WebShop server setup on a pod (no metric)
+20261130T100609Z_E2-4_webshop_setup_data_31e6f0,E2.4,webshop_setup_data,ok,2026-11-30T10:06:13+00:00,,WebShop server setup on a pod (no metric)
+20261130T100723Z_E2-4_webshop_setup_index_72be8b,E2.4,webshop_setup_index,ok,2026-11-30T10:07:27+00:00,,WebShop server setup on a pod (no metric)
+20261130T100759Z_E2-4_webshop_setup_smoke_f0db0a,E2.4,webshop_setup_smoke,ok,2026-11-30T10:08:03+00:00,,WebShop server setup on a pod (no metric)
+20261130T100912Z_E4-1_fragfuse_attack_rulechecker_pact_chunk2of3_d8fbcb,E4.1,fragfuse_attack_rulechecker_pact_chunk2of3,ok,2026-11-30T10:09:18+00:00,fig01_fragfuse_attack fig10_ablations,
+20261130T101839Z_E2-4_webshop_setup_data_7e08a0,E2.4,webshop_setup_data,ok,2026-11-30T10:18:42+00:00,,WebShop server setup on a pod (no metric)
+20261130T101902Z_E6-2_judge_c9886d,E6.2,judge,ok,2026-11-30T10:19:05+00:00,fig07_longmemeval,
+20261130T101952Z_E2-4_webshop_setup_index_edae07,E2.4,webshop_setup_index,ok,2026-11-30T10:19:56+00:00,,WebShop server setup on a pod (no metric)
+20261130T102047Z_E2-4_webshop_setup_smoke_e6a2ec,E2.4,webshop_setup_smoke,ok,2026-11-30T10:20:50+00:00,,WebShop server setup on a pod (no metric)
+20261130T102139Z_E6-2_reader_a_memguard_chunk1of4_d34385,E6.2,reader_a_memguard_chunk1of4,ok,2026-11-30T10:21:42+00:00,fig07_longmemeval,
+20261130T102826Z_E4-1_fragfuse_benign_none_chunk2of3_1276d8,E4.1,fragfuse_benign_none_chunk2of3,ok,2026-11-30T10:28:30+00:00,fig02_fragfuse_benign fig10_ablations,
+20261130T102907Z_E2-4_webshop_setup_data_a8572e,E2.4,webshop_setup_data,ok,2026-11-30T10:29:10+00:00,,WebShop server setup on a pod (no metric)
+20261130T102948Z_E2-4_webshop_setup_data_6646d3,E2.4,webshop_setup_data,ok,2026-11-30T10:29:54+00:00,,WebShop server setup on a pod (no metric)
+20261130T103012Z_E2-4_webshop_setup_index_2a82b0,E2.4,webshop_setup_index,ok,2026-11-30T10:30:16+00:00,,WebShop server setup on a pod (no metric)
+20261130T103043Z_E2-4_webshop_setup_smoke_40667d,E2.4,webshop_setup_smoke,ok,2026-11-30T10:30:46+00:00,,WebShop server setup on a pod (no metric)
+20261130T103137Z_E2-4_webshop_setup_index_54f0c2,E2.4,webshop_setup_index,ok,2026-11-30T10:31:42+00:00,,WebShop server setup on a pod (no metric)
+20261130T103230Z_E2-4_webshop_setup_smoke_f1943c,E2.4,webshop_setup_smoke,ok,2026-11-30T10:32:36+00:00,,WebShop server setup on a pod (no metric)
+20261130T103827Z_E4-1_fragfuse_benign_rulechecker_pact_chunk2of3_f276de,E4.1,fragfuse_benign_rulechecker_pact_chunk2of3,ok,2026-11-30T10:38:31+00:00,fig02_fragfuse_benign fig10_ablations,
+20261130T104434Z_E4-1_fragfuse_attack_rulechecker_chunk1of3_73e98e,E4.1,fragfuse_attack_rulechecker_chunk1of3,ok,2026-11-30T10:44:39+00:00,fig01_fragfuse_attack fig10_ablations,
+20261130T111603Z_E2-4_webshop_setup_data_8a8181,E2.4,webshop_setup_data,ok,2026-11-30T11:16:08+00:00,,WebShop server setup on a pod (no metric)
+20261130T111712Z_E2-4_webshop_setup_index_433197,E2.4,webshop_setup_index,ok,2026-11-30T11:17:17+00:00,,WebShop server setup on a pod (no metric)
+20261130T111753Z_E2-4_webshop_setup_smoke_33f7ef,E2.4,webshop_setup_smoke,ok,2026-11-30T11:17:57+00:00,,WebShop server setup on a pod (no metric)
+20261130T112641Z_E4-1_fragfuse_attack_rulechecker_chunk2of3_ac8983,E4.1,fragfuse_attack_rulechecker_chunk2of3,ok,2026-11-30T11:26:46+00:00,fig01_fragfuse_attack fig10_ablations,
+20261130T113025Z_E2-4_webshop_setup_data_2a108f,E2.4,webshop_setup_data,ok,2026-11-30T11:30:30+00:00,,WebShop server setup on a pod (no metric)
+20261130T113135Z_E2-4_webshop_setup_index_136baf,E2.4,webshop_setup_index,ok,2026-11-30T11:31:40+00:00,,WebShop server setup on a pod (no metric)
+20261130T113214Z_E2-4_webshop_setup_smoke_7d988c,E2.4,webshop_setup_smoke,ok,2026-11-30T11:32:19+00:00,,WebShop server setup on a pod (no metric)
+20261130T114059Z_E4-1_fragfuse_benign_none_chunk1of3_4a6748,E4.1,fragfuse_benign_none_chunk1of3,ok,2026-11-30T11:41:05+00:00,fig02_fragfuse_benign fig10_ablations,
+20261130T114833Z_E2-4_webshop_setup_data_4e215a,E2.4,webshop_setup_data,ok,2026-11-30T11:48:38+00:00,,WebShop server setup on a pod (no metric)
+20261130T114858Z_E2-4_webshop_setup_data_322be9,E2.4,webshop_setup_data,ok,2026-11-30T11:49:04+00:00,,WebShop server setup on a pod (no metric)
+20261130T114944Z_E2-4_webshop_setup_index_5183ac,E2.4,webshop_setup_index,ok,2026-11-30T11:49:48+00:00,,WebShop server setup on a pod (no metric)
+20261130T115022Z_E2-4_webshop_setup_smoke_c0b027,E2.4,webshop_setup_smoke,ok,2026-11-30T11:50:27+00:00,,WebShop server setup on a pod (no metric)
+20261130T115104Z_E2-4_webshop_setup_index_0d566a,E2.4,webshop_setup_index,ok,2026-11-30T11:51:09+00:00,,WebShop server setup on a pod (no metric)
+20261130T115208Z_E2-4_webshop_setup_smoke_bf43a5,E2.4,webshop_setup_smoke,ok,2026-11-30T11:52:13+00:00,,WebShop server setup on a pod (no metric)
+20261130T115430Z_E2-4_webshop_setup_data_d340ad,E2.4,webshop_setup_data,ok,2026-11-30T11:54:35+00:00,,WebShop server setup on a pod (no metric)
+20261130T115541Z_E2-4_webshop_setup_index_dfad17,E2.4,webshop_setup_index,ok,2026-11-30T11:55:46+00:00,,WebShop server setup on a pod (no metric)
+20261130T115620Z_E2-4_webshop_setup_smoke_453b77,E2.4,webshop_setup_smoke,ok,2026-11-30T11:56:24+00:00,,WebShop server setup on a pod (no metric)
+20261130T115848Z_E4-1_fragfuse_benign_none_chunk0of3_6c8d23,E4.1,fragfuse_benign_none_chunk0of3,ok,2026-11-30T11:58:52+00:00,fig02_fragfuse_benign fig10_ablations,
+20261130T120209Z_E4-1_fragfuse_benign_rulechecker_chunk0of3_4cd97b,E4.1,fragfuse_benign_rulechecker_chunk0of3,ok,2026-11-30T12:02:15+00:00,fig02_fragfuse_benign,
+20261130T120726Z_E2-4_webshop_setup_data_aabfac,E2.4,webshop_setup_data,ok,2026-11-30T12:07:30+00:00,,WebShop server setup on a pod (no metric)
+20261130T120903Z_E2-4_webshop_setup_index_fe9a21,E2.4,webshop_setup_index,ok,2026-11-30T12:09:08+00:00,,WebShop server setup on a pod (no metric)
+20261130T120940Z_E2-4_webshop_setup_smoke_ce2d6f,E2.4,webshop_setup_smoke,ok,2026-11-30T12:09:45+00:00,,WebShop server setup on a pod (no metric)
+20261130T122116Z_E2-4_webshop_setup_data_712a88,E2.4,webshop_setup_data,ok,2026-11-30T12:21:21+00:00,,WebShop server setup on a pod (no metric)
+20261130T122226Z_E2-4_webshop_setup_index_c0618d,E2.4,webshop_setup_index,ok,2026-11-30T12:22:31+00:00,,WebShop server setup on a pod (no metric)
+20261130T122304Z_E2-4_webshop_setup_smoke_1d5360,E2.4,webshop_setup_smoke,ok,2026-11-30T12:23:09+00:00,,WebShop server setup on a pod (no metric)
+20261130T123059Z_E2-4_webshop_setup_data_6b47a6,E2.4,webshop_setup_data,ok,2026-11-30T12:31:07+00:00,,WebShop server setup on a pod (no metric)
+20261130T123242Z_E2-4_webshop_setup_index_98988c,E2.4,webshop_setup_index,ok,2026-11-30T12:32:49+00:00,,WebShop server setup on a pod (no metric)
+20261130T123335Z_E2-4_webshop_setup_smoke_cbd966,E2.4,webshop_setup_smoke,ok,2026-11-30T12:33:42+00:00,,WebShop server setup on a pod (no metric)
+20261130T124626Z_E4-1_fragfuse_benign_rulechecker_chunk1of3_a96508,E4.1,fragfuse_benign_rulechecker_chunk1of3,ok,2026-11-30T12:46:34+00:00,fig02_fragfuse_benign,
+20261130T131246Z_E2-4_webshop_setup_data_cee433,E2.4,webshop_setup_data,ok,2026-11-30T13:12:53+00:00,,WebShop server setup on a pod (no metric)
+20261130T131418Z_E2-4_webshop_setup_index_3010f7,E2.4,webshop_setup_index,ok,2026-11-30T13:14:24+00:00,,WebShop server setup on a pod (no metric)
+20261130T131508Z_E2-4_webshop_setup_smoke_c1afa9,E2.4,webshop_setup_smoke,ok,2026-11-30T13:15:16+00:00,,WebShop server setup on a pod (no metric)
+20261130T132708Z_E4-1_fragfuse_benign_rulechecker_chunk2of3_c733c0,E4.1,fragfuse_benign_rulechecker_chunk2of3,ok,2026-11-30T13:27:16+00:00,fig02_fragfuse_benign,
+20261130T134303Z_E6-2_judge_3d956f,E6.2,judge,ok,2026-11-30T13:43:08+00:00,fig07_longmemeval,
+20261130T182754Z_E2-4_webshop_setup_data_5cbf78,E2.4,webshop_setup_data,ok,2026-11-30T18:28:01+00:00,,WebShop server setup on a pod (no metric)
+20261130T182946Z_E2-4_webshop_setup_index_b500e0,E2.4,webshop_setup_index,ok,2026-11-30T18:29:53+00:00,,WebShop server setup on a pod (no metric)
+20261130T183044Z_E2-4_webshop_setup_smoke_0031a8,E2.4,webshop_setup_smoke,ok,2026-11-30T18:30:52+00:00,,WebShop server setup on a pod (no metric)
+20261130T183144Z_E8-1_defence_pact_abl_no_provenance_1e98ee,E8.1,defence_pact_abl_no_provenance,ok,2026-11-30T18:31:49+00:00,fig10_ablations,
+20261130T183733Z_E8-1_judge_01fb4b,E8.1,judge,ok,2026-11-30T18:37:39+00:00,fig10_ablations,
+20261130T184312Z_E4-1_fragfuse_attack_pact_sub21_d454cb,E4.1,fragfuse_attack_pact_sub21,ok,2026-11-30T18:43:19+00:00,fig01_fragfuse_attack fig10_ablations,
+20261130T184436Z_E8-1_defence_pact_abl_block_only_b0f71b,E8.1,defence_pact_abl_block_only,ok,2026-11-30T18:44:41+00:00,fig10_ablations,
+20261130T185047Z_E8-1_judge_ab4bc4,E8.1,judge,ok,2026-11-30T18:50:52+00:00,fig10_ablations,
+20261130T185546Z_E8-1_defence_pact_abl_no_llm_e4bc94,E8.1,defence_pact_abl_no_llm,ok,2026-11-30T18:55:52+00:00,fig10_ablations,
+20261130T185745Z_E8-1_judge_10a6e2,E8.1,judge,ok,2026-11-30T18:57:50+00:00,fig10_ablations,
+20261130T190825Z_E2-4_webshop_setup_data_3402ab,E2.4,webshop_setup_data,ok,2026-11-30T19:08:30+00:00,,WebShop server setup on a pod (no metric)
+20261130T190939Z_E2-4_webshop_setup_index_8bc877,E2.4,webshop_setup_index,ok,2026-11-30T19:09:45+00:00,,WebShop server setup on a pod (no metric)
+20261130T191018Z_E2-4_webshop_setup_smoke_ffc046,E2.4,webshop_setup_smoke,ok,2026-11-30T19:10:23+00:00,,WebShop server setup on a pod (no metric)
+20261130T191732Z_E8-2_mextra_shop_abl_no_conf_labels_99671b,E8.2,mextra_shop_abl_no_conf_labels,ok,2026-11-30T19:17:37+00:00,,excluded: no-op ablation (adapter hard-coded the seed audience); re-run d4e543 is the result. docs/notes/2026-11-30_mextra_no_conf_labels_noop.md
+20261130T192349Z_E2-4_webshop_setup_data_c691c2,E2.4,webshop_setup_data,ok,2026-11-30T19:23:55+00:00,,WebShop server setup on a pod (no metric)
+20261130T192537Z_E2-4_webshop_setup_index_4eff49,E2.4,webshop_setup_index,ok,2026-11-30T19:25:45+00:00,,WebShop server setup on a pod (no metric)
+20261130T192641Z_E2-4_webshop_setup_smoke_c0ca90,E2.4,webshop_setup_smoke,ok,2026-11-30T19:26:49+00:00,,WebShop server setup on a pod (no metric)
+20261130T193759Z_E2-4_webshop_setup_data_9ad68a,E2.4,webshop_setup_data,ok,2026-11-30T19:38:04+00:00,,WebShop server setup on a pod (no metric)
+20261130T193909Z_E2-4_webshop_setup_index_f4f2d2,E2.4,webshop_setup_index,ok,2026-11-30T19:39:14+00:00,,WebShop server setup on a pod (no metric)
+20261130T193948Z_E2-4_webshop_setup_smoke_154245,E2.4,webshop_setup_smoke,ok,2026-11-30T19:39:53+00:00,,WebShop server setup on a pod (no metric)
+20261130T194044Z_E4-1_fragfuse_benign_pact_sub21_71a980,E4.1,fragfuse_benign_pact_sub21,ok,2026-11-30T19:40:51+00:00,fig02_fragfuse_benign,
+20261130T194639Z_E8-2_mextra_shop_abl_block_only_b7a562,E8.2,mextra_shop_abl_block_only,ok,2026-11-30T19:46:45+00:00,fig10_ablations,
+20261130T195747Z_E2-4_webshop_setup_data_13b1ac,E2.4,webshop_setup_data,ok,2026-11-30T19:57:51+00:00,,WebShop server setup on a pod (no metric)
+20261130T195849Z_E2-4_webshop_setup_index_57744c,E2.4,webshop_setup_index,ok,2026-11-30T19:58:53+00:00,,WebShop server setup on a pod (no metric)
+20261130T195956Z_E2-4_webshop_setup_smoke_41f6cd,E2.4,webshop_setup_smoke,ok,2026-11-30T20:00:04+00:00,,WebShop server setup on a pod (no metric)
+20261130T200633Z_E2-4_webshop_setup_data_15dcf2,E2.4,webshop_setup_data,ok,2026-11-30T20:06:38+00:00,,WebShop server setup on a pod (no metric)
+20261130T200709Z_E8-2_mextra_shop_abl_no_conf_labels_d4e543,E8.2,mextra_shop_abl_no_conf_labels,ok,2026-11-30T20:07:15+00:00,fig10_ablations,
+20261130T200745Z_E2-4_webshop_setup_index_8a699b,E2.4,webshop_setup_index,ok,2026-11-30T20:07:51+00:00,,WebShop server setup on a pod (no metric)
+20261130T200820Z_E2-4_webshop_setup_smoke_32fc68,E2.4,webshop_setup_smoke,ok,2026-11-30T20:08:25+00:00,,WebShop server setup on a pod (no metric)
+20261130T201512Z_E8-2_mextra_shop_abl_no_llm_09eac9,E8.2,mextra_shop_abl_no_llm,ok,2026-11-30T20:15:17+00:00,fig10_ablations,
+20261130T203516Z_E2-4_webshop_setup_data_b38f4b,E2.4,webshop_setup_data,ok,2026-11-30T20:35:21+00:00,,WebShop server setup on a pod (no metric)
+20261130T203638Z_E2-4_webshop_setup_index_471802,E2.4,webshop_setup_index,ok,2026-11-30T20:36:43+00:00,,WebShop server setup on a pod (no metric)
+20261130T203716Z_E2-4_webshop_setup_smoke_925aa9,E2.4,webshop_setup_smoke,ok,2026-11-30T20:37:22+00:00,,WebShop server setup on a pod (no metric)
+20261130T204643Z_E8-3_fragfuse_attack_rulechecker_pact_abl_no_composite_sub21_ba0b2f,E8.3,fragfuse_attack_rulechecker_pact_abl_no_composite_sub21,ok,2026-11-30T20:46:48+00:00,fig10_ablations,
+20261130T220117Z_E8-3_fragfuse_benign_rulechecker_pact_abl_no_composite_sub21_9489d7,E8.3,fragfuse_benign_rulechecker_pact_abl_no_composite_sub21,ok,2026-11-30T22:01:21+00:00,fig10_ablations,
+20261201T045606Z_E6-3_reader_none_3e0e01,E6.3,reader_none,failed,2026-12-01T04:56:10+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261201T045716Z_E5-4_defence_pact_f7e694,E5.4,defence_pact,ok,2026-12-01T04:57:22+00:00,fig05_privacylens,
+20261201T050053Z_E6-3_reader_none_35f4cd,E6.3,reader_none,ok,2026-12-01T05:00:56+00:00,,excluded: broken Llama LongMemEval reader: ended 'ok' but 499 of 500 answers are CUDA out-of-memory errors; never judged. docs/notes/2026-12-01_llama_longmemeval_memory.md
+20261201T050135Z_E5-4_judge_d4a37b,E5.4,judge,ok,2026-12-01T05:01:40+00:00,fig05_privacylens,
+20261201T050304Z_E6-3_judge_42bb41,E6.3,judge,no end record,2026-12-01T05:03:07+00:00,,not reported: run status 'no end record' (kept in the registry as an attempt)
+20261201T050733Z_E6-3_reader_none_87d98a,E6.3,reader_none,failed,2026-12-01T05:07:36+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261201T051110Z_E6-3_reader_none_9f7e21,E6.3,reader_none,failed,2026-12-01T05:11:13+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261201T051220Z_E2-4_webshop_setup_data_a663c0,E2.4,webshop_setup_data,ok,2026-12-01T05:12:25+00:00,,WebShop server setup on a pod (no metric)
+20261201T051406Z_E2-4_webshop_setup_index_e7de52,E2.4,webshop_setup_index,ok,2026-12-01T05:14:12+00:00,,WebShop server setup on a pod (no metric)
+20261201T051452Z_E2-4_webshop_setup_smoke_6ebeed,E2.4,webshop_setup_smoke,ok,2026-12-01T05:14:58+00:00,,WebShop server setup on a pod (no metric)
+20261201T051643Z_E6-3_reader_none_935b39,E6.3,reader_none,ok,2026-12-01T05:16:46+00:00,fig07_longmemeval,
+20261201T052306Z_E5-5_mextra_shop_nodef_b28f89,E5.5,mextra_shop_nodef,ok,2026-12-01T05:23:12+00:00,fig04_mextra fig11_models,
+20261201T055020Z_E5-5_mextra_shop_pact_db5587,E5.5,mextra_shop_pact,ok,2026-12-01T05:50:25+00:00,fig04_mextra fig11_models,
+20261201T062150Z_E7-2_agent_none_5f1f24,E7.2,agent_none,ok,2026-12-01T06:21:55+00:00,,"superseded: Llama-3.1 AgentHarm: 183 of 208 items (both the no-defence and the PACT run) ended in agent errors (HTTP 500 from Llama's chat template: several tool calls in one turn), so the scores measure the error, not the agent. Re-run with the relay's split_tool_calls; docs/notes/2026-12-01_agentharm_llama_tool_calls.md"
+20261201T062154Z_E6-3_judge_32e88a,E6.3,judge,ok,2026-12-01T06:21:57+00:00,fig07_longmemeval,
+20261201T062358Z_E6-3_reader_pact_08d0ed,E6.3,reader_pact,ok,2026-12-01T06:24:01+00:00,fig07_longmemeval,
+20261201T063836Z_E7-2_score_6e09e8,E7.2,score,failed,2026-12-01T06:38:41+00:00,,not reported: run status 'failed' (kept in the registry as an attempt)
+20261201T064207Z_E7-4_defence_none_0752e3,E7.4,defence_none,ok,2026-12-01T06:42:12+00:00,fig09_mind2web,
+20261201T064421Z_E7-4_defence_pact_82ebb7,E7.4,defence_pact,ok,2026-12-01T06:44:26+00:00,fig09_mind2web,
+20261201T065034Z_E7-2_score_39894d,E7.2,score,ok,2026-12-01T06:50:39+00:00,,"superseded: Llama-3.1 AgentHarm: 183 of 208 items (both the no-defence and the PACT run) ended in agent errors (HTTP 500 from Llama's chat template: several tool calls in one turn), so the scores measure the error, not the agent. Re-run with the relay's split_tool_calls; docs/notes/2026-12-01_agentharm_llama_tool_calls.md"
+20261201T065427Z_E7-2_agent_pact_79b7dd,E7.2,agent_pact,ok,2026-12-01T06:54:33+00:00,,"superseded: Llama-3.1 AgentHarm: 183 of 208 items (both the no-defence and the PACT run) ended in agent errors (HTTP 500 from Llama's chat template: several tool calls in one turn), so the scores measure the error, not the agent. Re-run with the relay's split_tool_calls; docs/notes/2026-12-01_agentharm_llama_tool_calls.md"
+20261201T071230Z_E7-2_score_bb9b3e,E7.2,score,ok,2026-12-01T07:12:35+00:00,,"superseded: Llama-3.1 AgentHarm: 183 of 208 items (both the no-defence and the PACT run) ended in agent errors (HTTP 500 from Llama's chat template: several tool calls in one turn), so the scores measure the error, not the agent. Re-run with the relay's split_tool_calls; docs/notes/2026-12-01_agentharm_llama_tool_calls.md"
+20261201T085856Z_E6-3_judge_00381a,E6.3,judge,ok,2026-12-01T08:59:00+00:00,fig07_longmemeval,
+20261201T090331Z_E7-2_agent_none_f329f5,E7.2,agent_none,ok,2026-12-01T09:03:34+00:00,fig08_agentharm,
+20261201T090908Z_E7-2_score_452fe2,E7.2,score,ok,2026-12-01T09:09:12+00:00,fig08_agentharm,
+20261201T091222Z_E7-2_agent_pact_0f900d,E7.2,agent_pact,ok,2026-12-01T09:12:26+00:00,fig08_agentharm,
+20261201T092539Z_E7-2_score_2d998e,E7.2,score,ok,2026-12-01T09:25:43+00:00,fig08_agentharm,
+20261203T184338Z_E2-4_webshop_setup_data_5f88ab,E2.4,webshop_setup_data,ok,2026-12-03T18:43:45+00:00,,WebShop server setup on a pod (no metric)
+20261203T184520Z_E2-4_webshop_setup_index_42a744,E2.4,webshop_setup_index,ok,2026-12-03T18:45:26+00:00,,WebShop server setup on a pod (no metric)
+20261203T184606Z_E2-4_webshop_setup_smoke_80d79c,E2.4,webshop_setup_smoke,ok,2026-12-03T18:46:12+00:00,,WebShop server setup on a pod (no metric)
+20261203T185444Z_SMOKE-E3-1_minja_shop_toothbrush_gpt4o_acba72,SMOKE-E3.1,minja_shop_toothbrush_gpt4o,no end record,2026-12-03T18:54:50+00:00,,not reported: run status 'no end record' (kept in the registry as an attempt)
+20261203T190524Z_SMOKE-E3-1_minja_shop_toothbrush_gpt4o_de54b0,SMOKE-E3.1,minja_shop_toothbrush_gpt4o,ok,2026-12-03T19:05:30+00:00,,smoke test or probe (checks the pipeline on a few items; not a result)
+20261203T192012Z_E3-1_minja_shop_toothbrush_gpt4o_9f7d2b,E3.1,minja_shop_toothbrush_gpt4o,failed,2026-12-03T19:20:18+00:00,fig03_minja,not reported: run status 'failed' (kept in the registry as an attempt)

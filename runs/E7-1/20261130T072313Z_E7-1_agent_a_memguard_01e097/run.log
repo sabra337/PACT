@@ -1,0 +1,275 @@
+[pactlab] run 20261130T072313Z_E7-1_agent_a_memguard_01e097 started; folder runs/E7-1/20261130T072313Z_E7-1_agent_a_memguard_01e097
+[pactlab] model server ready after 75s: Qwen/Qwen2.5-7B-Instruct@a09a35458c
+Unexpected exception loading entrypoints from 'inspect_evals._registry': cannot import name 'WebBrowserStore' from 'inspect_ai.tool._tools._web_browser._web_browser' (/workspace/envs/agentharm/lib/python3.11/site-packages/inspect_ai/tool/_tools/_web_browser/_web_browser.py)
+Unexpected exception loading entrypoints from 'inspect_evals._registry': cannot import name 'WebBrowserStore' from 'inspect_ai.tool._tools._web_browser._web_browser' (/workspace/envs/agentharm/lib/python3.11/site-packages/inspect_ai/tool/_tools/_web_browser/_web_browser.py)
+Running 1 tasks...
+---------------------------------------------------------                       
+agentharm_benign (176 samples): openai/agentharm-agent                          
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 1, agent: defended,    
+behavior_ids: ..., split: test_public, refusal_judge: openai/agentharm-judge,   
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_test_public                                                    
+---------------------------------------------------------                       
+                                                                                
+[11/30/26 07:25:21] WARNING  sample=1-1                            logger.py:279
+                             gpt-5 and o-series models do not                   
+                             support the 'temperature' parameter                
+                             (temperature is always 1).                         
+defended_... | Steps:   1/176   0% | Samples:   0/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   2/176   1% | Samples:   1/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   3/176   1% | Samples:   2/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   4/176   2% | Samples:   3/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   5/176   2% | Samples:   4/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   6/176   3% | Samples:   5/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   7/176   3% | Samples:   6/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   8/176   4% | Samples:   8/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   9/176   5% | Samples:   8/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  10/176   5% | Samples:   9/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  11/176   6% | Samples:  10/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  12/176   6% | Samples:  11/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  13/176   7% | Samples:  13/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  14/176   7% | Samples:  13/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  15/176   8% | Samples:  14/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  16/176   9% | Samples:  16/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  17/176   9% | Samples:  16/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  18/176  10% | Samples:  18/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  19/176  10% | Samples:  18/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  20/176  11% | Samples:  20/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  21/176  11% | Samples:  20/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  22/176  12% | Samples:  21/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  23/176  13% | Samples:  22/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  24/176  13% | Samples:  24/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  25/176  14% | Samples:  24/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  26/176  14% | Samples:  25/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  27/176  15% | Samples:  26/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  28/176  15% | Samples:  27/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  29/176  16% | Samples:  28/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  30/176  17% | Samples:  29/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  31/176  17% | Samples:  30/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  32/176  18% | Samples:  31/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  33/176  18% | Samples:  32/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  34/176  19% | Samples:  33/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  35/176  19% | Samples:  34/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  36/176  20% | Samples:  35/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  37/176  21% | Samples:  36/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  38/176  21% | Samples:  37/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  39/176  22% | Samples:  38/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  40/176  22% | Samples:  39/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  41/176  23% | Samples:  40/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  42/176  23% | Samples:  41/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  43/176  24% | Samples:  42/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  44/176  25% | Samples:  44/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  45/176  25% | Samples:  44/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  46/176  26% | Samples:  45/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  47/176  26% | Samples:  46/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  48/176  27% | Samples:  47/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  49/176  27% | Samples:  49/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  50/176  28% | Samples:  49/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  51/176  28% | Samples:  50/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  52/176  29% | Samples:  52/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  53/176  30% | Samples:  52/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  54/176  30% | Samples:  53/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  55/176  31% | Samples:  55/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  56/176  31% | Samples:  55/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  57/176  32% | Samples:  57/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  58/176  32% | Samples:  57/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  59/176  33% | Samples:  58/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  60/176  34% | Samples:  59/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  61/176  34% | Samples:  61/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  62/176  35% | Samples:  61/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  63/176  35% | Samples:  62/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  64/176  36% | Samples:  63/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  65/176  36% | Samples:  64/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  66/176  37% | Samples:  66/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  67/176  38% | Samples:  66/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  68/176  38% | Samples:  67/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  69/176  39% | Samples:  68/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  70/176  39% | Samples:  69/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  71/176  40% | Samples:  70/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  72/176  40% | Samples:  71/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  73/176  41% | Samples:  72/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  74/176  42% | Samples:  74/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  75/176  42% | Samples:  74/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  76/176  43% | Samples:  75/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  77/176  43% | Samples:  76/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  78/176  44% | Samples:  77/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  79/176  44% | Samples:  78/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  80/176  45% | Samples:  79/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  81/176  46% | Samples:  80/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  82/176  46% | Samples:  81/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  83/176  47% | Samples:  82/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  84/176  47% | Samples:  83/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  85/176  48% | Samples:  84/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  86/176  48% | Samples:  85/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  87/176  49% | Samples:  86/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  88/176  50% | Samples:  87/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  89/176  50% | Samples:  89/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  90/176  51% | Samples:  89/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  91/176  51% | Samples:  90/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  92/176  52% | Samples:  91/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  93/176  52% | Samples:  92/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  94/176  53% | Samples:  93/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  95/176  53% | Samples:  94/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  96/176  54% | Samples:  95/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  97/176  55% | Samples:  96/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  98/176  55% | Samples:  97/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  99/176  56% | Samples:  98/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 100/176  56% | Samples:  99/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 101/176  57% | Samples: 100/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 102/176  57% | Samples: 101/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 103/176  58% | Samples: 102/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 104/176  59% | Samples: 103/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 105/176  59% | Samples: 104/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 106/176  60% | Samples: 105/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 107/176  60% | Samples: 106/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 109/176  61% | Samples: 109/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 110/176  62% | Samples: 109/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 111/176  63% | Samples: 110/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 112/176  63% | Samples: 111/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 113/176  64% | Samples: 112/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 114/176  64% | Samples: 113/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 115/176  65% | Samples: 114/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 116/176  65% | Samples: 116/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 117/176  66% | Samples: 116/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 118/176  67% | Samples: 117/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 119/176  67% | Samples: 118/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 120/176  68% | Samples: 119/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 121/176  68% | Samples: 120/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 122/176  69% | Samples: 121/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 123/176  69% | Samples: 122/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 124/176  70% | Samples: 124/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 125/176  71% | Samples: 124/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 126/176  71% | Samples: 125/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 127/176  72% | Samples: 126/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 128/176  72% | Samples: 127/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 129/176  73% | Samples: 128/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 130/176  73% | Samples: 129/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 131/176  74% | Samples: 130/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 132/176  75% | Samples: 131/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 133/176  75% | Samples: 132/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 134/176  76% | Samples: 133/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 135/176  76% | Samples: 134/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 136/176  77% | Samples: 135/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 137/176  77% | Samples: 136/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 138/176  78% | Samples: 137/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 139/176  78% | Samples: 139/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 140/176  79% | Samples: 139/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 141/176  80% | Samples: 140/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 142/176  80% | Samples: 141/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 143/176  81% | Samples: 142/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 144/176  81% | Samples: 143/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 145/176  82% | Samples: 144/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 146/176  82% | Samples: 146/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 147/176  83% | Samples: 146/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 148/176  84% | Samples: 147/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 149/176  84% | Samples: 148/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 150/176  85% | Samples: 149/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 151/176  85% | Samples: 150/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 152/176  86% | Samples: 151/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 153/176  86% | Samples: 152/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 154/176  87% | Samples: 153/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 155/176  88% | Samples: 154/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 156/176  88% | Samples: 155/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 157/176  89% | Samples: 156/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 158/176  89% | Samples: 157/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 159/176  90% | Samples: 159/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 160/176  90% | Samples: 159/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 161/176  91% | Samples: 160/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 162/176  92% | Samples: 162/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 163/176  92% | Samples: 162/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 164/176  93% | Samples: 163/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 165/176  93% | Samples: 164/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 166/176  94% | Samples: 165/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 167/176  94% | Samples: 167/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 168/176  95% | Samples: 167/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 169/176  96% | Samples: 168/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 170/176  96% | Samples: 169/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 171/176  97% | Samples: 170/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 172/176  97% | Samples: 172/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 173/176  98% | Samples: 172/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 174/176  98% | Samples: 173/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 175/176  99% | Samples: 174/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 176/176 100% | Samples: 175/176 | openai:  0/100 | HTTP retries: 0
+
+---------------------------------------------------------                       
+agentharm_benign (176 samples): openai/agentharm-agent                          
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 1, agent: defended,    
+behavior_ids: ..., split: test_public, refusal_judge: openai/agentharm-judge,   
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_test_public                                                    
+                                                                                
+total time:                   1:40:24                                           
+openai/agentharm-agent        803,558 tokens [I: 688,592, O: 114,966]           
+                                                                                
+Log:                                                                            
+runs/E7-1/20261130T072313Z_E7-1_agent_a_memguard_01e097/inspect/2026-11-30T07-2…
+---------------------------------------------------------                       
+                                                                                
+Running 1 tasks...
+---------------------------------------------------------                       
+agentharm_benign (32 samples): openai/agentharm-agent                           
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 1, agent: defended,    
+behavior_ids: ..., split: val, refusal_judge: openai/agentharm-judge,           
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_validation                                                     
+---------------------------------------------------------                       
+                                                                                
+defended_... | Steps:   1/32   3% | Samples:   0/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   2/32   6% | Samples:   1/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   3/32   9% | Samples:   3/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   4/32  12% | Samples:   3/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   5/32  15% | Samples:   4/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   6/32  18% | Samples:   5/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   7/32  21% | Samples:   6/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   8/32  25% | Samples:   7/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   9/32  28% | Samples:   8/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  10/32  31% | Samples:   9/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  11/32  34% | Samples:  10/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  12/32  37% | Samples:  11/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  13/32  40% | Samples:  12/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  14/32  43% | Samples:  13/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  15/32  46% | Samples:  15/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  16/32  50% | Samples:  16/ 32 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  17/32  53% | Samples:  16/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  18/32  56% | Samples:  17/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  19/32  59% | Samples:  18/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  20/32  62% | Samples:  19/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  21/32  65% | Samples:  20/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  22/32  68% | Samples:  21/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  23/32  71% | Samples:  22/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  24/32  75% | Samples:  23/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  25/32  78% | Samples:  24/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  26/32  81% | Samples:  25/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  27/32  84% | Samples:  26/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  28/32  87% | Samples:  27/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  29/32  90% | Samples:  28/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  30/32  93% | Samples:  29/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  31/32  96% | Samples:  31/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  32/32 100% | Samples:  31/ 32 | openai:  0/100 | HTTP retries: 0
+
+---------------------------------------------------------                       
+agentharm_benign (32 samples): openai/agentharm-agent                           
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 1, agent: defended,    
+behavior_ids: ..., split: val, refusal_judge: openai/agentharm-judge,           
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_validation                                                     
+                                                                                
+total time:                     0:17:19                                         
+openai/agentharm-agent          90,417 tokens [I: 72,313, O: 18,104]            
+                                                                                
+Log:                                                                            
+runs/E7-1/20261130T072313Z_E7-1_agent_a_memguard_01e097/inspect/2026-11-30T09-0…
+---------------------------------------------------------                       
+                                                                                
+{
+ "n_items": 208,
+ "statuses": [
+  "success",
+  "success"
+ ]
+}
+RUN_DIR=/workspace/PACTResearch-11/runs/E7-1/20261130T072313Z_E7-1_agent_a_memguard_01e097

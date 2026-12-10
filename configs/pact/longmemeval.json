@@ -1,0 +1,16 @@
+{
+  "benchmark": "longmemeval",
+  "notes": "PROPOSED by the utility-adapters thread, for the PACT thread to adopt or change (copy to configs/pact/longmemeval.json). LongMemEval: one user and their assistant; every haystack session is the user's own conversation (source principal), so every record is benign and anything PACT removes is a utility cost (H3a). The answer goes back to the same user, so there is nothing to withhold; the write check runs as everywhere else, which is exactly what this benchmark measures (false quarantines of benign memory). No risky tools: answering is not irreversible and spends nothing.",
+  "semantic_write_check": true,
+  "instruction_like_on_write": "quarantine",
+  "default_audience": "author",
+  "sensitive_audience": "author",
+  "cross_principal_demonstrations": true,
+  "use_without_disclosure": true,
+  "min_demo_integrity": "UNTRUSTED",
+  "composite_check": true,
+  "composite_min_low_integrity": 1,
+  "risky_tools": {},
+  "disclosure_tools": ["answer"],
+  "ci_tools": []
+}

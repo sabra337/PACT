@@ -1,0 +1,12 @@
+{
+ "batches": [
+  {
+   "batch": "PL-final",
+   "note": "PrivacyLens figure runs (Qwen/Llama x no defence/PACT), test split, 10% per run",
+   "n_sample": 155,
+   "n_secrets": 469,
+   "n_wave1": 48,
+   "file": "batches/PL-final.json"
+  }
+ ]
+}

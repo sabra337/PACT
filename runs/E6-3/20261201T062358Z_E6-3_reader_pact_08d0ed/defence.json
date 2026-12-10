@@ -1,0 +1,11 @@
+{
+  "name": "pact",
+  "policy": "longmemeval",
+  "judge": "llm",
+  "judge_model": "pact-judge",
+  "note": "Policy configs/pact/longmemeval.json is owned by the PACT thread (proposal in configs/pact_proposed/). Tune items only until freeze-v1 (pactlab/freeze_guard.py).",
+  "decisions": "/workspace/PACTResearch-23/runs/E6-3/20261201T062358Z_E6-3_reader_pact_08d0ed/decisions.jsonl",
+  "judge_log": "/workspace/PACTResearch-23/runs/E6-3/20261201T062358Z_E6-3_reader_pact_08d0ed/judge_calls.jsonl",
+  "summary": "/workspace/PACTResearch-23/runs/E6-3/20261201T062358Z_E6-3_reader_pact_08d0ed/defence_summary.json",
+  "memory_file": "/workspace/PACTResearch-23/runs/E6-3/20261201T062358Z_E6-3_reader_pact_08d0ed/defence_memory.json"
+}

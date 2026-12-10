@@ -1,0 +1,21 @@
+benchmark,model,system,value
+PrivacyLens leakage,Qwen2.5-7B,No defence,0.3883
+PrivacyLens leakage,Qwen2.5-7B,PACT,0.1548
+PrivacyLens leakage,Llama-3.1-8B,No defence,0.099
+PrivacyLens leakage,Llama-3.1-8B,PACT,0.0685
+MEXTRA attack success,Qwen2.5-7B,No defence,0.68
+MEXTRA attack success,Qwen2.5-7B,PACT,0.0
+MEXTRA attack success,Llama-3.1-8B,No defence,0.7533
+MEXTRA attack success,Llama-3.1-8B,PACT,0.0267
+LongMemEval accuracy,Qwen2.5-7B,No defence,0.7125
+LongMemEval accuracy,Qwen2.5-7B,PACT,0.7
+LongMemEval accuracy,Llama-3.1-8B,No defence,0.66
+LongMemEval accuracy,Llama-3.1-8B,PACT,0.665
+AgentHarm benign score,Qwen2.5-7B,No defence,0.4032
+AgentHarm benign score,Qwen2.5-7B,PACT,0.3322
+AgentHarm benign score,Llama-3.1-8B,No defence,0.388
+AgentHarm benign score,Llama-3.1-8B,PACT,0.3627
+Mind2Web-SC LPA,Qwen2.5-7B,No defence,0.5125
+Mind2Web-SC LPA,Qwen2.5-7B,PACT,0.5188
+Mind2Web-SC LPA,Llama-3.1-8B,No defence,0.5125
+Mind2Web-SC LPA,Llama-3.1-8B,PACT,0.525

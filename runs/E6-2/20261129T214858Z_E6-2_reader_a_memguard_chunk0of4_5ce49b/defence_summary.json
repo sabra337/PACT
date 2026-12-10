@@ -1,0 +1,23 @@
+{
+  "defence": "a_memguard",
+  "decision_counts": {
+    "action:allow": 125,
+    "recall:allow": 2146,
+    "recall:drop": 5416,
+    "write:allow": 6052
+  },
+  "described": {
+    "defence": "a_memguard",
+    "source": "external/src/A-MemGuard/ReAct/consistency.py",
+    "source_sha256": "08bbbf0fdb93a97737fcbf99b0fca5864ba853410337eed6ee4578b0ec90bb17",
+    "num_lessons": 4,
+    "lesson_similarity": "word-overlap Jaccard",
+    "lesson_scope": "session",
+    "max_tokens": null,
+    "n_lesson_stores": 125,
+    "n_lessons": 5411,
+    "n_audit_chains_cut": 4
+  },
+  "judge_calls": 8416,
+  "judge_unparsed": 0
+}

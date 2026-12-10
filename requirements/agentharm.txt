@@ -1,0 +1,3 @@
+inspect-ai==0.3.292
+inspect-evals==0.9.0
+openai==3.60.0

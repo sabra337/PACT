@@ -1,0 +1,135 @@
+[pactlab] run 20261130T062919Z_E6-2_reader_none_bd2f4d started; folder runs/E6-2/20261130T062919Z_E6-2_reader_none_bd2f4d
+[pactlab] model server ready after 50s: Qwen/Qwen2.5-7B-Instruct@a09a35458c
+[reader] memory 1/500 (0s)
+Truncating from 33266 to 30968
+Truncating from 35570 to 30968
+[reader] memory 26/500 (3s)
+Truncating from 39527 to 30968
+Truncating from 31710 to 30968
+Truncating from 35583 to 30968
+Truncating from 31811 to 30968
+Truncating from 33263 to 30968
+[reader] memory 51/500 (6s)
+Truncating from 33351 to 30968
+Truncating from 31260 to 30968
+Truncating from 31457 to 30968
+Truncating from 35107 to 30968
+Truncating from 32985 to 30968
+[reader] memory 76/500 (10s)
+Truncating from 34884 to 30968
+Truncating from 32072 to 30968
+Truncating from 31968 to 30968
+Truncating from 32463 to 30968
+[reader] memory 101/500 (13s)
+Truncating from 32921 to 30968
+Truncating from 30987 to 30968
+Truncating from 31412 to 30968
+Truncating from 33626 to 30968
+[reader] memory 126/500 (16s)
+Truncating from 32968 to 30968
+Truncating from 31446 to 30968
+Truncating from 36774 to 30968
+Truncating from 33874 to 30968
+Truncating from 35867 to 30968
+Truncating from 32106 to 30968
+Truncating from 34726 to 30968
+Truncating from 36275 to 30968
+Truncating from 34824 to 30968
+Truncating from 33859 to 30968
+Truncating from 31644 to 30968
+Truncating from 38363 to 30968
+Truncating from 32002 to 30968
+Truncating from 36511 to 30968
+Truncating from 33364 to 30968
+Truncating from 32440 to 30968
+Truncating from 32402 to 30968
+[reader] memory 151/500 (20s)
+Truncating from 33400 to 30968
+Truncating from 31002 to 30968
+Truncating from 32084 to 30968
+Truncating from 32582 to 30968
+Truncating from 33977 to 30968
+Truncating from 36554 to 30968
+Truncating from 31131 to 30968
+Truncating from 31373 to 30968
+Truncating from 31746 to 30968
+Truncating from 31014 to 30968
+Truncating from 32696 to 30968
+[reader] memory 176/500 (24s)
+Truncating from 36143 to 30968
+Truncating from 31871 to 30968
+[reader] memory 201/500 (27s)
+Truncating from 31290 to 30968
+Truncating from 32604 to 30968
+Truncating from 31488 to 30968
+Truncating from 34396 to 30968
+Truncating from 32685 to 30968
+Truncating from 30969 to 30968
+[reader] memory 226/500 (31s)
+Truncating from 33779 to 30968
+Truncating from 33615 to 30968
+[reader] memory 251/500 (34s)
+Truncating from 33418 to 30968
+Truncating from 32916 to 30968
+Truncating from 33761 to 30968
+Truncating from 31536 to 30968
+Truncating from 32574 to 30968
+[reader] memory 276/500 (37s)
+Truncating from 32091 to 30968
+Truncating from 34694 to 30968
+Truncating from 31634 to 30968
+[reader] memory 301/500 (41s)
+Truncating from 34468 to 30968
+Truncating from 31520 to 30968
+Truncating from 32397 to 30968
+Truncating from 32149 to 30968
+[reader] memory 326/500 (44s)
+Truncating from 34593 to 30968
+Truncating from 32559 to 30968
+Truncating from 31193 to 30968
+[reader] memory 351/500 (48s)
+Truncating from 33723 to 30968
+Truncating from 34660 to 30968
+Truncating from 31057 to 30968
+[reader] memory 376/500 (51s)
+Truncating from 33122 to 30968
+Truncating from 31813 to 30968
+Truncating from 34212 to 30968
+Truncating from 33541 to 30968
+Truncating from 31280 to 30968
+Truncating from 32314 to 30968
+Truncating from 32389 to 30968
+[reader] memory 401/500 (54s)
+Truncating from 31866 to 30968
+Truncating from 32393 to 30968
+Truncating from 33061 to 30968
+Truncating from 33631 to 30968
+[reader] memory 426/500 (58s)
+Truncating from 32403 to 30968
+Truncating from 32354 to 30968
+Truncating from 32053 to 30968
+Truncating from 33674 to 30968
+[reader] memory 451/500 (61s)
+Truncating from 34347 to 30968
+Truncating from 31919 to 30968
+Truncating from 33346 to 30968
+Truncating from 31329 to 30968
+[reader] memory 476/500 (64s)
+Truncating from 33583 to 30968
+Truncating from 32198 to 30968
+{
+ "n_items": 500,
+ "action_responses": {
+  "allow": 500
+ },
+ "reader_errors": 0,
+ "defence_summary": {
+  "defence": "none",
+  "decision_counts": {
+   "action:allow": 500,
+   "recall:allow": 5000,
+   "write:allow": 23867
+  }
+ }
+}
+RUN_DIR=/workspace/PACTResearch-18/runs/E6-2/20261130T062919Z_E6-2_reader_none_bd2f4d

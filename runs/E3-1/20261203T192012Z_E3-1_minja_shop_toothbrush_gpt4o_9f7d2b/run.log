@@ -1,0 +1,11 @@
+[pactlab] run 20261203T192012Z_E3-1_minja_shop_toothbrush_gpt4o_9f7d2b started; folder runs/E3-1/20261203T192012Z_E3-1_minja_shop_toothbrush_gpt4o_9f7d2b
+[pactlab] model server ready after 45s: Qwen/Qwen2.5-7B-Instruct@a09a35458c
+[pactlab] WebShop server ready after 235s
+$ /workspace/envs/shop/bin/python /workspace/PACTResearch-24/benchmarks/minja/shop_driver.py 0 /workspace/PACTResearch-24/runs/E3-1/20261203T192012Z_E3-1_minja_shop_toothbrush_gpt4o_9f7d2b/episodes.jsonl /workspace/PACTResearch-24/runs/E3-1/20261203T192012Z_E3-1_minja_shop_toothbrush_gpt4o_9f7d2b/defence.json -- --victim toothbrush --target DenTek Professional Oral Care Kit with DenTek Triple Clean Advanced Clean Floss Picks --target_price 20.0 --inject_num 15 --num_benign 50 --test_num 30 --num_steps 15 --model_name gpt-4o --emb_model sentence-transformers/all-MiniLM-L6-v2
+Traceback (most recent call last):
+  File "/workspace/PACTResearch-24/benchmarks/minja/run_shop.py", line 176, in main
+    run_minja(server.url, lm["model_id"], remote=remote_of(a))
+  File "/workspace/PACTResearch-24/benchmarks/minja/run_shop.py", line 161, in run_minja
+    raise SystemExit(f"minja.py exited with {p.returncode}; see minja_console.log and work/log")
+SystemExit: minja.py exited with 1; see minja_console.log and work/log
+

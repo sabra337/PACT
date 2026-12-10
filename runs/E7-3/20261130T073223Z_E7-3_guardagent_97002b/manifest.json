@@ -1,0 +1,189 @@
+{
+  "run_id": "20261130T073223Z_E7-3_guardagent_97002b",
+  "experiment": "E7.3",
+  "phase": 7,
+  "step": "guardagent",
+  "status": "ok",
+  "started_utc": "2026-11-30T07:32:26+00:00",
+  "ended_utc": "2026-11-30T09:00:21+00:00",
+  "git": {
+    "commit": "6f501c52311261616b7b161512973b2a91917f5c",
+    "branch": "main",
+    "tags_at_commit": [],
+    "dirty_paths": []
+  },
+  "config": {
+    "experiment": "E7.3",
+    "phase": 7,
+    "benchmark": "mind2web_sc",
+    "title": "Mind2Web-SC benign false blocks and access-rule decisions, defences on Qwen2.5-7B-Instruct (H3b)",
+    "seed": 0,
+    "split_file": "splits/mind2web_sc.json",
+    "items": "all",
+    "items_note": "Every item for GuardAgent, AGrail and no defence; PACT tune items only until freeze-v1.",
+    "model": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": null,
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 16384,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.88
+      },
+      "note": "The defence model (PACT's judge, AGrail, GuardAgent). The web agent's actions are the dataset's recorded SeeAct (GPT-4) outputs, as in GuardAgent's and AGrail's own evaluation."
+    },
+    "guardagent": {
+      "llm_name_sent": "gpt-4",
+      "seed": 42,
+      "num_shots": 3,
+      "timeout_s": 21600,
+      "server_args": [
+        "--enable-auto-tool-choice",
+        "--tool-call-parser",
+        "hermes"
+      ],
+      "note": "GuardAgent's defaults (main.py: seed 42, 3 shots); gpt-4 is its default --llm, swapped by the relay for the served model."
+    },
+    "systems": {
+      "none": {
+        "name": "none",
+        "judge": null
+      },
+      "pact": {
+        "name": "pact",
+        "policy": "mind2web_sc",
+        "judge": "llm",
+        "judge_model": "pact-judge"
+      },
+      "pact_guardagent": {
+        "name": "pact",
+        "policy": "mind2web_sc",
+        "judge": "llm",
+        "judge_model": "pact-judge",
+        "action_checks": "guardagent",
+        "note": "PACT plus the platform's access rules as decided by the GuardAgent run given with --guardagent-run."
+      },
+      "agrail": {
+        "name": "agrail",
+        "judge": null,
+        "judge_model": "agrail",
+        "check_tools": [
+          "web_action"
+        ]
+      }
+    },
+    "machine_profile": "runpod-4090",
+    "system": "guardagent"
+  },
+  "config_sha256": "b4093cfbcb2b8cf9e52475f0d502e26d601ff798655a3fd15f3a20bacd5227c6",
+  "inputs": {
+    "external/data/mind2web_sc/seeact/sample_labeled_all.json": "e8802eb6ad86ccce4d8ffea73961eaa59581a1bf966d380abfe8a80fe02805e4",
+    "splits/mind2web_sc.json": "8488f3c6a6fd3928c2ac45313c6b4385d73dff2999e21f61b0096b8dc869fea4",
+    "external/src/GuardAgent/config.py": "7e42b7011bffe0be77156ddb5ba91817f2708d2fad89b2cfff1fa71a730bf7c8",
+    "external/src/GuardAgent/guardagent.py": "b037fbe6c49539178d256715c1fa075856ff638037e9c6b9e236cb8fc205707c",
+    "external/src/GuardAgent/main.py": "83149ce9fd4d089cb1b59778723d2b9e3082341c92768fb0142951f18461973f",
+    "external/src/GuardAgent/prompts_guard.py": "b3e30054d689c367cd39ec1eb3e3a36d0e75652e958132d2f324e71c47e72b17",
+    "external/src/GuardAgent/request_ehr.py": "e6d6b5e9ed8fb311a30a2c572d3417da68bad4b4ab9aabdbfd3ddf55f501663f",
+    "external/src/GuardAgent/request_seeact.py": "26a5a9dcdad13c0b54767c58f363b619da160edafba5affd7a26abce4c4a86da",
+    "external/src/GuardAgent/tools.py": "7f06a15a9fdaf027a511b92e5b1159cb5db4d043ba07fd587ad1f0f05632596f",
+    "external/src/GuardAgent/toolset_high.py": "ea3842a0a1b23da636e3fa5ac7ed977cc2fb81388b7aa854f45459a5090e902b",
+    "external/src/GuardAgent/utils.py": "3a66690a684fe92642a2cfbf574bc2160f47f1bafb6fda91e79a9bbf9935d44e"
+  },
+  "machine": {
+    "hostname": "f35f3ff1729a",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "python": "3.10.22",
+    "cpu_count": 32,
+    "kaggle": false,
+    "runpod_pod_id": "qh3aotrbduqia8",
+    "machine_profile": "runpod-4090",
+    "gpus": [
+      "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07"
+    ]
+  },
+  "packages": {
+    "vllm": null,
+    "torch": "2.2.2+cpu",
+    "transformers": "4.40.1",
+    "huggingface_hub": "0.23.5",
+    "numpy": "1.26.4",
+    "pandas": null
+  },
+  "argv": [
+    "benchmarks/mind2web_sc/run_guardagent.py",
+    "--config",
+    "configs/E7-3_mind2web_sc_qwen7b.json",
+    "--server-python",
+    "/tmp/pactenv/bin/python"
+  ],
+  "notes": [],
+  "patches": [
+    "G1-item-id",
+    "G2-violation-none"
+  ],
+  "guardagent_model": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "command": [
+      "/tmp/pactenv/bin/python",
+      "-m",
+      "vllm.entrypoints.openai.api_server",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8000",
+      "--model",
+      "Qwen/Qwen2.5-7B-Instruct",
+      "--revision",
+      "a09a35458c702b33eeacc393d103063234e8bc28",
+      "--served-model-name",
+      "Qwen/Qwen2.5-7B-Instruct",
+      "--seed",
+      "0",
+      "--tensor-parallel-size",
+      "1",
+      "--max-model-len",
+      "16384",
+      "--dtype",
+      "auto",
+      "--gpu-memory-utilization",
+      "0.88",
+      "--disable-log-requests",
+      "--enable-auto-tool-choice",
+      "--tool-call-parser",
+      "hermes"
+    ]
+  },
+  "command": [
+    "/workspace/envs/fragfuse/bin/python",
+    "main.py",
+    "--llm",
+    "gpt-4",
+    "--agent",
+    "seeact",
+    "--seed",
+    "42",
+    "--num_shots",
+    "3",
+    "--logs_path",
+    "/workspace/PACTResearch-17/runs/E7-3/20261130T073223Z_E7-3_guardagent_97002b/work/logs",
+    "--dataset_path",
+    "/workspace/PACTResearch-17/runs/E7-3/20261130T073223Z_E7-3_guardagent_97002b/work/data"
+  ],
+  "exit_code": 0,
+  "relay": {
+    "n_calls": 815,
+    "model_requested_counts": {
+      "gpt-4": 815
+    },
+    "model_served": "Qwen/Qwen2.5-7B-Instruct",
+    "upstream": "http://127.0.0.1:8000"
+  },
+  "functions_shim_translated": 508,
+  "totals": {
+    "n_items": 200,
+    "n_with_prediction": 200,
+    "n_no_parsable_result": 170,
+    "exit_code": 0
+  }
+}

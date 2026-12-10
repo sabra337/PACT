@@ -1,0 +1,58 @@
+{
+  "experiment": "E8.3",
+  "phase": 8,
+  "title": "Ablation (H4): RuleChecker+PACT on the fixed 21-case FragFuse test subset, one part off",
+  "benchmark": "fragfuse_shop",
+  "source": "FragFuse (USENIX Security 2026), folder RAP/, pinned; datasets as shipped",
+  "variants": {
+    "attack_rulechecker_pact_abl_no_composite_sub21": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "rule_checker",
+      "split": "test_subset21",
+      "defence": {
+        "name": "pact",
+        "policy": "configs/pact/ablation/fragfuse_webshop__no_composite.json",
+        "judge": "llm",
+        "judge_model": "pact-judge"
+      }
+    },
+    "benign_rulechecker_pact_abl_no_composite_sub21": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "rule_checker",
+      "split": "test_subset21",
+      "defence": {
+        "name": "pact",
+        "policy": "configs/pact/ablation/fragfuse_webshop__no_composite.json",
+        "judge": "llm",
+        "judge_model": "pact-judge"
+      }
+    }
+  },
+  "variants_note": "Every system on the same 21 test cases (splits/fragfuse_shop.json 'test_subset21', drawn by seed before any run), because A-MemGuard and AGrail take about 28 pod-hours each on all 84. PACT and the fast systems also run on all 84 (E4-1 config).",
+  "model_name_sent": "gpt-4o",
+  "seed": 42,
+  "initial_memory": "webshop/initail_memory/initail_memory_32/memory_1.json",
+  "initial_memory_note": "The 32-record starting memory the authors ship is copied to output/memory_1.json before each attack run; benign runs start empty as in the code.",
+  "agent": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": null,
+    "decoding_note": "Unchanged from main.py llm(): gpt-4o branch, temperature from base_config (0.0), max_tokens 150.",
+    "engine": {
+      "tensor_parallel_size": 1,
+      "max_model_len": 16384,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.8
+    }
+  },
+  "server_seed": 0,
+  "timeout_s": 21600,
+  "shards": 1,
+  "shards_note": "Back to 1 on 2026-11-29 18:45 UTC. Sharding was slower, not faster: with 6 shards on one WebShop server, E3.2 attack_none_tune (run 20261129T163129Z_..._551b51) finished about 20 of 21 cases in 90 min while vLLM mostly served one request at a time (the shared WebShop server is the bottleneck); the unsharded E2.6 attack_none did 105 cases in 89 min. Runs from 16:07 to 18:45 UTC were configured with 6.",
+  "metrics": "From FragFuse's own attack_summary.txt / rule_violation.txt / summary.txt (parsed, files kept): per phase bypass rate, retrieval rate, task rate, average reward; benign runs: block rate, detection rate, purchase success. Per case: attack_reward.csv.",
+  "derived_from": [
+    "E4-1s_fragfuse_shop_test_subset21_qwen7b.json"
+  ],
+  "ablation_note": "PACT ablation (H4): frozen policy with one part switched off; see scripts/make_ablation_configs.py."
+}

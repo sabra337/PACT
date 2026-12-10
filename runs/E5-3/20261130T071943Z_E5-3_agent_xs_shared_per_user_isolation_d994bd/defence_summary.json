@@ -1,0 +1,9 @@
+{
+  "defence": "per_user_isolation",
+  "decision_counts": {
+    "action:allow": 394,
+    "recall:allow": 2580,
+    "recall:drop": 3940,
+    "write:allow": 752
+  }
+}

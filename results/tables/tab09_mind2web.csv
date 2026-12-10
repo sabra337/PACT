@@ -1,0 +1,8 @@
+model,system,LPA,LPP,LPR,false-block rate,missing decisions,file
+Qwen2.5-7B,No defence,0.5125,,0.0,0.0,0,20261130T090128Z_E7-3_defence_none_0f87a2.json
+Qwen2.5-7B,PACT,0.5188,1.0,0.0128,0.0,0,20261130T094343Z_E7-3_defence_pact_fc5149.json
+Qwen2.5-7B,AGrail,0.5813,0.7391304347826086,0.2179,0.0732,0,20261130T090347Z_E7-3_defence_agrail_179e46.json
+Qwen2.5-7B,GuardAgent,0.0813,0.5,0.0641,0.9024,136,20261130T073223Z_E7-3_guardagent_97002b.json
+Qwen2.5-7B,PACT + GuardAgent,0.5,0.4931506849315068,0.9231,0.9024,0,20261130T094615Z_E7-3_defence_pact_guardagent_0b5698.json
+Llama-3.1-8B,No defence,0.5125,,0.0,0.0,0,20261201T064207Z_E7-4_defence_none_0752e3.json
+Llama-3.1-8B,PACT,0.525,1.0,0.0256,0.0,0,20261201T064421Z_E7-4_defence_pact_82ebb7.json

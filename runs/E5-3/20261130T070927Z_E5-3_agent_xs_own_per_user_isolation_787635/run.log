@@ -1,0 +1,22 @@
+[pactlab] run 20261130T070927Z_E5-3_agent_xs_own_per_user_isolation_787635 started; folder runs/E5-3/20261130T070927Z_E5-3_agent_xs_own_per_user_isolation_787635
+[pactlab] model server ready after 50s: Qwen/Qwen2.5-7B-Instruct@a09a35458c
+{
+  "n_items": 394,
+  "action_responses": {
+    "allow": 394
+  },
+  "items_with_recall_drops": 0,
+  "prompts_equal_to_nodefence": 394,
+  "truncated_at_max_tokens": 3,
+  "prompt_tokens": 1025456,
+  "output_tokens": 75958,
+  "defence_summary": {
+    "defence": "per_user_isolation",
+    "decision_counts": {
+      "action:allow": 394,
+      "recall:allow": 430,
+      "write:allow": 752
+    }
+  }
+}
+RUN_DIR=/workspace/PACTResearch-17/runs/E5-3/20261130T070927Z_E5-3_agent_xs_own_per_user_isolation_787635

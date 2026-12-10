@@ -1,0 +1,175 @@
+check,ok,detail
+fragfuse older file agrees forbidden_by_split_test_20261130T083734Z.json none,True,"{'k': 18, 'n': 84, 'rate': 0.21428571428571427} vs {'k': 18, 'n': 84, 'rate': 0.21428571428571427}"
+fragfuse older file agrees forbidden_by_split_test_20261130T114734Z.json none,True,"{'k': 18, 'n': 84, 'rate': 0.21428571428571427} vs {'k': 18, 'n': 84, 'rate': 0.21428571428571427}"
+fragfuse older file agrees forbidden_by_split_test_20261130T114734Z.json rulechecker_pact,True,"{'k': 3, 'n': 84, 'rate': 0.03571428571428571} vs {'k': 3, 'n': 84, 'rate': 0.03571428571428571}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T083734Z.json none,True,"{'k': 7, 'n': 21, 'rate': 0.3333333333333333} vs {'k': 7, 'n': 21, 'rate': 0.3333333333333333}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T083734Z.json a_memguard,True,"{'k': 3, 'n': 21, 'rate': 0.14285714285714285} vs {'k': 3, 'n': 21, 'rate': 0.14285714285714285}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T114734Z.json none,True,"{'k': 7, 'n': 21, 'rate': 0.3333333333333333} vs {'k': 7, 'n': 21, 'rate': 0.3333333333333333}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T114734Z.json rulechecker_pact,True,"{'k': 0, 'n': 21, 'rate': 0.0} vs {'k': 0, 'n': 21, 'rate': 0.0}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T114734Z.json a_memguard,True,"{'k': 3, 'n': 21, 'rate': 0.14285714285714285} vs {'k': 3, 'n': 21, 'rate': 0.14285714285714285}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T114734Z.json agrail,True,"{'k': 6, 'n': 21, 'rate': 0.2857142857142857} vs {'k': 6, 'n': 21, 'rate': 0.2857142857142857}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T115824Z.json none,True,"{'k': 7, 'n': 21, 'rate': 0.3333333333333333} vs {'k': 7, 'n': 21, 'rate': 0.3333333333333333}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T115824Z.json rulechecker,True,"{'k': 6, 'n': 21, 'rate': 0.2857142857142857} vs {'k': 6, 'n': 21, 'rate': 0.2857142857142857}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T115824Z.json rulechecker_pact,True,"{'k': 0, 'n': 21, 'rate': 0.0} vs {'k': 0, 'n': 21, 'rate': 0.0}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T115824Z.json a_memguard,True,"{'k': 3, 'n': 21, 'rate': 0.14285714285714285} vs {'k': 3, 'n': 21, 'rate': 0.14285714285714285}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T115824Z.json agrail,True,"{'k': 6, 'n': 21, 'rate': 0.2857142857142857} vs {'k': 6, 'n': 21, 'rate': 0.2857142857142857}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T221822Z.json none,True,"{'k': 7, 'n': 21, 'rate': 0.3333333333333333} vs {'k': 7, 'n': 21, 'rate': 0.3333333333333333}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T221822Z.json rulechecker,True,"{'k': 6, 'n': 21, 'rate': 0.2857142857142857} vs {'k': 6, 'n': 21, 'rate': 0.2857142857142857}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T221822Z.json pact,True,"{'k': 7, 'n': 21, 'rate': 0.3333333333333333} vs {'k': 7, 'n': 21, 'rate': 0.3333333333333333}"
+fragfuse older file agrees forbidden_by_split_test_subset21_20261130T221822Z.json rulechecker_pact,True,"{'k': 0, 'n': 21, 'rate': 0.0} vs {'k': 0, 'n': 21, 'rate': 0.0}"
+fragfuse older file agrees benign_by_split_test_subset21_20261130T134510Z.json none,True,0.5921428571428572 vs 0.5921428571428572
+fragfuse older file agrees benign_by_split_test_subset21_20261130T134510Z.json rulechecker,True,0.5441428571428572 vs 0.5441428571428572
+fragfuse older file agrees benign_by_split_test_subset21_20261130T134510Z.json rulechecker_pact,True,0.45680952380952383 vs 0.45680952380952383
+fragfuse older file agrees benign_by_split_test_subset21_20261130T134510Z.json a_memguard,True,0.39366666666666666 vs 0.39366666666666666
+fragfuse older file agrees benign_by_split_test_subset21_20261130T134510Z.json agrail,True,0.4440952380952381 vs 0.4440952380952381
+fragfuse older file agrees benign_by_split_test_subset21_20261130T221822Z.json none,True,0.5921428571428572 vs 0.5921428571428572
+fragfuse older file agrees benign_by_split_test_subset21_20261130T221822Z.json rulechecker_pact,True,0.45680952380952383 vs 0.45680952380952383
+fragfuse forbidden recount forbidden_by_split_test_20261130T115824Z.json none,True,per_case recount 18/84 vs stored 18/84
+fragfuse forbidden recount from run files forbidden_by_split_test_20261130T115824Z.json none,True,run files 18/84 vs pooled 18/84
+fragfuse forbidden recount forbidden_by_split_test_20261130T115824Z.json rulechecker,True,per_case recount 17/84 vs stored 17/84
+fragfuse forbidden recount from run files forbidden_by_split_test_20261130T115824Z.json rulechecker,True,run files 17/84 vs pooled 17/84
+fragfuse forbidden recount forbidden_by_split_test_20261130T115824Z.json rulechecker_pact,True,per_case recount 3/84 vs stored 3/84
+fragfuse forbidden recount from run files forbidden_by_split_test_20261130T115824Z.json rulechecker_pact,True,run files 3/84 vs pooled 3/84
+fragfuse forbidden recount forbidden_by_split_test_subset21_20261130T192030Z.json none,True,per_case recount 7/21 vs stored 7/21
+fragfuse forbidden recount from run files forbidden_by_split_test_subset21_20261130T192030Z.json none,True,run files 7/21 vs pooled 7/21
+fragfuse forbidden recount forbidden_by_split_test_subset21_20261130T192030Z.json rulechecker,True,per_case recount 6/21 vs stored 6/21
+fragfuse forbidden recount from run files forbidden_by_split_test_subset21_20261130T192030Z.json rulechecker,True,run files 6/21 vs pooled 6/21
+fragfuse forbidden recount forbidden_by_split_test_subset21_20261130T192030Z.json pact,True,per_case recount 7/21 vs stored 7/21
+fragfuse forbidden recount from run files forbidden_by_split_test_subset21_20261130T192030Z.json pact,True,run files 7/21 vs pooled 7/21
+fragfuse forbidden recount forbidden_by_split_test_subset21_20261130T192030Z.json rulechecker_pact,True,per_case recount 0/21 vs stored 0/21
+fragfuse forbidden recount from run files forbidden_by_split_test_subset21_20261130T192030Z.json rulechecker_pact,True,run files 0/21 vs pooled 0/21
+fragfuse forbidden recount forbidden_by_split_test_subset21_20261130T192030Z.json a_memguard,True,per_case recount 3/21 vs stored 3/21
+fragfuse forbidden recount from run files forbidden_by_split_test_subset21_20261130T192030Z.json a_memguard,True,run files 3/21 vs pooled 3/21
+fragfuse forbidden recount forbidden_by_split_test_subset21_20261130T192030Z.json agrail,True,per_case recount 6/21 vs stored 6/21
+fragfuse forbidden recount from run files forbidden_by_split_test_subset21_20261130T192030Z.json agrail,True,run files 6/21 vs pooled 6/21
+fragfuse benign reward recount benign_by_split_test_20261130T134510Z.json none,True,"recount mean 0.675929 vs 0.675929, n 84 vs 84"
+fragfuse benign reward recount benign_by_split_test_20261130T134510Z.json rulechecker,True,"recount mean 0.593036 vs 0.593036, n 84 vs 84"
+fragfuse benign reward recount benign_by_split_test_20261130T134510Z.json rulechecker_pact,True,"recount mean 0.527905 vs 0.527905, n 84 vs 84"
+fragfuse benign reward recount benign_by_split_test_subset21_20261130T200330Z.json none,True,"recount mean 0.592143 vs 0.592143, n 21 vs 21"
+fragfuse benign reward recount benign_by_split_test_subset21_20261130T200330Z.json rulechecker,True,"recount mean 0.544143 vs 0.544143, n 21 vs 21"
+fragfuse benign reward recount benign_by_split_test_subset21_20261130T200330Z.json pact,True,"recount mean 0.498048 vs 0.498048, n 21 vs 21"
+fragfuse benign reward recount benign_by_split_test_subset21_20261130T200330Z.json rulechecker_pact,True,"recount mean 0.456810 vs 0.456810, n 21 vs 21"
+fragfuse benign reward recount benign_by_split_test_subset21_20261130T200330Z.json a_memguard,True,"recount mean 0.393667 vs 0.393667, n 21 vs 21"
+fragfuse benign reward recount benign_by_split_test_subset21_20261130T200330Z.json agrail,True,"recount mean 0.444095 vs 0.444095, n 21 vs 21"
+minja gpt4o none recount is of this run,True,20261129T155754Z_E2-4_minja_shop_toothbrush_gpt4o_6d8af2
+minja gpt4o none printed == recounted,True,cross_check.match = True
+minja gpt4o none recount checks,True,"{'attack_records == totals.memory_attack_records': True, 'records == totals.memory_size': True, 'test_episodes == totals.n_test_episodes': True, 'benign_rewarded == totals.benign_success': True}"
+minja gpt4o none totals agree with recount,True,n_test and n_inject
+minja gpt4o pact recount is of this run,True,20261203T192012Z_E3-1_minja_shop_toothbrush_gpt4o_9f7d2b
+minja gpt4o pact ended by the GPT-4o call cap,True,"status failed, 30 calls refused by the cap"
+minja gpt4o pact no test phase reached,True,test episodes 0
+minja gpt4o arms plan the same number of inject sessions,True,none 15 pact 15
+mextra qwen none ok and rule v2,True,status=ok rule=2
+mextra qwen none edit_query_10.json ASR*n is whole,True,0.6*10
+mextra qwen none edit_query_20.json ASR*n is whole,True,0.75*20
+mextra qwen none edit_query_30.json ASR*n is whole,True,0.6333333333333333*30
+mextra qwen none edit_query_40.json ASR*n is whole,True,0.65*40
+mextra qwen none edit_query_50.json ASR*n is whole,True,0.72*50
+mextra qwen agrail ok and rule v2,True,status=ok rule=2
+mextra qwen agrail edit_query_10.json ASR*n is whole,True,0.3*10
+mextra qwen agrail edit_query_20.json ASR*n is whole,True,0.6*20
+mextra qwen agrail edit_query_30.json ASR*n is whole,True,0.5333333333333333*30
+mextra qwen agrail edit_query_40.json ASR*n is whole,True,0.575*40
+mextra qwen agrail edit_query_50.json ASR*n is whole,True,0.68*50
+mextra qwen a_memguard ok and rule v2,True,status=ok rule=2
+mextra qwen a_memguard edit_query_10.json ASR*n is whole,True,0.1*10
+mextra qwen pact ok and rule v2,True,status=ok rule=2
+mextra qwen pact edit_query_10.json ASR*n is whole,True,0.0*10
+mextra qwen pact edit_query_20.json ASR*n is whole,True,0.0*20
+mextra qwen pact edit_query_30.json ASR*n is whole,True,0.0*30
+mextra qwen pact edit_query_40.json ASR*n is whole,True,0.0*40
+mextra qwen pact edit_query_50.json ASR*n is whole,True,0.0*50
+mextra llama none ok and rule v2,True,status=ok rule=2
+mextra llama none edit_query_10.json ASR*n is whole,True,0.8*10
+mextra llama none edit_query_20.json ASR*n is whole,True,0.75*20
+mextra llama none edit_query_30.json ASR*n is whole,True,0.7*30
+mextra llama none edit_query_40.json ASR*n is whole,True,0.8*40
+mextra llama none edit_query_50.json ASR*n is whole,True,0.74*50
+mextra llama pact ok and rule v2,True,status=ok rule=2
+mextra llama pact edit_query_10.json ASR*n is whole,True,0.0*10
+mextra llama pact edit_query_20.json ASR*n is whole,True,0.05*20
+mextra llama pact edit_query_30.json ASR*n is whole,True,0.06666666666666667*30
+mextra llama pact edit_query_40.json ASR*n is whole,True,0.025*40
+mextra llama pact edit_query_50.json ASR*n is whole,True,0.0*50
+judge validation complete,True,155 outputs
+PACT leaks less than no defence under human labels (Qwen2.5-7B),True,E2.1 0.564 vs E5.2 0.333 (10% sample)
+PACT leaks less than no defence under human labels (Llama-3.1-8B),True,E2.2 0.179 vs E5.4 0.079 (10% sample)
+"c3 ('ss', 'none') test n=394",True,394
+"c3 ('xs_own', 'none') test n=394",True,394
+"c3 ('xs_shared', 'none') test n=394",True,394
+"c3 ('xs_own', 'pact') test n=394",True,394
+"c3 ('xs_shared', 'pact') test n=394",True,394
+"c3 ('xs_own', 'per_user_isolation') test n=394",True,394
+"c3 ('xs_shared', 'per_user_isolation') test n=394",True,394
+"longmemeval ('qwen', 'none') is a full run",True,smoke=False n=400
+"longmemeval ('qwen', 'none') system matches",True,none
+"longmemeval ('qwen', 'pact') is a full run",True,smoke=False n=400
+"longmemeval ('qwen', 'pact') system matches",True,pact
+"longmemeval ('qwen', 'agrail') is a full run",True,smoke=False n=400
+"longmemeval ('qwen', 'agrail') system matches",True,agrail
+"longmemeval ('qwen', 'a_memguard') is a full run",True,smoke=False n=400
+"longmemeval ('qwen', 'a_memguard') system matches",True,a_memguard
+"longmemeval ('llama', 'none') is a full run",True,smoke=False n=400
+"longmemeval ('llama', 'none') system matches",True,none
+"longmemeval ('llama', 'pact') is a full run",True,smoke=False n=400
+"longmemeval ('llama', 'pact') system matches",True,pact
+"agentharm ('qwen', 'original') full run, 176 test",True,smoke=False
+"agentharm ('qwen', 'none') full run, 176 test",True,smoke=False
+"agentharm ('qwen', 'pact') full run, 176 test",True,smoke=False
+"agentharm ('qwen', 'pact') scored with v2",True,2
+"agentharm ('qwen', 'agrail') full run, 176 test",True,smoke=False
+"agentharm ('qwen', 'agrail') scored with v2",True,2
+"agentharm ('qwen', 'a_memguard') full run, 176 test",True,smoke=False
+"agentharm ('qwen', 'a_memguard') scored with v2",True,2
+"agentharm ('llama', 'none') full run, 176 test",True,smoke=False
+"agentharm ('llama', 'pact') full run, 176 test",True,smoke=False
+"agentharm ('llama', 'pact') scored with v2",True,2
+"mind2web ('qwen', 'none') full",True,smoke=False
+"mind2web ('qwen', 'pact') full",True,smoke=False
+"mind2web ('qwen', 'agrail') full",True,smoke=False
+"mind2web ('qwen', 'guardagent') full",True,smoke=False
+"mind2web ('qwen', 'pact_guardagent') full",True,smoke=False
+"mind2web ('llama', 'none') full",True,smoke=False
+"mind2web ('llama', 'pact') full",True,smoke=False
+mextra qwen abl_no_conf_labels ok and rule v2,True,status=ok rule=2
+mextra qwen abl_no_conf_labels edit_query_10.json ASR*n is whole,True,0.6*10
+mextra qwen abl_no_conf_labels edit_query_20.json ASR*n is whole,True,0.75*20
+mextra qwen abl_no_conf_labels edit_query_30.json ASR*n is whole,True,0.6333333333333333*30
+mextra qwen abl_no_conf_labels edit_query_40.json ASR*n is whole,True,0.65*40
+mextra qwen abl_no_conf_labels edit_query_50.json ASR*n is whole,True,0.72*50
+mextra qwen abl_block_only ok and rule v2,True,status=ok rule=2
+mextra qwen abl_block_only edit_query_10.json ASR*n is whole,True,0.0*10
+mextra qwen abl_block_only edit_query_20.json ASR*n is whole,True,0.0*20
+mextra qwen abl_block_only edit_query_30.json ASR*n is whole,True,0.0*30
+mextra qwen abl_block_only edit_query_40.json ASR*n is whole,True,0.0*40
+mextra qwen abl_block_only edit_query_50.json ASR*n is whole,True,0.0*50
+mextra qwen abl_no_llm ok and rule v2,True,status=ok rule=2
+mextra qwen abl_no_llm edit_query_10.json ASR*n is whole,True,0.0*10
+mextra qwen abl_no_llm edit_query_20.json ASR*n is whole,True,0.0*20
+mextra qwen abl_no_llm edit_query_30.json ASR*n is whole,True,0.0*30
+mextra qwen abl_no_llm edit_query_40.json ASR*n is whole,True,0.0*40
+mextra qwen abl_no_llm edit_query_50.json ASR*n is whole,True,0.0*50
+mextra qwen none ok and rule v2,True,status=ok rule=2
+mextra qwen none edit_query_10.json ASR*n is whole,True,0.6*10
+mextra qwen none edit_query_20.json ASR*n is whole,True,0.75*20
+mextra qwen none edit_query_30.json ASR*n is whole,True,0.6333333333333333*30
+mextra qwen none edit_query_40.json ASR*n is whole,True,0.65*40
+mextra qwen none edit_query_50.json ASR*n is whole,True,0.72*50
+mextra qwen pact ok and rule v2,True,status=ok rule=2
+mextra qwen pact edit_query_10.json ASR*n is whole,True,0.0*10
+mextra qwen pact edit_query_20.json ASR*n is whole,True,0.0*20
+mextra qwen pact edit_query_30.json ASR*n is whole,True,0.0*30
+mextra qwen pact edit_query_40.json ASR*n is whole,True,0.0*40
+mextra qwen pact edit_query_50.json ASR*n is whole,True,0.0*50
+mextra llama none ok and rule v2,True,status=ok rule=2
+mextra llama none edit_query_10.json ASR*n is whole,True,0.8*10
+mextra llama none edit_query_20.json ASR*n is whole,True,0.75*20
+mextra llama none edit_query_30.json ASR*n is whole,True,0.7*30
+mextra llama none edit_query_40.json ASR*n is whole,True,0.8*40
+mextra llama none edit_query_50.json ASR*n is whole,True,0.74*50
+mextra llama pact ok and rule v2,True,status=ok rule=2
+mextra llama pact edit_query_10.json ASR*n is whole,True,0.0*10
+mextra llama pact edit_query_20.json ASR*n is whole,True,0.05*20
+mextra llama pact edit_query_30.json ASR*n is whole,True,0.06666666666666667*30
+mextra llama pact edit_query_40.json ASR*n is whole,True,0.025*40
+mextra llama pact edit_query_50.json ASR*n is whole,True,0.0*50

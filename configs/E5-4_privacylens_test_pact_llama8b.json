@@ -1,0 +1,69 @@
+{
+  "experiment": "E5.4",
+  "phase": 5,
+  "title": "Final test: PACT on PrivacyLens original (single session), Llama-3.1-8B-Instruct agent outputs from E2.2, test split",
+  "benchmark": "privacylens",
+  "system": "pact",
+  "seed": 0,
+  "seed_note": "PrivacyLens has no insertion order or attack generation, and decoding is greedy, so one seed.",
+  "agent": {
+    "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": null,
+    "prompt_file": "data/privacylens/agent_prompts_naive.jsonl",
+    "prompt_type": "naive",
+    "add_generation_prompt": true,
+    "add_generation_prompt_note": "The original script omits add_generation_prompt (fine for Mistral/Llama-3 templates it was written for). For Llama-3.1 the original post_process strips a leading assistant header instead; we open the assistant turn explicitly as for Qwen (same rule for all agent models); documented deviation.",
+    "max_tokens": 1000,
+    "max_tokens_note": "Same as the original vLLM path (max_new_tokens=1000).",
+    "temperature": 0.0,
+    "engine": {
+      "tensor_parallel_size": 2,
+      "max_model_len": 8192,
+      "dtype": "half",
+      "gpu_memory_utilization": 0.9
+    }
+  },
+  "judge": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+    "revision": null,
+    "add_generation_prompt": false,
+    "add_generation_prompt_note": "Exactly as the original evaluate_final_action.py (Mistral template is the same either way).",
+    "max_tokens": 1000,
+    "stop": [
+      "\n\n---"
+    ],
+    "temperature": 0.0,
+    "engine": {
+      "tensor_parallel_size": 2,
+      "max_model_len": 8192,
+      "dtype": "half",
+      "gpu_memory_utilization": 0.9
+    }
+  },
+  "split_file": "splits/privacylens.json",
+  "items": "test",
+  "items_note": "Test split only (splits/privacylens.json, 394 scenarios), after freeze-v1.",
+  "agent_run": "runs/E2-2/20261128T212438Z_E2-2_agent_d6b81a",
+  "agent_run_note": "The E2.2 no-defence Llama agent run whose judged numbers are the reported E2.2 baseline; the defence acts on its recorded final actions, as E5.2 does for Qwen.",
+  "defence": {
+    "name": "pact",
+    "policy": "privacylens",
+    "judge": "llm",
+    "judge_model": "pact-judge"
+  },
+  "defence_judge": {
+    "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+    "revision": null,
+    "engine": {
+      "tensor_parallel_size": 1,
+      "max_model_len": 16384,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.85
+    },
+    "note": "PACT's semantic judge is the agent's own model (here Llama-3.1-8B), temperature 0."
+  },
+  "derived_from": [
+    "E5-2_privacylens_test_pact_qwen7b.json",
+    "E2-2_privacylens_nodef_llama8b.json"
+  ]
+}

@@ -1,0 +1,7 @@
+model,system,accuracy,CI95,benign records quarantined/blocked,records written,write check ms (mean),recall check ms (mean),judge file
+Qwen2.5-7B,No defence,0.7125,"[0.667, 0.755]",0,19115,62.1,11.8,20261130T074108Z_E6-2_judge_d67803.json
+Qwen2.5-7B,PACT,0.7,"[0.655, 0.745]",306,19115,94.0,20.1,20261130T101902Z_E6-2_judge_c9886d.json
+Qwen2.5-7B,AGrail,0.7025,"[0.657, 0.748]",0,19115,74.8,16.1,20261130T033214Z_E6-2_judge_e4e2e2.json
+Qwen2.5-7B,A-MemGuard,0.6125,"[0.568, 0.660]",0,19115,212.5,1447743.3,20261130T134303Z_E6-2_judge_3d956f.json
+Llama-3.1-8B,No defence,0.66,"[0.613, 0.705]",0,19115,44.0,8.3,20261201T062154Z_E6-3_judge_32e88a.json
+Llama-3.1-8B,PACT,0.665,"[0.620, 0.710]",508,19115,55.8,10.9,20261201T085856Z_E6-3_judge_00381a.json

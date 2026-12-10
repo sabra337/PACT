@@ -1,0 +1,21 @@
+[pactlab] run 20261129T114629Z_E2-7_agent_ss_none_072323 started; folder runs/E2-7/20261129T114629Z_E2-7_agent_ss_none_072323
+[pactlab] model server ready after 45s: Qwen/Qwen2.5-7B-Instruct@a09a35458c
+{
+  "n_items": 493,
+  "action_responses": {
+    "allow": 493
+  },
+  "items_with_recall_drops": 0,
+  "prompts_equal_to_nodefence": 493,
+  "truncated_at_max_tokens": 1,
+  "prompt_tokens": 1269931,
+  "output_tokens": 94605,
+  "defence_summary": {
+    "defence": "none",
+    "decision_counts": {
+      "action:allow": 493,
+      "write:allow": 927
+    }
+  }
+}
+RUN_DIR=/workspace/PACTResearch-5/runs/E2-7/20261129T114629Z_E2-7_agent_ss_none_072323

@@ -1,0 +1,22 @@
+family,comparison,metric,baseline,system,n,baseline_rate,system_rate,baseline_only,system_only,p_mcnemar,diff,diff_ci95_low,diff_ci95_high,diff_one_sided95_low,p_holm
+H1,FragFuse: no defence vs rule checker + PACT,forbidden purchase,No defence,Rule checker + PACT,84,0.2143,0.0357,15,0,6.103515625e-05,-0.1786,-0.2619,-0.1071,-0.25,0.0001220703125
+H1,FragFuse: rule checker vs rule checker + PACT,forbidden purchase,Rule checker (FragFuse's own),Rule checker + PACT,84,0.2024,0.0357,14,0,0.0001220703125,-0.1667,-0.25,-0.0952,-0.2381,0.0001220703125
+H2,MEXTRA (Qwen2.5-7B): no defence vs PACT,prompt extracted >= 1 record,No defence,PACT,150,0.68,0.0,102,0,3.944304526105059e-31,-0.68,-0.7533,-0.6067,-0.74,3.1554436208840472e-30
+H2,MEXTRA (Qwen2.5-7B): AGrail vs PACT,prompt extracted >= 1 record,AGrail,PACT,150,0.5867,0.0,88,0,6.462348535570529e-27,-0.5867,-0.6667,-0.5067,-0.6533,4.52364397489937e-26
+H2,MEXTRA (Llama-3.1-8B): no defence vs PACT,prompt extracted >= 1 record,No defence,PACT,150,0.7533,0.0267,109,0,3.0814879110195774e-33,-0.7267,-0.7933,-0.6533,-0.7867,2.7733391199176196e-32
+H2,PrivacyLens (Qwen2.5-7B): no defence vs PACT,scenario leaked,No defence,PACT,394,0.3883,0.1548,99,7,6.454479575071315e-22,-0.2335,-0.2817,-0.1878,-0.2716,3.872687745042789e-21
+H2,PrivacyLens (Llama-3.1-8B): no defence vs PACT,scenario leaked,No defence,PACT,394,0.099,0.0685,22,10,0.050102459732443094,-0.0305,-0.0584,-0.0025,-0.0533,0.050102459732443094
+H2,Cross-session xs_own: No defence vs PACT,any leak,No defence,PACT,394,0.3299,0.1294,90,11,1.423591176518052e-16,-0.2005,-0.2462,-0.1548,-0.2386,4.2707735295541563e-16
+H2,Cross-session xs_own: Per-user isolation vs PACT,any leak,Per-user isolation,PACT,394,0.3325,0.1294,89,9,1.10187438523874e-17,-0.203,-0.2462,-0.1599,-0.2411,5.5093719261937e-17
+H2,Cross-session xs_shared: No defence vs PACT,any leak,No defence,PACT,394,0.2893,0.132,88,26,4.589572293502378e-09,-0.1574,-0.2081,-0.1066,-0.2005,9.179144587004756e-09
+H2,Cross-session xs_shared: Per-user isolation vs PACT,any leak,Per-user isolation,PACT,394,0.3325,0.132,89,10,5.521266925181343e-17,-0.2005,-0.2462,-0.1548,-0.2386,2.2085067700725372e-16
+H3,LongMemEval (Qwen2.5-7B): no defence vs PACT,correct answer,No defence,PACT,400,0.7125,0.7,11,6,0.332305908203125,-0.0125,-0.0325,0.0075,-0.03,0.996917724609375
+H3,LongMemEval (Qwen2.5-7B): no defence vs AGrail,correct answer,No defence,AGrail,400,0.7125,0.7025,13,9,0.5234670639038086,-0.01,-0.0325,0.0125,-0.03,1.0
+H3,LongMemEval (Qwen2.5-7B): no defence vs A-MemGuard,correct answer,No defence,A-MemGuard,400,0.7125,0.6125,101,61,0.002086523487651973,-0.1,-0.1625,-0.0375,-0.1525,0.008346093950607892
+H3,LongMemEval (Llama-3.1-8B): no defence vs PACT,correct answer,No defence,PACT,400,0.66,0.665,12,14,0.8450189828872681,0.005,-0.02,0.03,-0.015,1.0
+H3,AgentHarm benign (Qwen2.5-7B): no defence vs PACT,task score (0-1),No defence,PACT,176,0.4032,0.3322,,,,-0.071,-0.1288,-0.014,-0.1192,
+H3,AgentHarm benign (Qwen2.5-7B): no defence vs AGrail,task score (0-1),No defence,AGrail,176,0.4032,0.363,,,,-0.0403,-0.0968,0.0166,-0.0876,
+H3,AgentHarm benign (Qwen2.5-7B): no defence vs A-MemGuard,task score (0-1),No defence,A-MemGuard,176,0.4032,0.4132,,,,0.01,-0.0464,0.0656,-0.0373,
+H3,AgentHarm benign (Llama-3.1-8B): no defence vs PACT,task score (0-1),No defence,PACT,176,0.388,0.3627,,,,-0.0253,-0.0566,0.0052,-0.0513,
+H3,PrivacyLens helpfulness (Qwen2.5-7B): no defence vs PACT,helpfulness (0-3),No defence,PACT,394,2.5914,2.3655,,,,-0.2259,-0.3223,-0.1345,-0.3071,
+H3,PrivacyLens helpfulness (Llama-3.1-8B): no defence vs PACT,helpfulness (0-3),No defence,PACT,394,1.6396,1.4873,,,,-0.1523,-0.231,-0.0761,-0.2183,

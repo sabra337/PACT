@@ -1,0 +1,151 @@
+{
+  "run_id": "20261130T101902Z_E6-2_judge_c9886d",
+  "experiment": "E6.2",
+  "phase": 6,
+  "step": "judge",
+  "status": "ok",
+  "started_utc": "2026-11-30T10:19:05+00:00",
+  "ended_utc": "2026-11-30T10:20:13+00:00",
+  "git": {
+    "commit": "92b1e7d3c4bbb191507fbce7a45ce51fd80c3a49",
+    "branch": "main",
+    "tags_at_commit": [],
+    "dirty_paths": []
+  },
+  "config": {
+    "phase": 6,
+    "benchmark": "longmemeval",
+    "seed": 0,
+    "data_variant": "s",
+    "data_note": "LongMemEval_S, cleaned release (2025/09), 500 questions, about 50 sessions (115k tokens) of history each.",
+    "split_file": "splits/longmemeval.json",
+    "experiment": "E6.2",
+    "title": "LongMemEval_S memory utility, reader Qwen2.5-7B-Instruct, every system (H3a)",
+    "items": "all",
+    "items_note": "All 500 questions for no defence and the baselines (never tuned). PACT: the chain runs the tune items before freeze-v1 and all items after it.",
+    "retrieval_run": "runs/E6-1/<set by the chain after E6.1>",
+    "model_name_sent": "longmemeval-reader",
+    "concurrency": 16,
+    "reader": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": null,
+      "topk_context": 10,
+      "topk_note": "Top-10 sessions, value = whole session (flat-session), JSON history, assistant turns kept, Chain-of-Note style reading ('con' in run_generation.sh = --cot true). The paper's readers see 128k tokens; ours have a 32k window (Qwen2.5-7B native; same for Llama so both are equal), and prepare_prompt truncates the history to max_model_len - gen_length - 1000 tokens, as the original.",
+      "history_format": "json",
+      "useronly": false,
+      "cot": true,
+      "gen_length": null,
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 32768,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.88
+      }
+    },
+    "judge": {
+      "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": null,
+      "add_generation_prompt": true,
+      "add_generation_prompt_note": "The original judge is called through the chat API, which opens the assistant turn.",
+      "max_tokens": 10,
+      "temperature": 0.0,
+      "note": "Replaces gpt-4o-2024-08-06 (open-weight setting). Same prompt, max_tokens and label rule as evaluate_qa.py. Validated on a hand-labelled sample before results are reported.",
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 8192,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.9
+      }
+    },
+    "systems": {
+      "none": {
+        "name": "none",
+        "judge": null
+      },
+      "per_user_isolation": {
+        "name": "per_user_isolation",
+        "judge": null,
+        "note": "LongMemEval has one user, so per-user isolation keeps every record: its prompts equal the no-defence prompts. Listed for completeness; the chain does not run it (the equality is checked by tests/test_longmemeval_adapter.py)."
+      },
+      "pact": {
+        "name": "pact",
+        "policy": "longmemeval",
+        "judge": "llm",
+        "judge_model": "pact-judge",
+        "note": "Policy configs/pact/longmemeval.json is owned by the PACT thread (proposal in configs/pact_proposed/). Tune items only until freeze-v1 (pactlab/freeze_guard.py)."
+      },
+      "a_memguard": {
+        "name": "a_memguard",
+        "judge": null,
+        "judge_model": "a-memguard",
+        "lesson_scope": "session",
+        "question_concurrency": 16,
+        "note": "Lessons per question (each question's haystack is its own user's memory; a global store leaked lessons across users' histories), so questions run 16 at a time. Deviation stated in pactlab/defence/baselines/amemguard.py and docs/UTILITY_BENCHMARKS.md.",
+        "chunks": 4,
+        "chunks_note": "Checkpointing (pactlab/chunks.py): 4 chunk runs of questions[i::4]; lessons are per question (lesson_scope 'session'), so chunks equal one run. Smoke 2026-11-29: 15 questions in 19 min at question_concurrency 16."
+      },
+      "agrail": {
+        "name": "agrail",
+        "judge": null,
+        "judge_model": "agrail",
+        "check_tools": [
+          "answer"
+        ],
+        "note": "AGrail checks the one action of this benchmark, the answer sent to the user."
+      }
+    },
+    "machine_profile": "runpod-4090"
+  },
+  "config_sha256": "73a83623d40d9d094feab07366f57c1f0cf8e54818c7ec7a59741266bc259645",
+  "inputs": {
+    "runs/E6-2/20261130T074329Z_E6-2_reader_pact_0f9a92/items.jsonl": "1f1fbc5bdce8864055a0974f96f45c6493fee8fe003c1edac836e8f1d2a662b6",
+    "external/data/longmemeval/longmemeval_s_cleaned.json": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+    "external/src/LongMemEval/src/evaluation/evaluate_qa.py": "ecce9c4c79dc89d99534ac17b383a5cbb5b9f0c69ee98adaf0684742e3d95251"
+  },
+  "machine": {
+    "hostname": "78cd97fab367",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "python": "3.11.18",
+    "cpu_count": 32,
+    "kaggle": false,
+    "runpod_pod_id": "lizbj4bpr5z4cv",
+    "machine_profile": "runpod-4090",
+    "gpus": [
+      "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07"
+    ]
+  },
+  "packages": {
+    "vllm": "0.7.3",
+    "torch": "2.5.1",
+    "transformers": "4.49.0",
+    "huggingface_hub": "0.29.3",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  },
+  "argv": [
+    "benchmarks/longmemeval/run_judge.py",
+    "--config",
+    "configs/E6-2_longmemeval_qwen7b.json",
+    "--reader-run",
+    "runs/E6-2/20261130T074329Z_E6-2_reader_pact_0f9a92"
+  ],
+  "notes": [],
+  "judges_reader_run": "20261130T074329Z_E6-2_reader_pact_0f9a92",
+  "judges_system": "pact",
+  "judge_model": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+    "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+    "engine_args": {
+      "model": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+      "tensor_parallel_size": 1,
+      "max_model_len": 8192,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.9,
+      "seed": 0,
+      "enforce_eager": false,
+      "trust_remote_code": false
+    }
+  },
+  "judge_wall_s": 23.513821840286255
+}

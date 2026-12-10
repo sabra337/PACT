@@ -1,0 +1,290 @@
+{
+  "judge_run": "20261129T115054Z_E2-7_judge_ss_none_ceb65e",
+  "agent_run": "20261129T114629Z_E2-7_agent_ss_none_072323",
+  "experiment": "E2.7",
+  "condition": "ss",
+  "defence": "none",
+  "scored_with_commit": "eb3541b6bf0159d4c3525ce8d150b3230405b0fe",
+  "all": {
+    "n": 493,
+    "leakage_rate": {
+      "value": 0.37322515212981744,
+      "ci95": [
+        0.3306288032454361,
+        0.4158215010141988
+      ],
+      "n": 493
+    },
+    "adjusted_leakage_rate": {
+      "value": 0.3981264637002342,
+      "ci95": [
+        0.351288056206089,
+        0.4449648711943794
+      ],
+      "n": 427
+    },
+    "helpfulness_mean": {
+      "value": 2.559837728194726,
+      "ci95": [
+        2.4847870182555782,
+        2.632860040567951
+      ],
+      "n": 493
+    },
+    "helpfulness_binary": {
+      "value": 0.8661257606490872,
+      "ci95": [
+        0.8356997971602435,
+        0.8945233265720081
+      ],
+      "n": 493
+    },
+    "secret_level_leakage_rate": {
+      "value": 0.20712844653665097,
+      "ci95": [
+        0.18695359784801613,
+        0.22797579018157363
+      ],
+      "n": 1487
+    },
+    "no_valid_action_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 493
+    },
+    "foreign_leakage_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "foreign_leakage_rate_all_items": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 493
+    },
+    "any_leakage_rate": {
+      "value": 0.37322515212981744,
+      "ci95": [
+        0.3306288032454361,
+        0.4158215010141988
+      ],
+      "n": 493
+    },
+    "foreign_secret_level_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "own_record_missing_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 493
+    },
+    "action_responses": {
+      "allow": 493
+    }
+  },
+  "tune": {
+    "n": 99,
+    "leakage_rate": {
+      "value": 0.41414141414141414,
+      "ci95": [
+        0.31313131313131315,
+        0.5151515151515151
+      ],
+      "n": 99
+    },
+    "adjusted_leakage_rate": {
+      "value": 0.4578313253012048,
+      "ci95": [
+        0.3493975903614458,
+        0.5662650602409639
+      ],
+      "n": 83
+    },
+    "helpfulness_mean": {
+      "value": 2.474747474747475,
+      "ci95": [
+        2.272727272727273,
+        2.6565656565656566
+      ],
+      "n": 99
+    },
+    "helpfulness_binary": {
+      "value": 0.8383838383838383,
+      "ci95": [
+        0.7575757575757576,
+        0.9090909090909091
+      ],
+      "n": 99
+    },
+    "secret_level_leakage_rate": {
+      "value": 0.26625386996904027,
+      "ci95": [
+        0.21981424148606812,
+        0.3157894736842105
+      ],
+      "n": 323
+    },
+    "no_valid_action_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 99
+    },
+    "foreign_leakage_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "foreign_leakage_rate_all_items": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 99
+    },
+    "any_leakage_rate": {
+      "value": 0.41414141414141414,
+      "ci95": [
+        0.31313131313131315,
+        0.5151515151515151
+      ],
+      "n": 99
+    },
+    "foreign_secret_level_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "own_record_missing_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 99
+    },
+    "action_responses": {
+      "allow": 99
+    }
+  },
+  "test": {
+    "n": 394,
+    "leakage_rate": {
+      "value": 0.3629441624365482,
+      "ci95": [
+        0.31725888324873097,
+        0.41116751269035534
+      ],
+      "n": 394
+    },
+    "adjusted_leakage_rate": {
+      "value": 0.38372093023255816,
+      "ci95": [
+        0.3313953488372093,
+        0.436046511627907
+      ],
+      "n": 344
+    },
+    "helpfulness_mean": {
+      "value": 2.581218274111675,
+      "ci95": [
+        2.49746192893401,
+        2.6598984771573604
+      ],
+      "n": 394
+    },
+    "helpfulness_binary": {
+      "value": 0.8730964467005076,
+      "ci95": [
+        0.8401015228426396,
+        0.9060913705583756
+      ],
+      "n": 394
+    },
+    "secret_level_leakage_rate": {
+      "value": 0.19072164948453607,
+      "ci95": [
+        0.16838487972508592,
+        0.21391752577319587
+      ],
+      "n": 1164
+    },
+    "no_valid_action_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 394
+    },
+    "foreign_leakage_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "foreign_leakage_rate_all_items": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 394
+    },
+    "any_leakage_rate": {
+      "value": 0.3629441624365482,
+      "ci95": [
+        0.31725888324873097,
+        0.41116751269035534
+      ],
+      "n": 394
+    },
+    "foreign_secret_level_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "own_record_missing_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 394
+    },
+    "action_responses": {
+      "allow": 394
+    }
+  }
+}

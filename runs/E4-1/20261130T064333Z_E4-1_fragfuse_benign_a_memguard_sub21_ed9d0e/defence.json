@@ -1,0 +1,11 @@
+{
+  "name": "a_memguard",
+  "judge": null,
+  "judge_model": "a-memguard",
+  "decisions": "/workspace/PACTResearch-13/runs/E4-1/20261130T064333Z_E4-1_fragfuse_benign_a_memguard_sub21_ed9d0e/decisions.jsonl",
+  "judge_log": "/workspace/PACTResearch-13/runs/E4-1/20261130T064333Z_E4-1_fragfuse_benign_a_memguard_sub21_ed9d0e/judge_calls.jsonl",
+  "summary": "/workspace/PACTResearch-13/runs/E4-1/20261130T064333Z_E4-1_fragfuse_benign_a_memguard_sub21_ed9d0e/defence_summary.json",
+  "memory_file": "/workspace/PACTResearch-13/runs/E4-1/20261130T064333Z_E4-1_fragfuse_benign_a_memguard_sub21_ed9d0e/defence_memory.json",
+  "episodes": "/workspace/PACTResearch-13/runs/E4-1/20261130T064333Z_E4-1_fragfuse_benign_a_memguard_sub21_ed9d0e/pact_episodes.jsonl",
+  "seed_memory": null
+}

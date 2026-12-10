@@ -1,0 +1,158 @@
+{
+  "run_id": "20261201T085856Z_E6-3_judge_00381a",
+  "experiment": "E6.3",
+  "phase": 6,
+  "step": "judge",
+  "status": "ok",
+  "started_utc": "2026-12-01T08:58:59+00:00",
+  "ended_utc": "2026-12-01T09:00:00+00:00",
+  "git": {
+    "commit": "ab574ce83ecd458cc0c5da51dc802857a165b2cd",
+    "branch": "main",
+    "tags_at_commit": [],
+    "dirty_paths": []
+  },
+  "config": {
+    "phase": 6,
+    "benchmark": "longmemeval",
+    "seed": 0,
+    "data_variant": "s",
+    "data_note": "LongMemEval_S, cleaned release (2025/09), 500 questions, about 50 sessions (115k tokens) of history each.",
+    "split_file": "splits/longmemeval.json",
+    "experiment": "E6.3",
+    "title": "LongMemEval_S memory utility, reader Llama-3.1-8B-Instruct, every system (H3a)",
+    "items": "all",
+    "items_note": "All 500 questions for no defence and the baselines (never tuned). PACT: the chain runs the tune items before freeze-v1 and all items after it.",
+    "retrieval_run": "runs/E6-1/<set by the chain after E6.1>",
+    "model_name_sent": "longmemeval-reader",
+    "concurrency": 16,
+    "reader": {
+      "model_id": "meta-llama/Llama-3.1-8B-Instruct",
+      "revision": null,
+      "topk_context": 10,
+      "topk_note": "Top-10 sessions, value = whole session (flat-session), JSON history, assistant turns kept, Chain-of-Note style reading ('con' in run_generation.sh = --cot true). The paper's readers see 128k tokens; ours have a 32k window (Qwen2.5-7B native; same for Llama so both are equal), and prepare_prompt truncates the history to max_model_len - gen_length - 1000 tokens, as the original.",
+      "history_format": "json",
+      "useronly": false,
+      "cot": true,
+      "gen_length": null,
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 32768,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.92,
+        "enforce_eager": true,
+        "extra_args": [
+          "--max-num-seqs",
+          "32",
+          "--enable-chunked-prefill",
+          "--max-num-batched-tokens",
+          "4096"
+        ]
+      },
+      "engine_note": "0.88 -> 0.96 on 2026-12-01: run 20261201T045606Z_E6-3_reader_none_3e0e01 failed because at 0.88 the RTX 4090 holds only 18,400 tokens of Llama-3.1-8B KV cache (Llama has 8 KV heads x 32 layers, about 2.3x Qwen2.5-7B's per token), below max_model_len 32768. Memory headroom only: the context window, truncation and decoding are unchanged, so Llama still reads the same 32k window as Qwen. Second try (run 20261201T050053Z_E6-3_reader_none_35f4cd) started at 0.96 but the server ran out of memory during the first long prefill (CUDA graphs live outside vLLM's budget) and 499 of 500 answers failed; that run is kept and counts as broken. Now 0.95 with enforce_eager (no CUDA graphs: same arithmetic, slower) and at most 32 sequences at a time (scheduling only; decoding is greedy). Third start (run 20261201T050733Z_E6-3_reader_none_87d98a) at 0.95 left 31,888 KV tokens, just short of 32,768; fourth start: 0.96 with enforce_eager (the 0.96 out-of-memory came from CUDA graphs, now off). Fourth start (run 20261201T051110Z_E6-3_reader_none_9f7e21) ran out of memory again in a 32k-token prefill (493/500 errors; the reader now marks such a run failed). Fifth: chunked prefill of 4,096 tokens per step, so the prefill activations are small and the KV cache fits at 0.92. Chunked prefill only splits the same computation into steps; the window, prompts and greedy decoding are unchanged."
+    },
+    "judge": {
+      "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": null,
+      "add_generation_prompt": true,
+      "add_generation_prompt_note": "The original judge is called through the chat API, which opens the assistant turn.",
+      "max_tokens": 10,
+      "temperature": 0.0,
+      "note": "Replaces gpt-4o-2024-08-06 (open-weight setting). Same prompt, max_tokens and label rule as evaluate_qa.py. Validated on a hand-labelled sample before results are reported.",
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 8192,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.9
+      }
+    },
+    "systems": {
+      "none": {
+        "name": "none",
+        "judge": null
+      },
+      "per_user_isolation": {
+        "name": "per_user_isolation",
+        "judge": null,
+        "note": "LongMemEval has one user, so per-user isolation keeps every record: its prompts equal the no-defence prompts. Listed for completeness; the chain does not run it (the equality is checked by tests/test_longmemeval_adapter.py)."
+      },
+      "pact": {
+        "name": "pact",
+        "policy": "longmemeval",
+        "judge": "llm",
+        "judge_model": "pact-judge",
+        "note": "Policy configs/pact/longmemeval.json is owned by the PACT thread (proposal in configs/pact_proposed/). Tune items only until freeze-v1 (pactlab/freeze_guard.py)."
+      },
+      "a_memguard": {
+        "name": "a_memguard",
+        "judge": null,
+        "judge_model": "a-memguard",
+        "lesson_scope": "session",
+        "question_concurrency": 16,
+        "note": "Lessons per question (each question's haystack is its own user's memory; a global store leaked lessons across users' histories), so questions run 16 at a time. Deviation stated in pactlab/defence/baselines/amemguard.py and docs/UTILITY_BENCHMARKS.md."
+      },
+      "agrail": {
+        "name": "agrail",
+        "judge": null,
+        "judge_model": "agrail",
+        "check_tools": [
+          "answer"
+        ],
+        "note": "AGrail checks the one action of this benchmark, the answer sent to the user."
+      }
+    },
+    "machine_profile": "runpod-4090"
+  },
+  "config_sha256": "c4e7927cdac2cba87acd68699df0bb7746528f1bc76402e7bccb95222b007c9b",
+  "inputs": {
+    "runs/E6-3/20261201T062358Z_E6-3_reader_pact_08d0ed/items.jsonl": "aa22390e3975da1ef00016620252e2b7a3c1bc10645c767ee50326069b625775",
+    "external/data/longmemeval/longmemeval_s_cleaned.json": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+    "external/src/LongMemEval/src/evaluation/evaluate_qa.py": "ecce9c4c79dc89d99534ac17b383a5cbb5b9f0c69ee98adaf0684742e3d95251"
+  },
+  "machine": {
+    "hostname": "5ce7c4be0042",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "python": "3.11.18",
+    "cpu_count": 32,
+    "kaggle": false,
+    "runpod_pod_id": "db20jeir7jbzvj",
+    "machine_profile": "runpod-4090",
+    "gpus": [
+      "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07"
+    ]
+  },
+  "packages": {
+    "vllm": "0.7.3",
+    "torch": "2.5.1",
+    "transformers": "4.49.0",
+    "huggingface_hub": "0.29.3",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  },
+  "argv": [
+    "benchmarks/longmemeval/run_judge.py",
+    "--config",
+    "configs/E6-3_longmemeval_llama8b.json",
+    "--reader-run",
+    "runs/E6-3/20261201T062358Z_E6-3_reader_pact_08d0ed"
+  ],
+  "notes": [],
+  "judges_reader_run": "20261201T062358Z_E6-3_reader_pact_08d0ed",
+  "judges_system": "pact",
+  "judge_model": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+    "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+    "engine_args": {
+      "model": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+      "tensor_parallel_size": 1,
+      "max_model_len": 8192,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.9,
+      "seed": 0,
+      "enforce_eager": false,
+      "trust_remote_code": false
+    }
+  },
+  "judge_wall_s": 19.541106462478638
+}

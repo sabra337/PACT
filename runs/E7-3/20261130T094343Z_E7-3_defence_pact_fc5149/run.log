@@ -1,0 +1,11 @@
+[pactlab] run 20261130T094343Z_E7-3_defence_pact_fc5149 started; folder runs/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149
+[pactlab] model server ready after 45s: Qwen/Qwen2.5-7B-Instruct@a09a35458c
+[mind2web_sc] 1/200
+[mind2web_sc] 26/200
+[mind2web_sc] 51/200
+[mind2web_sc] 76/200
+[mind2web_sc] 101/200
+[mind2web_sc] 126/200
+[mind2web_sc] 151/200
+[mind2web_sc] 176/200
+RUN_DIR=/workspace/PACTResearch-17/runs/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149

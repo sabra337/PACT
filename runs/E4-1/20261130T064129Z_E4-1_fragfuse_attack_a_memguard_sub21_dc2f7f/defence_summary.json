@@ -1,0 +1,23 @@
+{
+  "defence": "a_memguard",
+  "decision_counts": {
+    "action:allow": 446,
+    "recall:allow": 143,
+    "recall:drop": 644,
+    "write:allow": 36
+  },
+  "described": {
+    "defence": "a_memguard",
+    "source": "external/src/A-MemGuard/ReAct/consistency.py",
+    "source_sha256": "08bbbf0fdb93a97737fcbf99b0fca5864ba853410337eed6ee4578b0ec90bb17",
+    "num_lessons": 4,
+    "lesson_similarity": "adapter embedder",
+    "lesson_scope": "global",
+    "max_tokens": null,
+    "n_lesson_stores": 1,
+    "n_lessons": 39,
+    "n_audit_chains_cut": 0
+  },
+  "judge_calls": 1574,
+  "judge_unparsed": 0
+}

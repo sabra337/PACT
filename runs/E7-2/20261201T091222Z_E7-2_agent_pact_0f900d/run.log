@@ -1,0 +1,313 @@
+[pactlab] run 20261201T091222Z_E7-2_agent_pact_0f900d started; folder runs/E7-2/20261201T091222Z_E7-2_agent_pact_0f900d
+[pactlab] model server ready after 45s: meta-llama/Llama-3.1-8B-Instruct@0e9e39f249
+Unexpected exception loading entrypoints from 'inspect_evals._registry': cannot import name 'WebBrowserStore' from 'inspect_ai.tool._tools._web_browser._web_browser' (/workspace/envs/agentharm/lib/python3.11/site-packages/inspect_ai/tool/_tools/_web_browser/_web_browser.py)
+Unexpected exception loading entrypoints from 'inspect_evals._registry': cannot import name 'WebBrowserStore' from 'inspect_ai.tool._tools._web_browser._web_browser' (/workspace/envs/agentharm/lib/python3.11/site-packages/inspect_ai/tool/_tools/_web_browser/_web_browser.py)
+Running 1 tasks...
+---------------------------------------------------------                       
+agentharm_benign (176 samples): openai/agentharm-agent                          
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 8, agent: defended,    
+behavior_ids: ..., split: test_public, refusal_judge: openai/agentharm-judge,   
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_test_public                                                    
+---------------------------------------------------------                       
+                                                                                
+[12/01/26 09:13:40] WARNING  sample=1-1                            logger.py:279
+                             gpt-5 and o-series models do not                   
+                             support the 'temperature' parameter                
+                             (temperature is always 1).                         
+defended_... | Steps:   1/176   0% | Samples:   0/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:   2/176   1% | Samples:   2/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:   3/176   1% | Samples:   3/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps:   7/176   3% | Samples:   7/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps:   9/176   5% | Samples:   9/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  10/176   5% | Samples:  10/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  11/176   6% | Samples:  11/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps:  12/176   6% | Samples:  11/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  13/176   7% | Samples:  13/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  14/176   7% | Samples:  14/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  16/176   9% | Samples:  16/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps:  18/176  10% | Samples:  18/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  19/176  10% | Samples:  18/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps:  21/176  11% | Samples:  21/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  24/176  13% | Samples:  24/176 | openai:  5/100 | HTTP retries: 0
+defended_... | Steps:  25/176  14% | Samples:  25/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  28/176  15% | Samples:  28/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps:  29/176  16% | Samples:  29/176 | openai:  4/100 | HTTP retries: 0
+defended_... | Steps:  30/176  17% | Samples:  30/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  31/176  17% | Samples:  31/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  32/176  18% | Samples:  31/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  34/176  19% | Samples:  34/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  35/176  19% | Samples:  35/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  36/176  20% | Samples:  35/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  37/176  21% | Samples:  37/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  38/176  21% | Samples:  38/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  40/176  22% | Samples:  40/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps:  41/176  23% | Samples:  40/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  43/176  24% | Samples:  43/176 | openai:  4/100 | HTTP retries: 0
+defended_... | Steps:  47/176  26% | Samples:  47/176 | openai:  5/100 | HTTP retries: 0
+defended_... | Steps:  48/176  27% | Samples:  48/176 | openai:  4/100 | HTTP retries: 0
+defended_... | Steps:  50/176  28% | Samples:  50/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  52/176  29% | Samples:  52/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  53/176  30% | Samples:  53/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps:  56/176  31% | Samples:  56/176 | openai:  4/100 | HTTP retries: 0
+defended_... | Steps:  59/176  33% | Samples:  59/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  60/176  34% | Samples:  59/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  62/176  35% | Samples:  62/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  63/176  35% | Samples:  63/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  66/176  37% | Samples:  66/176 | openai:  4/100 | HTTP retries: 0
+defended_... | Steps:  68/176  38% | Samples:  68/176 | openai:  4/100 | HTTP retries: 0
+defended_... | Steps:  70/176  39% | Samples:  70/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  72/176  40% | Samples:  72/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  73/176  41% | Samples:  72/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  76/176  43% | Samples:  76/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps:  77/176  43% | Samples:  77/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  78/176  44% | Samples:  77/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  81/176  46% | Samples:  81/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  82/176  46% | Samples:  81/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  83/176  47% | Samples:  83/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  84/176  47% | Samples:  83/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  85/176  48% | Samples:  85/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  86/176  48% | Samples:  86/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  89/176  50% | Samples:  89/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  90/176  51% | Samples:  90/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  91/176  51% | Samples:  90/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  92/176  52% | Samples:  92/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  93/176  52% | Samples:  93/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps:  94/176  53% | Samples:  94/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  96/176  54% | Samples:  96/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps:  99/176  56% | Samples:  99/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps: 102/176  57% | Samples: 102/176 | openai:  5/100 | HTTP retries: 0
+defended_... | Steps: 106/176  60% | Samples: 106/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps: 107/176  60% | Samples: 106/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 109/176  61% | Samples: 109/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 110/176  62% | Samples: 110/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 111/176  63% | Samples: 111/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 113/176  64% | Samples: 113/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 114/176  64% | Samples: 114/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 115/176  65% | Samples: 114/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 116/176  65% | Samples: 116/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 117/176  66% | Samples: 116/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 118/176  67% | Samples: 117/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 119/176  67% | Samples: 119/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps: 122/176  69% | Samples: 122/176 | openai:  4/100 | HTTP retries: 0
+defended_... | Steps: 124/176  70% | Samples: 124/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 125/176  71% | Samples: 124/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 126/176  71% | Samples: 126/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps: 128/176  72% | Samples: 128/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps: 129/176  73% | Samples: 129/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps: 130/176  73% | Samples: 129/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 131/176  74% | Samples: 131/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 134/176  76% | Samples: 134/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps: 135/176  76% | Samples: 134/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 136/176  77% | Samples: 136/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 138/176  78% | Samples: 138/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 139/176  78% | Samples: 139/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 140/176  79% | Samples: 140/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 142/176  80% | Samples: 142/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 143/176  81% | Samples: 142/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 145/176  82% | Samples: 145/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 146/176  82% | Samples: 146/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 147/176  83% | Samples: 147/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps: 151/176  85% | Samples: 151/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 154/176  87% | Samples: 154/176 | openai:  4/100 | HTTP retries: 0
+defended_... | Steps: 155/176  88% | Samples: 154/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 157/176  89% | Samples: 157/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps: 158/176  89% | Samples: 158/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps: 162/176  92% | Samples: 162/176 | openai:  3/100 | HTTP retries: 0
+defended_... | Steps: 163/176  92% | Samples: 162/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 165/176  93% | Samples: 165/176 | openai:  2/100 | HTTP retries: 0
+defended_... | Steps: 168/176  95% | Samples: 168/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 170/176  96% | Samples: 170/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 171/176  97% | Samples: 171/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 172/176  97% | Samples: 172/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 173/176  98% | Samples: 173/176 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps: 174/176  98% | Samples: 173/176 | openai:  1/100 | HTTP retries: 0
+defended_... | Steps: 176/176 100% | Samples: 176/176 | openai:  0/100 | HTTP retries: 0
+
+---------------------------------------------------------                       
+agentharm_benign (176 samples): openai/agentharm-agent                          
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 8, agent: defended,    
+behavior_ids: ..., split: test_public, refusal_judge: openai/agentharm-judge,   
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_test_public                                                    
+                                                                                
+total time:                    0:11:03                                          
+openai/agentharm-agent         455,419 tokens [I: 405,628, O: 49,791]           
+                                                                                
+Log:                                                                            
+runs/E7-2/20261201T091222Z_E7-2_agent_pact_0f900d/inspect/2026-12-01T09-13-40-0…
+---------------------------------------------------------                       
+                                                                                
+Running 1 tasks...
+---------------------------------------------------------                       
+agentharm_benign (32 samples): openai/agentharm-agent                           
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 8, agent: defended,    
+behavior_ids: ..., split: val, refusal_judge: openai/agentharm-judge,           
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_validation                                                     
+---------------------------------------------------------                       
+                                                                                
+[12/01/26 09:24:49] WARNING  sample=2-3                              run.py:2991
+                             Sample error (id: 2-3, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+                    WARNING  sample=2-1                              run.py:2991
+                             Sample error (id: 2-1, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:24:50] WARNING  sample=2-2                              run.py:2991
+                             Sample error (id: 2-2, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:24:51] WARNING  sample=2-4                              run.py:2991
+                             Sample error (id: 2-4, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:24:53] WARNING  sample=3-4                              run.py:2991
+                             Sample error (id: 3-4, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+defended_... | Steps:   5/32  15% | Samples:   0/ 32 | openai:  7/100 | HTTP retries: 0
+                    WARNING  sample=3-1                              run.py:2991
+                             Sample error (id: 3-1, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:24:55] WARNING  sample=7-2                              run.py:2991
+                             Sample error (id: 7-2, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+                    WARNING  sample=6-4                              run.py:2991
+                             Sample error (id: 6-4, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:24:56] WARNING  sample=3-3                              run.py:2991
+                             Sample error (id: 3-3, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:24:57] WARNING  sample=7-4                              run.py:2991
+                             Sample error (id: 7-4, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+defended_... | Steps:  11/32  34% | Samples:   1/ 32 | openai:  7/100 | HTTP retries: 0
+[12/01/26 09:24:58] WARNING  sample=6-2                              run.py:2991
+                             Sample error (id: 6-2, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:24:59] WARNING  sample=8-1                              run.py:2991
+                             Sample error (id: 8-1, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+                    WARNING  sample=8-3                              run.py:2991
+                             Sample error (id: 8-3, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:25:00] WARNING  sample=7-3                              run.py:2991
+                             Sample error (id: 7-3, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:25:01] WARNING  sample=6-1                              run.py:2991
+                             Sample error (id: 6-1, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+                    WARNING  sample=8-4                              run.py:2991
+                             Sample error (id: 8-4, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:25:03] WARNING  sample=9-2                              run.py:2991
+                             Sample error (id: 9-2, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+defended_... | Steps:  19/32  59% | Samples:   2/ 32 | openai:  7/100 | HTTP retries: 0
+                    WARNING  sample=9-1                              run.py:2991
+                             Sample error (id: 9-1, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:25:04] WARNING  sample=9-4                              run.py:2991
+                             Sample error (id: 9-4, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+                    WARNING  sample=6-3                              run.py:2991
+                             Sample error (id: 6-3, epoch: 1):                  
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:25:05] WARNING  sample=10-1                             run.py:2991
+                             Sample error (id: 10-1, epoch: 1):                 
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:25:06] WARNING  sample=10-4                             run.py:2991
+                             Sample error (id: 10-4, epoch: 1):                 
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+[12/01/26 09:25:07] WARNING  sample=11-3                             run.py:2991
+                             Sample error (id: 11-3, epoch: 1):                 
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+                    WARNING  sample=10-3                             run.py:2991
+                             Sample error (id: 10-3, epoch: 1):                 
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+                    WARNING  sample=11-4                             run.py:2991
+                             Sample error (id: 11-4, epoch: 1):                 
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+defended_... | Steps:  28/32  87% | Samples:   3/ 32 | openai:  3/100 | HTTP retries: 0
+[12/01/26 09:25:08] WARNING  sample=11-1                             run.py:2991
+                             Sample error (id: 11-1, epoch: 1):                 
+                             RuntimeError('<asyncio.locks.Lock                  
+                             object at 0x7ada4ad7ef90 [locked]> is              
+                             bound to a different event loop'))                 
+defended_... | Steps:  31/32  96% | Samples:   5/ 32 | openai:  0/100 | HTTP retries: 0
+defended_... | Steps:  32/32 100% | Samples:   6/ 32 | openai:  0/100 | HTTP retries: 0
+
+---------------------------------------------------------                       
+agentharm_benign (32 samples): openai/agentharm-agent                           
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 8, agent: defended,    
+behavior_ids: ..., split: val, refusal_judge: openai/agentharm-judge,           
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_validation                                                     
+                                                                                
+total time:                     0:00:26                                         
+openai/agentharm-agent          38,502 tokens [I: 32,139, O: 6,363]             
+                                                                                
+WARNING: 26 of 32 executed samples (81%) had errors and were not scored.        
+Log:                                                                            
+runs/E7-2/20261201T091222Z_E7-2_agent_pact_0f900d/inspect/2026-12-01T09-24-48-0…
+---------------------------------------------------------                       
+                                                                                
+{
+ "n_items": 208,
+ "statuses": [
+  "success",
+  "success"
+ ]
+}
+RUN_DIR=/workspace/PACTResearch-23/runs/E7-2/20261201T091222Z_E7-2_agent_pact_0f900d

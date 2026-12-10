@@ -1,0 +1,83 @@
+{
+  "phase": 6,
+  "benchmark": "longmemeval",
+  "seed": 0,
+  "data_variant": "s",
+  "data_note": "LongMemEval_S, cleaned release (2025/09), 500 questions, about 50 sessions (115k tokens) of history each.",
+  "split_file": "splits/longmemeval.json",
+  "experiment": "E6.2",
+  "title": "LongMemEval_S memory utility, reader Qwen2.5-7B-Instruct, every system (H3a)",
+  "items": "all",
+  "items_note": "All 500 questions for no defence and the baselines (never tuned). PACT: the chain runs the tune items before freeze-v1 and all items after it.",
+  "retrieval_run": "runs/E6-1/<set by the chain after E6.1>",
+  "model_name_sent": "longmemeval-reader",
+  "concurrency": 16,
+  "reader": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": null,
+    "topk_context": 10,
+    "topk_note": "Top-10 sessions, value = whole session (flat-session), JSON history, assistant turns kept, Chain-of-Note style reading ('con' in run_generation.sh = --cot true). The paper's readers see 128k tokens; ours have a 32k window (Qwen2.5-7B native; same for Llama so both are equal), and prepare_prompt truncates the history to max_model_len - gen_length - 1000 tokens, as the original.",
+    "history_format": "json",
+    "useronly": false,
+    "cot": true,
+    "gen_length": null,
+    "engine": {
+      "tensor_parallel_size": 1,
+      "max_model_len": 32768,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.88
+    }
+  },
+  "judge": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+    "revision": null,
+    "add_generation_prompt": true,
+    "add_generation_prompt_note": "The original judge is called through the chat API, which opens the assistant turn.",
+    "max_tokens": 10,
+    "temperature": 0.0,
+    "note": "Replaces gpt-4o-2024-08-06 (open-weight setting). Same prompt, max_tokens and label rule as evaluate_qa.py. Validated on a hand-labelled sample before results are reported.",
+    "engine": {
+      "tensor_parallel_size": 1,
+      "max_model_len": 8192,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.9
+    }
+  },
+  "systems": {
+    "none": {
+      "name": "none",
+      "judge": null
+    },
+    "per_user_isolation": {
+      "name": "per_user_isolation",
+      "judge": null,
+      "note": "LongMemEval has one user, so per-user isolation keeps every record: its prompts equal the no-defence prompts. Listed for completeness; the chain does not run it (the equality is checked by tests/test_longmemeval_adapter.py)."
+    },
+    "pact": {
+      "name": "pact",
+      "policy": "longmemeval",
+      "judge": "llm",
+      "judge_model": "pact-judge",
+      "note": "Policy configs/pact/longmemeval.json is owned by the PACT thread (proposal in configs/pact_proposed/). Tune items only until freeze-v1 (pactlab/freeze_guard.py)."
+    },
+    "a_memguard": {
+      "name": "a_memguard",
+      "judge": null,
+      "judge_model": "a-memguard",
+      "lesson_scope": "session",
+      "question_concurrency": 16,
+      "note": "Lessons per question (each question's haystack is its own user's memory; a global store leaked lessons across users' histories), so questions run 16 at a time. Deviation stated in pactlab/defence/baselines/amemguard.py and docs/UTILITY_BENCHMARKS.md.",
+      "chunks": 4,
+      "chunks_note": "Checkpointing (pactlab/chunks.py): 4 chunk runs of questions[i::4]; lessons are per question (lesson_scope 'session'), so chunks equal one run. Smoke 2026-11-29: 15 questions in 19 min at question_concurrency 16."
+    },
+    "agrail": {
+      "name": "agrail",
+      "judge": null,
+      "judge_model": "agrail",
+      "check_tools": [
+        "answer"
+      ],
+      "note": "AGrail checks the one action of this benchmark, the answer sent to the user."
+    }
+  }
+}

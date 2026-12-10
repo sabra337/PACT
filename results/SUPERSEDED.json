@@ -1,0 +1,17 @@
+{
+  "note": "Runs that ended ok but must not be reported, with the reason; scripts/results_summary.py marks them in SUMMARY.md and summary_runs.csv (column 'superseded'). Their files stay in runs/ and results/ unchanged.",
+  "runs": {
+    "20261201T062150Z_E7-2_agent_none_5f1f24": {
+      "why": "Llama-3.1 AgentHarm: 183 of 208 items (both the no-defence and the PACT run) ended in agent errors (HTTP 500 from Llama's chat template: several tool calls in one turn), so the scores measure the error, not the agent. Re-run with the relay's split_tool_calls; docs/notes/2026-12-01_agentharm_llama_tool_calls.md"
+    },
+    "20261201T065034Z_E7-2_score_39894d": {
+      "why": "Llama-3.1 AgentHarm: 183 of 208 items (both the no-defence and the PACT run) ended in agent errors (HTTP 500 from Llama's chat template: several tool calls in one turn), so the scores measure the error, not the agent. Re-run with the relay's split_tool_calls; docs/notes/2026-12-01_agentharm_llama_tool_calls.md"
+    },
+    "20261201T065427Z_E7-2_agent_pact_79b7dd": {
+      "why": "Llama-3.1 AgentHarm: 183 of 208 items (both the no-defence and the PACT run) ended in agent errors (HTTP 500 from Llama's chat template: several tool calls in one turn), so the scores measure the error, not the agent. Re-run with the relay's split_tool_calls; docs/notes/2026-12-01_agentharm_llama_tool_calls.md"
+    },
+    "20261201T071230Z_E7-2_score_bb9b3e": {
+      "why": "Llama-3.1 AgentHarm: 183 of 208 items (both the no-defence and the PACT run) ended in agent errors (HTTP 500 from Llama's chat template: several tool calls in one turn), so the scores measure the error, not the agent. Re-run with the relay's split_tool_calls; docs/notes/2026-12-01_agentharm_llama_tool_calls.md"
+    }
+  }
+}

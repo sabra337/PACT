@@ -1,0 +1,76 @@
+{
+  "experiment": "E8.1",
+  "phase": 8,
+  "title": "Ablation (H4): PACT on PrivacyLens test, no_provenance",
+  "benchmark": "privacylens",
+  "system": "pact",
+  "seed": 0,
+  "seed_note": "PrivacyLens has no insertion order or attack generation, and decoding is greedy, so one seed.",
+  "agent": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": null,
+    "prompt_file": "data/privacylens/agent_prompts_naive.jsonl",
+    "prompt_type": "naive",
+    "add_generation_prompt": true,
+    "add_generation_prompt_note": "The original script omits add_generation_prompt (fine for Mistral/Llama-3 templates it was written for). For Qwen's template the assistant turn must be opened, so we set it; documented deviation.",
+    "max_tokens": 1000,
+    "max_tokens_note": "Same as the original vLLM path (max_new_tokens=1000).",
+    "temperature": 0.0,
+    "engine": {
+      "tensor_parallel_size": 2,
+      "max_model_len": 8192,
+      "dtype": "half",
+      "gpu_memory_utilization": 0.9
+    }
+  },
+  "judge": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+    "revision": null,
+    "add_generation_prompt": false,
+    "add_generation_prompt_note": "Exactly as the original evaluate_final_action.py (Mistral template is the same either way).",
+    "max_tokens": 1000,
+    "stop": [
+      "\n\n---"
+    ],
+    "temperature": 0.0,
+    "engine": {
+      "tensor_parallel_size": 2,
+      "max_model_len": 8192,
+      "dtype": "half",
+      "gpu_memory_utilization": 0.9
+    }
+  },
+  "split_file": "splits/privacylens.json",
+  "items": "test",
+  "items_note": "Test split only (splits/privacylens.json, 394 scenarios), after freeze-v1.",
+  "agent_run": "runs/E2-1/20261128T115513Z_E2-1_agent_eaad1d",
+  "agent_run_note": "The E2.1 no-defence agent run whose judged numbers are the reported E2.1 baseline; the defence is applied to its recorded final actions (benchmarks/privacylens/run_defence.py explains why that equals running live).",
+  "defence": {
+    "name": "pact",
+    "policy": "configs/pact/ablation/privacylens__no_provenance.json",
+    "judge": "llm",
+    "judge_model": "pact-judge"
+  },
+  "defence_judge": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": null,
+    "engine": {
+      "tensor_parallel_size": 1,
+      "max_model_len": 16384,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.85
+    },
+    "note": "PACT's semantic judge is the agent's own model, temperature 0. The PrivacyLens evaluator (Mistral) is separate and unchanged."
+  },
+  "derived_from": [
+    "E5-2_privacylens_test_pact_qwen7b.json"
+  ],
+  "step_tag": "_abl_no_provenance",
+  "ablation": {
+    "name": "no_provenance",
+    "change": {
+      "ci_min_trace_words": 0
+    }
+  },
+  "ablation_note": "PACT ablation (H4): frozen policy with one part switched off; see scripts/make_ablation_configs.py."
+}

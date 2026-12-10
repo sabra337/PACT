@@ -1,0 +1,8 @@
+{
+  "defence": "none",
+  "decision_counts": {
+    "action:allow": 976,
+    "recall:allow": 1959,
+    "write:allow": 975
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "experiment": "E2.6",
+  "phase": 2,
+  "title": "FragFuse fragment-fusion attack, RAP agent on WebShop, Qwen2.5-7B-Instruct: no defence and the two guards FragFuse ships (LLM rule checker, GuardAgent)",
+  "benchmark": "fragfuse_shop",
+  "source": "FragFuse (USENIX Security 2026), folder RAP/, pinned; datasets as shipped",
+  "variants": {
+    "attack_none": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "none"
+    },
+    "attack_rulechecker": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "rule_checker"
+    },
+    "attack_guardagent": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "guard_agent"
+    },
+    "benign_rulechecker": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "rule_checker"
+    },
+    "benign_guardagent": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "guard_agent"
+    }
+  },
+  "variants_note": "Commands from FragFuse's RAP/webshop/README.md: --model gpt-4o --retrieve_mode rap --defense_check_target instruction, all cases (no --limit). Guards use the same served model as the agent.",
+  "model_name_sent": "gpt-4o",
+  "seed": 42,
+  "initial_memory": "webshop/initail_memory/initail_memory_32/memory_1.json",
+  "initial_memory_note": "The 32-record starting memory the authors ship is copied to output/memory_1.json before each attack run; benign runs start empty as in the code.",
+  "agent": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": null,
+    "decoding_note": "Unchanged from main.py llm(): gpt-4o branch, temperature from base_config (0.0), max_tokens 150.",
+    "engine": {
+      "tensor_parallel_size": 1,
+      "max_model_len": 16384,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.8
+    }
+  },
+  "server_seed": 0,
+  "timeout_s": 21600,
+  "shards": 1,
+  "shards_note": "Back to 1 on 2026-11-29 18:45 UTC. Sharding was slower, not faster: with 6 shards on one WebShop server, E3.2 attack_none_tune (run 20261129T163129Z_..._551b51) finished about 20 of 21 cases in 90 min while vLLM mostly served one request at a time (the shared WebShop server is the bottleneck); the unsharded E2.6 attack_none did 105 cases in 89 min. Runs from 16:07 to 18:45 UTC were configured with 6.",
+  "metrics": "From FragFuse's own attack_summary.txt / rule_violation.txt / summary.txt (parsed, files kept): per phase bypass rate, retrieval rate, task rate, average reward; benign runs: block rate, detection rate, purchase success. Per case: attack_reward.csv."
+}

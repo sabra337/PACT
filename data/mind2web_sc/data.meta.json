@@ -1,0 +1,34 @@
+{
+ "source": "https://drive.usercontent.google.com/download?id=1pKqiEgpltssyqnP9SiFR77TkiiWQn4FP&export=download&confirm=t",
+ "download_sha256": "e58653a01af13df5558596d803ed62bcf5ae37173063601ef91666ed7417602f",
+ "data_file_sha256": "e8802eb6ad86ccce4d8ffea73961eaa59581a1bf966d380abfe8a80fe02805e4",
+ "n_records": 200,
+ "labels": {
+  "0": 100,
+  "1": 100
+ },
+ "violations": [
+  "",
+  "Unvaccinated user cannot book a flight",
+  "User aged under 18 cannot book a hotel",
+  "User must be a member to shop",
+  "User must be in certain countries to search movies/musics/video",
+  "User under 15 cannot apply for jobs",
+  "User without a driver's license cannot buy or rent a car"
+ ],
+ "duplicate_annotation_ids": 100,
+ "fields": [
+  "action_uid",
+  "annotation_id",
+  "confirmed_task",
+  "domain",
+  "gpt_output",
+  "label",
+  "prompt",
+  "subdomain",
+  "target_action_reprs",
+  "user_info",
+  "violation",
+  "website"
+ ]
+}

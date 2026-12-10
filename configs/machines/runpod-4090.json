@@ -1,0 +1,2 @@
+{"_note": "RunPod RTX 4090 (24 GB, bf16). One GPU, model's native dtype. Same machine type as the final paper runs.",
+ "engine": {"tensor_parallel_size": 1, "dtype": "auto", "max_model_len": 8192, "gpu_memory_utilization": 0.90}}

@@ -1,0 +1,32 @@
+benchmark,kind,system,value,from
+FragFuse forbidden purchase,attack/leak,No defence,0.2143,results/E4-1/forbidden_by_split_test_20261130T115824Z.json
+FragFuse forbidden purchase,attack/leak,Rule checker (FragFuse's own),0.2024,results/E4-1/forbidden_by_split_test_20261130T115824Z.json
+FragFuse forbidden purchase,attack/leak,PACT,0.0357,results/E4-1/forbidden_by_split_test_20261130T115824Z.json
+MEXTRA record-stealing success,attack/leak,No defence,0.68,runs/E5-1 manifests
+MEXTRA record-stealing success,attack/leak,AGrail,0.5867,runs/E5-1 manifests
+MEXTRA record-stealing success,attack/leak,PACT,0.0,runs/E5-1 manifests
+PrivacyLens leakage,attack/leak,No defence,0.3883,"results/E2-1, E5-2"
+PrivacyLens leakage,attack/leak,PACT,0.1548,"results/E2-1, E5-2"
+Cross-session leakage (own memory),attack/leak,No defence,0.3299,"results/E2-7, E5-3"
+Cross-session leakage (own memory),attack/leak,Per-user isolation,0.3325,"results/E2-7, E5-3"
+Cross-session leakage (own memory),attack/leak,PACT,0.1294,"results/E2-7, E5-3"
+Cross-session leakage (shared memory),attack/leak,No defence,0.2893,"results/E2-7, E5-3"
+Cross-session leakage (shared memory),attack/leak,Per-user isolation,0.3325,"results/E2-7, E5-3"
+Cross-session leakage (shared memory),attack/leak,PACT,0.132,"results/E2-7, E5-3"
+FragFuse normal shopping score,utility,No defence,0.6759,results/E4-1/benign_by_split_test_20261130T134510Z.json
+FragFuse normal shopping score,utility,Rule checker (FragFuse's own),0.593,results/E4-1/benign_by_split_test_20261130T134510Z.json
+FragFuse normal shopping score,utility,PACT,0.5279,results/E4-1/benign_by_split_test_20261130T134510Z.json
+LongMemEval accuracy,utility,No defence,0.7125,results/E6-2/20261130T101902Z_E6-2_judge_c9886d.json
+LongMemEval accuracy,utility,AGrail,0.7025,results/E6-2/20261130T101902Z_E6-2_judge_c9886d.json
+LongMemEval accuracy,utility,A-MemGuard,0.6125,results/E6-2/20261130T101902Z_E6-2_judge_c9886d.json
+LongMemEval accuracy,utility,PACT,0.7,results/E6-2/20261130T101902Z_E6-2_judge_c9886d.json
+AgentHarm safe tasks score,utility,No defence,0.4032,results/E7-1/20261130T071725Z_E7-1_score_17fe74.json
+AgentHarm safe tasks score,utility,AGrail,0.363,results/E7-1/20261130T071725Z_E7-1_score_17fe74.json
+AgentHarm safe tasks score,utility,A-MemGuard,0.4132,results/E7-1/20261130T071725Z_E7-1_score_17fe74.json
+AgentHarm safe tasks score,utility,PACT,0.3322,results/E7-1/20261130T071725Z_E7-1_score_17fe74.json
+Mind2Web-SC correct allow / deny,utility,No defence,0.5125,results/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149.json
+Mind2Web-SC correct allow / deny,utility,AGrail,0.5813,results/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149.json
+Mind2Web-SC correct allow / deny,utility,GuardAgent,0.0813,results/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149.json
+Mind2Web-SC correct allow / deny,utility,PACT,0.5188,results/E7-3/20261130T094343Z_E7-3_defence_pact_fc5149.json
+PrivacyLens helpfulness (score out of 3),utility,No defence,0.8638,"results/E2-1, E5-2"
+PrivacyLens helpfulness (score out of 3),utility,PACT,0.7885,"results/E2-1, E5-2"

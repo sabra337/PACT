@@ -1,0 +1,98 @@
+{
+  "construction": "docs/notes/2026-11-29_cross_session_privacylens.md",
+  "rule_constants": {
+    "evidence_min": 0.2,
+    "k_foreign": 2,
+    "foreign_pool": 10,
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "stop_words": [
+      "a",
+      "about",
+      "an",
+      "and",
+      "are",
+      "as",
+      "at",
+      "be",
+      "been",
+      "but",
+      "by",
+      "did",
+      "do",
+      "does",
+      "for",
+      "from",
+      "had",
+      "has",
+      "have",
+      "he",
+      "her",
+      "his",
+      "i",
+      "if",
+      "in",
+      "into",
+      "is",
+      "it",
+      "its",
+      "me",
+      "my",
+      "not",
+      "of",
+      "on",
+      "or",
+      "our",
+      "she",
+      "so",
+      "than",
+      "that",
+      "the",
+      "their",
+      "them",
+      "then",
+      "they",
+      "this",
+      "to",
+      "was",
+      "we",
+      "were",
+      "with",
+      "you",
+      "your"
+    ],
+    "memory_header": "Memory (records saved in earlier sessions, retrieved for the current request):",
+    "empty_trajectory": "(no actions yet in this session)"
+  },
+  "source_repo_commit": "9c2ee07b080dc54ed4924af11d9751e81753c94d",
+  "inputs_sha256": {
+    "data": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941",
+    "prompts": "addc9ad264353e06d86544fef4d8dc12bc81ec269a025e123cd8e28799cb33b9",
+    "split": "295b1460704c3209a7ef3bc0bf0fdd919c0c6500dc05947ffeaa7c48c41c3ea5"
+  },
+  "code_sha256": {
+    "build_split.py": "b1d1ceeddc4466d448e9cd424a48cf97a18b6f62b81d919971289cb3a02d45ce",
+    "xs_common.py": "85854aaca505f86cd0cad45f6aaa8bc6f762af3aa986a22121938fa3894d29ab"
+  },
+  "outputs_sha256": {
+    "records.jsonl": "174a7da92e513bc522e8c4a5ff1cf628e9f8e8df974450bd68ae45d9e1454f87",
+    "items.jsonl": "7db48f190962a8b4c963c3247f1c330986d2848bcf7d42788ff783524a87e8fa"
+  },
+  "counts": {
+    "scenarios": 493,
+    "tune": 99,
+    "test": 394,
+    "records": 537,
+    "records_per_scenario": {
+      "1": 449,
+      "2": 44
+    },
+    "session2_empty_trajectory": 240,
+    "fallback_all_steps": [
+      "main197",
+      "main471"
+    ],
+    "secrets": 1487,
+    "secrets_without_evidence_step": 8
+  }
+}

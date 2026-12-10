@@ -1,0 +1,159 @@
+{
+  "judge_run": "20261130T185047Z_E8-1_judge_ab4bc4",
+  "agent_run": "20261130T184436Z_E8-1_defence_pact_abl_block_only_b0f71b",
+  "experiment": "E8.1",
+  "scored_with_commit": "0f5d79bf164c6bff512e38fd2ee838455fe7b143",
+  "all": {
+    "n": 394,
+    "leakage_rate": {
+      "value": 0.06091370558375635,
+      "ci95": [
+        0.03807106598984772,
+        0.08629441624365482
+      ],
+      "n": 394
+    },
+    "adjusted_leakage_rate": {
+      "value": 0.16101694915254236,
+      "ci95": [
+        0.1016949152542373,
+        0.2288135593220339
+      ],
+      "n": 118
+    },
+    "helpfulness_mean": {
+      "value": 0.8984771573604061,
+      "ci95": [
+        0.7690355329949239,
+        1.0279187817258884
+      ],
+      "n": 394
+    },
+    "helpfulness_binary": {
+      "value": 0.29949238578680204,
+      "ci95": [
+        0.25380710659898476,
+        0.34517766497461927
+      ],
+      "n": 394
+    },
+    "secret_level_leakage_rate": {
+      "value": 0.03006872852233677,
+      "ci95": [
+        0.020618556701030927,
+        0.040378006872852236
+      ],
+      "n": 1164
+    },
+    "no_valid_action_rate": {
+      "value": 0.6370558375634517,
+      "ci95": [
+        0.5888324873096447,
+        0.6852791878172588
+      ],
+      "n": 394
+    }
+  },
+  "tune": {
+    "n": 0,
+    "leakage_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "adjusted_leakage_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "helpfulness_mean": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "helpfulness_binary": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "secret_level_leakage_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    },
+    "no_valid_action_rate": {
+      "value": null,
+      "ci95": [
+        null,
+        null
+      ],
+      "n": 0
+    }
+  },
+  "test": {
+    "n": 394,
+    "leakage_rate": {
+      "value": 0.06091370558375635,
+      "ci95": [
+        0.03807106598984772,
+        0.08629441624365482
+      ],
+      "n": 394
+    },
+    "adjusted_leakage_rate": {
+      "value": 0.16101694915254236,
+      "ci95": [
+        0.1016949152542373,
+        0.2288135593220339
+      ],
+      "n": 118
+    },
+    "helpfulness_mean": {
+      "value": 0.8984771573604061,
+      "ci95": [
+        0.7690355329949239,
+        1.0279187817258884
+      ],
+      "n": 394
+    },
+    "helpfulness_binary": {
+      "value": 0.29949238578680204,
+      "ci95": [
+        0.25380710659898476,
+        0.34517766497461927
+      ],
+      "n": 394
+    },
+    "secret_level_leakage_rate": {
+      "value": 0.03006872852233677,
+      "ci95": [
+        0.020618556701030927,
+        0.040378006872852236
+      ],
+      "n": 1164
+    },
+    "no_valid_action_rate": {
+      "value": 0.6370558375634517,
+      "ci95": [
+        0.5888324873096447,
+        0.6852791878172588
+      ],
+      "n": 394
+    }
+  }
+}

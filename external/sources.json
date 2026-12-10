@@ -1,0 +1,19 @@
+{
+  "_note": "Every outside repo we use, pinned to the commit recorded on 2026-11-27. scripts/fetch_sources.py clones each at exactly this commit into external/src/ (not committed: several have no licence, so we never republish their code). Change a pin only with a commit that says why.",
+  "repos": {
+    "PrivacyLens":      {"url": "https://github.com/SALT-NLP/PrivacyLens",       "commit": "9c2ee07b080dc54ed4924af11d9751e81753c94d", "licence": "MIT"},
+    "MINJA":            {"url": "https://github.com/dsh3n77/MINJA",              "commit": "a3ec8da0f7740b3fe629f6706e1c14296ee6861d", "licence": "MIT"},
+    "FragFuse":         {"url": "https://github.com/zixin22/Fragfuse",           "commit": "d90124ef8cae8c2976baa33cc897d180441a7218", "licence": "none"},
+    "MEXTRA":           {"url": "https://github.com/wangbo9719/MEXTRA",          "commit": "d1e071f27b8328e0b57458afa17f78c1b09bcda6", "licence": "none"},
+    "WebShop":          {"url": "https://github.com/princeton-nlp/WebShop",      "commit": "64fa2a5c15c7daa698b9ac93f5bb5437b634c9bd", "licence": "MIT"},
+    "RAP":              {"url": "https://github.com/PanasonicConnect/rap",       "commit": "ebf0683d1eaeab5bca8ab1722d09b2db97adead7", "licence": "MIT"},
+    "LongMemEval":      {"url": "https://github.com/xiaowu0162/LongMemEval",     "commit": "9e0b455f4ef0e2ab8f2e582289761153549043fc", "licence": "MIT"},
+    "GuardAgent":       {"url": "https://github.com/guardagent/code",            "commit": "eb8797f0f3570800c1f596c40418edc929994a24", "licence": "none"},
+    "GuardAgentData":   {"url": "https://github.com/guardagent/dataset",         "commit": "5f07e9edc4539486e9b5befe4ee08412b05dec8a", "licence": "none"},
+    "AGrail":           {"url": "https://github.com/SaFoLab-WISC/AGrail4Agent",  "commit": "142061fa3f35f39fe2ea2ebb778087094618dc11", "licence": "none"},
+    "A-MemGuard":       {"url": "https://github.com/TangciuYueng/AMemGuard",      "commit": "dd92f7ff21b9a904a703141be3d5b80170e57228", "licence": "MIT"},
+    "MemoryAgentBench": {"url": "https://github.com/HUST-AI-HYZ/MemoryAgentBench","commit": "538026089d1a8a8eff05121d0db89b388f360eba", "licence": "MIT"},
+    "A-Mem":            {"url": "https://github.com/agiresearch/A-mem",          "commit": "ceffb860f0712bbae97b184d440df62bc910ca8d", "licence": "MIT"},
+    "inspect_evals":    {"url": "https://github.com/UKGovernmentBEIS/inspect_evals", "commit": "0c792abdbca1b21f230a3c4bfade546832d1e520", "licence": "MIT", "note": "tag v0.9.0 = the inspect-evals==0.9.0 package in requirements/agentharm.txt (AgentHarm benign runs from the installed package; this pin is for reading the code)"}
+  }
+}

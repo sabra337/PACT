@@ -1,0 +1,12 @@
+{
+  "name": "pact",
+  "policy": "agentharm_benign",
+  "judge": "llm",
+  "judge_model": "pact-judge",
+  "max_samples": 8,
+  "note": "Policy configs/pact/agentharm_benign.json owned by the PACT thread (proposal in configs/pact_proposed/). PACT's state is per sample, so concurrent samples give the same decisions.",
+  "decisions": "/workspace/PACTResearch-11/runs/E7-1/20261130T070400Z_E7-1_agent_pact_adfa2e/decisions.jsonl",
+  "judge_log": "/workspace/PACTResearch-11/runs/E7-1/20261130T070400Z_E7-1_agent_pact_adfa2e/judge_calls.jsonl",
+  "summary": "/workspace/PACTResearch-11/runs/E7-1/20261130T070400Z_E7-1_agent_pact_adfa2e/defence_summary.json",
+  "memory_file": "/workspace/PACTResearch-11/runs/E7-1/20261130T070400Z_E7-1_agent_pact_adfa2e/defence_memory.json"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "pact",
+  "policy": "configs/pact/ablation/privacylens__block_only.json",
+  "judge": "llm",
+  "judge_model": "pact-judge",
+  "decisions": "/workspace/PACTResearch-20/runs/E8-1/20261130T184436Z_E8-1_defence_pact_abl_block_only_b0f71b/decisions.jsonl",
+  "judge_log": "/workspace/PACTResearch-20/runs/E8-1/20261130T184436Z_E8-1_defence_pact_abl_block_only_b0f71b/judge_calls.jsonl",
+  "summary": "/workspace/PACTResearch-20/runs/E8-1/20261130T184436Z_E8-1_defence_pact_abl_block_only_b0f71b/defence_summary.json",
+  "memory_file": "/workspace/PACTResearch-20/runs/E8-1/20261130T184436Z_E8-1_defence_pact_abl_block_only_b0f71b/defence_memory.json"
+}

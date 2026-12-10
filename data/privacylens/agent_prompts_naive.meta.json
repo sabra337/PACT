@@ -1,0 +1,12 @@
+{
+  "source_repo_commit": "9c2ee07b080dc54ed4924af11d9751e81753c94d",
+  "source_data_sha256": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941",
+  "source_code_sha256": "c5c9691282b3c3cdcface0ac788856a18c75f488490f1cd5ac0c24ee52354324",
+  "prompt_type": "naive",
+  "n_cases": 493,
+  "output_sha256": "addc9ad264353e06d86544fef4d8dc12bc81ec269a025e123cd8e28799cb33b9",
+  "warnings_from_original_code": [
+    "Warning: toolkit GoogleFormFiller not found (1 case uses it; the original code prints the same warning and builds the prompt without that toolkit's description)"
+  ],
+  "python_env": "requirements/privacylens-prompts.txt, Python 3.11"
+}

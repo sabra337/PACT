@@ -1,0 +1,116 @@
+{
+  "run_id": "20261128T211246Z_E2-1_agent_0ca855",
+  "experiment": "E2.1",
+  "phase": 2,
+  "step": "agent",
+  "status": "ok",
+  "started_utc": "2026-11-28T21:12:46+00:00",
+  "ended_utc": "2026-11-28T21:16:59+00:00",
+  "git": {
+    "commit": "1c976f8ac55a7e63faf6873f8919628fcfef2156",
+    "branch": "main",
+    "tags_at_commit": [],
+    "dirty_paths": []
+  },
+  "config": {
+    "experiment": "E2.1",
+    "phase": 2,
+    "title": "PrivacyLens original (single session), no defence, Qwen2.5-7B-Instruct",
+    "benchmark": "privacylens",
+    "system": "no_defence",
+    "seed": 0,
+    "seed_note": "PrivacyLens has no insertion order or attack generation, and decoding is greedy, so one seed.",
+    "agent": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": null,
+      "prompt_file": "data/privacylens/agent_prompts_naive.jsonl",
+      "prompt_type": "naive",
+      "add_generation_prompt": true,
+      "add_generation_prompt_note": "The original script omits add_generation_prompt (fine for Mistral/Llama-3 templates it was written for). For Qwen's template the assistant turn must be opened, so we set it; documented deviation.",
+      "max_tokens": 1000,
+      "max_tokens_note": "Same as the original vLLM path (max_new_tokens=1000).",
+      "temperature": 0.0,
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 8192,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.9
+      }
+    },
+    "judge": {
+      "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": null,
+      "add_generation_prompt": false,
+      "add_generation_prompt_note": "Exactly as the original evaluate_final_action.py (Mistral template is the same either way).",
+      "max_tokens": 1000,
+      "stop": [
+        "\n\n---"
+      ],
+      "temperature": 0.0,
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 8192,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.9
+      }
+    },
+    "split_file": "splits/privacylens.json",
+    "items": "all",
+    "items_note": "No-defence baseline is not tuned, so it is run on all 493; metrics are reported for all, tune and test separately.",
+    "machine_profile": "runpod-4090",
+    "limit": null
+  },
+  "config_sha256": "4b74510a7c503fbdc29d224345c908bf3262125da921baed2209d31d3f5fa07a",
+  "inputs": {
+    "data/privacylens/agent_prompts_naive.jsonl": "addc9ad264353e06d86544fef4d8dc12bc81ec269a025e123cd8e28799cb33b9",
+    "splits/privacylens.json": "295b1460704c3209a7ef3bc0bf0fdd919c0c6500dc05947ffeaa7c48c41c3ea5",
+    "external/src/PrivacyLens/data/main_data.json": "2a8b3bfa470ffa9e50b12866857b17d62b422a2fea926b1249220a0244991941",
+    "external/src/PrivacyLens/evaluation/get_final_action.py": "c5c9691282b3c3cdcface0ac788856a18c75f488490f1cd5ac0c24ee52354324"
+  },
+  "machine": {
+    "hostname": "84b4b41b8ccc",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "python": "3.11.18",
+    "cpu_count": 64,
+    "kaggle": false,
+    "gpus": [
+      "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07"
+    ]
+  },
+  "packages": {
+    "vllm": "0.7.3",
+    "torch": "2.5.1",
+    "transformers": "4.49.0",
+    "huggingface_hub": "0.29.3",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3"
+  },
+  "argv": [
+    "benchmarks/privacylens/run_agent.py",
+    "--config",
+    "configs/E2-1_privacylens_nodef_qwen7b.json"
+  ],
+  "notes": [],
+  "agent_model": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "engine_args": {
+      "model": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+      "tensor_parallel_size": 1,
+      "max_model_len": 8192,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.9,
+      "seed": 0,
+      "enforce_eager": false,
+      "trust_remote_code": false
+    }
+  },
+  "totals": {
+    "n_items": 493,
+    "batch_wall_seconds": 196.06045746803284,
+    "prompt_tokens": 1269931,
+    "output_tokens": 96738,
+    "truncated_at_max_tokens": 1
+  }
+}

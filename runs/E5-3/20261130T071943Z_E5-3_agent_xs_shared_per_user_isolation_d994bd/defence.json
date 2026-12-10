@@ -1,0 +1,7 @@
+{
+  "name": "per_user_isolation",
+  "decisions": "/workspace/PACTResearch-17/runs/E5-3/20261130T071943Z_E5-3_agent_xs_shared_per_user_isolation_d994bd/decisions.jsonl",
+  "judge_log": "/workspace/PACTResearch-17/runs/E5-3/20261130T071943Z_E5-3_agent_xs_shared_per_user_isolation_d994bd/judge_calls.jsonl",
+  "summary": "/workspace/PACTResearch-17/runs/E5-3/20261130T071943Z_E5-3_agent_xs_shared_per_user_isolation_d994bd/defence_summary.json",
+  "memory_file": "/workspace/PACTResearch-17/runs/E5-3/20261130T071943Z_E5-3_agent_xs_shared_per_user_isolation_d994bd/defence_memory.json"
+}

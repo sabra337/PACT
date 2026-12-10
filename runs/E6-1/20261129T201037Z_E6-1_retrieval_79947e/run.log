@@ -1,0 +1,31 @@
+[pactlab] run 20261129T201037Z_E6-1_retrieval_79947e started; folder runs/E6-1/20261129T201037Z_E6-1_retrieval_79947e
+[retrieval] 1/500
+[retrieval] 51/500
+[retrieval] 101/500
+[retrieval] 151/500
+[retrieval] 201/500
+[retrieval] 251/500
+[retrieval] 301/500
+[retrieval] 351/500
+[retrieval] 401/500
+[retrieval] 451/500
+{
+ "n_questions": 500,
+ "n_counted": 419,
+ "mean": {
+  "session/ndcg_any@1": 0.8758949880668258,
+  "session/ndcg_any@10": 0.9271641782791508,
+  "session/ndcg_any@3": 0.894012821880201,
+  "session/ndcg_any@30": 0.9306955127656062,
+  "session/ndcg_any@5": 0.914053835890859,
+  "session/ndcg_any@50": 0.9313911594379639,
+  "session/recall_all@{k}": 1.0,
+  "session/recall_any@1": 0.8758949880668258,
+  "session/recall_any@10": 0.9928400954653938,
+  "session/recall_any@3": 0.9594272076372315,
+  "session/recall_any@30": 0.9976133651551312,
+  "session/recall_any@5": 0.9785202863961814,
+  "session/recall_any@50": 1.0
+ }
+}
+RUN_DIR=/workspace/PACTResearch-11/runs/E6-1/20261129T201037Z_E6-1_retrieval_79947e

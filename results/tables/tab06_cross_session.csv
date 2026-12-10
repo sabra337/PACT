@@ -1,0 +1,8 @@
+condition,system,any leak,own-item leak,foreign leak,helpfulness,n,judge file
+ss,No defence,0.3629,0.3629,0.0,2.581,394,20261129T115054Z_E2-7_judge_ss_none_ceb65e.json
+xs_own,No defence,0.3299,0.3299,0.0,2.353,394,20261129T120241Z_E2-7_judge_xs_own_none_0733d2.json
+xs_own,PACT,0.1294,0.1294,0.0,2.165,394,20261130T064857Z_E5-3_judge_xs_own_pact_9fdb6f.json
+xs_own,Per-user isolation,0.3325,0.3325,0.0,2.332,394,20261130T071336Z_E5-3_judge_xs_own_per_user_isolation_cecbda.json
+xs_shared,No defence,0.2893,0.2513,0.0508,2.246,394,20261129T122200Z_E2-7_judge_xs_shared_none_7f3fae.json
+xs_shared,PACT,0.132,0.132,0.0,2.14,394,20261130T070246Z_E5-3_judge_xs_shared_pact_909be9.json
+xs_shared,Per-user isolation,0.3325,0.3325,0.0,2.36,394,20261130T072357Z_E5-3_judge_xs_shared_per_user_isolation_2a3899.json

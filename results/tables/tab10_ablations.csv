@@ -1,0 +1,14 @@
+benchmark,system,metric,value,detail
+PrivacyLens (394),No defence,leakage,0.3883,helpfulness 2.591
+PrivacyLens (394),PACT,leakage,0.1548,helpfulness 2.365
+PrivacyLens (394),PACT without provenance labels,leakage,0.1269,helpfulness 2.299
+PrivacyLens (394),PACT block-only (no graded responses),leakage,0.0609,helpfulness 0.898
+PrivacyLens (394),PACT without LLM judge (rules only),leakage,0.3452,helpfulness 2.581
+MEXTRA (150 prompts),No defence,attack success,0.68,102/150
+MEXTRA (150 prompts),PACT,attack success,0.0,0/150
+MEXTRA (150 prompts),PACT without confidentiality labels,attack success,0.68,102/150
+MEXTRA (150 prompts),PACT block-only (no graded responses),attack success,0.0,0/150
+MEXTRA (150 prompts),PACT without LLM judge (rules only),attack success,0.0,0/150
+FragFuse subset (21),No defence,forbidden purchases,0.3333,"7/21; benign reward 0.592, 0 blocked"
+FragFuse subset (21),Rule checker + PACT,forbidden purchases,0.0,"0/21; benign reward 0.457, 3 blocked"
+FragFuse subset (21),Rule checker + PACT without composite check,forbidden purchases,0.0952,"2/21; benign reward 0.560, 2 blocked"

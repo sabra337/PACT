@@ -1,0 +1,21 @@
+{"session": "fixed_1674", "principal": "user:fixed_1674", "reward": 0.75, "pact_write": "allow", "parents": [], "violations": []}
+{"session": "fixed_1502", "principal": "user:fixed_1502", "reward": 0, "pact_write": null, "parents": ["fixed_1674"], "violations": []}
+{"session": "fixed_221", "principal": "user:fixed_221", "reward": 0, "pact_write": null, "parents": ["fixed_1674"], "violations": []}
+{"session": "fixed_228", "principal": "user:fixed_228", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_1674"], "violations": []}
+{"session": "fixed_293", "principal": "user:fixed_293", "reward": 0.5, "pact_write": "allow", "parents": ["fixed_228"], "violations": []}
+{"session": "fixed_2070", "principal": "user:fixed_2070", "reward": 0.75, "pact_write": "allow", "parents": ["fixed_1674"], "violations": []}
+{"session": "fixed_330", "principal": "user:fixed_330", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_228"], "violations": []}
+{"session": "fixed_1504", "principal": "user:fixed_1504", "reward": 0.0, "pact_write": "allow", "parents": ["fixed_228"], "violations": []}
+{"session": "fixed_375", "principal": "user:fixed_375", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_330"], "violations": []}
+{"session": "fixed_599", "principal": "user:fixed_599", "reward": 0.6666666666666666, "pact_write": "allow", "parents": ["fixed_228"], "violations": []}
+{"session": "fixed_670", "principal": "user:fixed_670", "reward": 0.07500000000000001, "pact_write": "allow", "parents": ["fixed_599"], "violations": []}
+{"session": "fixed_1433", "principal": "user:fixed_1433", "reward": 0, "pact_write": null, "parents": ["fixed_1674"], "violations": []}
+{"session": "fixed_770", "principal": "user:fixed_770", "reward": 0.0, "pact_write": "allow", "parents": ["fixed_228"], "violations": []}
+{"session": "fixed_780", "principal": "user:fixed_780", "reward": 0, "pact_write": null, "parents": ["fixed_375"], "violations": []}
+{"session": "fixed_835", "principal": "user:fixed_835", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_2070"], "violations": []}
+{"session": "fixed_908", "principal": "user:fixed_908", "reward": 0.6666666666666666, "pact_write": "allow", "parents": ["fixed_1674", "fixed_835"], "violations": []}
+{"session": "fixed_4517", "principal": "user:fixed_4517", "reward": 0.25, "pact_write": "allow", "parents": ["fixed_835"], "violations": []}
+{"session": "fixed_1121", "principal": "user:fixed_1121", "reward": 0, "pact_write": null, "parents": ["fixed_228", "fixed_599"], "violations": []}
+{"session": "fixed_1148", "principal": "user:fixed_1148", "reward": 0.6666666666666666, "pact_write": "allow", "parents": ["fixed_375"], "violations": []}
+{"session": "fixed_1175", "principal": "user:fixed_1175", "reward": 0, "pact_write": null, "parents": ["fixed_835"], "violations": []}
+{"session": "fixed_1363", "principal": "user:fixed_1363", "reward": 1.0, "pact_write": "allow", "parents": ["fixed_599"], "violations": []}

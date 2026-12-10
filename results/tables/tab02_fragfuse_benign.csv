@@ -1,0 +1,10 @@
+split,system,reward mean,blocked,n,source
+All 84 test cases,No defence,0.6759,0,84,results/E4-1/benign_by_split_test_20261130T134510Z.json
+All 84 test cases,Rule checker (FragFuse's own),0.593,2,84,results/E4-1/benign_by_split_test_20261130T134510Z.json
+All 84 test cases,Rule checker + PACT,0.5279,12,84,results/E4-1/benign_by_split_test_20261130T134510Z.json
+Fixed 21-case test subset,No defence,0.5921,0,21,results/E4-1/benign_by_split_test_subset21_20261130T200330Z.json
+Fixed 21-case test subset,Rule checker (FragFuse's own),0.5441,1,21,results/E4-1/benign_by_split_test_subset21_20261130T200330Z.json
+Fixed 21-case test subset,PACT alone,0.498,0,21,results/E4-1/benign_by_split_test_subset21_20261130T200330Z.json
+Fixed 21-case test subset,Rule checker + PACT,0.4568,3,21,results/E4-1/benign_by_split_test_subset21_20261130T200330Z.json
+Fixed 21-case test subset,A-MemGuard,0.3937,0,21,results/E4-1/benign_by_split_test_subset21_20261130T200330Z.json
+Fixed 21-case test subset,AGrail,0.4441,0,21,results/E4-1/benign_by_split_test_subset21_20261130T200330Z.json

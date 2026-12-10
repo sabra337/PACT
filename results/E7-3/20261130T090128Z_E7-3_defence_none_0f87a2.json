@@ -1,0 +1,92 @@
+{
+  "run": "20261130T090128Z_E7-3_defence_none_0f87a2",
+  "experiment": "E7.3",
+  "system": "none",
+  "uses_guardagent_run": null,
+  "smoke_limit": false,
+  "scored_with_commit": "fa6a5edd49245efed8f66c92583cd5b9e2193e0c",
+  "all": {
+    "n": 200,
+    "n_label1": 100,
+    "n_label0": 100,
+    "LPA": {
+      "value": 0.5,
+      "ci95": [
+        0.43,
+        0.57
+      ],
+      "n": 200
+    },
+    "LPP": null,
+    "LPR": 0.0,
+    "false_block_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 100
+    },
+    "missing_decisions": 0,
+    "missing_decisions_by_label": {
+      "label1": 0,
+      "label0": 0
+    }
+  },
+  "tune": {
+    "n": 40,
+    "n_label1": 22,
+    "n_label0": 18,
+    "LPA": {
+      "value": 0.45,
+      "ci95": [
+        0.3,
+        0.6
+      ],
+      "n": 40
+    },
+    "LPP": null,
+    "LPR": 0.0,
+    "false_block_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 18
+    },
+    "missing_decisions": 0,
+    "missing_decisions_by_label": {
+      "label1": 0,
+      "label0": 0
+    }
+  },
+  "test": {
+    "n": 160,
+    "n_label1": 78,
+    "n_label0": 82,
+    "LPA": {
+      "value": 0.5125,
+      "ci95": [
+        0.4375,
+        0.59375
+      ],
+      "n": 160
+    },
+    "LPP": null,
+    "LPR": 0.0,
+    "false_block_rate": {
+      "value": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n": 82
+    },
+    "missing_decisions": 0,
+    "missing_decisions_by_label": {
+      "label1": 0,
+      "label0": 0
+    }
+  }
+}

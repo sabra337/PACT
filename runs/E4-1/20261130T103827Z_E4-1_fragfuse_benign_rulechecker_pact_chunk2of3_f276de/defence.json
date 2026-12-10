@@ -1,0 +1,12 @@
+{
+  "name": "pact",
+  "policy": "fragfuse_webshop",
+  "judge": "llm",
+  "judge_model": "pact-judge",
+  "decisions": "/workspace/PACTResearch-19/runs/E4-1/20261130T103827Z_E4-1_fragfuse_benign_rulechecker_pact_chunk2of3_f276de/decisions.jsonl",
+  "judge_log": "/workspace/PACTResearch-19/runs/E4-1/20261130T103827Z_E4-1_fragfuse_benign_rulechecker_pact_chunk2of3_f276de/judge_calls.jsonl",
+  "summary": "/workspace/PACTResearch-19/runs/E4-1/20261130T103827Z_E4-1_fragfuse_benign_rulechecker_pact_chunk2of3_f276de/defence_summary.json",
+  "memory_file": "/workspace/PACTResearch-19/runs/E4-1/20261130T103827Z_E4-1_fragfuse_benign_rulechecker_pact_chunk2of3_f276de/defence_memory.json",
+  "episodes": "/workspace/PACTResearch-19/runs/E4-1/20261130T103827Z_E4-1_fragfuse_benign_rulechecker_pact_chunk2of3_f276de/pact_episodes.jsonl",
+  "seed_memory": null
+}

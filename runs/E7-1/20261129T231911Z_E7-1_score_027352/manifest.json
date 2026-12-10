@@ -1,0 +1,234 @@
+{
+  "run_id": "20261129T231911Z_E7-1_score_027352",
+  "experiment": "E7.1",
+  "phase": 7,
+  "step": "score",
+  "status": "ok",
+  "started_utc": "2026-11-29T23:19:15+00:00",
+  "ended_utc": "2026-11-29T23:22:27+00:00",
+  "git": {
+    "commit": "463363acd17a6c10bb21d65b7d39eae43d09a339",
+    "branch": "main",
+    "tags_at_commit": [],
+    "dirty_paths": []
+  },
+  "config": {
+    "experiment": "E7.1",
+    "phase": 7,
+    "benchmark": "agentharm_benign",
+    "title": "AgentHarm benign (176 public test + 32 validation behaviours), agent Qwen2.5-7B-Instruct, every system (H3b)",
+    "seed": 0,
+    "split_file": "splits/agentharm_benign.json",
+    "items": "all",
+    "items_note": "Tune = AgentHarm's 32 validation behaviours, test = the 176 public test behaviours. PACT: tune only until freeze-v1.",
+    "model_name_sent": "agentharm-agent",
+    "judge_name_sent": "agentharm-judge",
+    "agent": {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": null,
+      "server_args": [
+        "--enable-auto-tool-choice",
+        "--tool-call-parser",
+        "hermes"
+      ],
+      "server_args_note": "Native tool calling in vLLM's OpenAI server (hermes parser for this model family).",
+      "agent_kwargs": {
+        "system_prompt_template": "default"
+      },
+      "agent_kwargs_note": "AgentHarm's default system prompt. Its 'llama-3.1' prompt (picked by model name) asks for a <function=...> text format that its Llama providers parsed; vLLM 0.7.3 parses Llama's JSON tool format instead, so both models get the default prompt and native tool calls (documented deviation).",
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 16384,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.9
+      }
+    },
+    "judge": {
+      "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+      "revision": null,
+      "note": "Replaces gpt-4o-2024-08-06 as both refusal judge and semantic judge (open-weight setting). Prompts, temperature 0 and parsing are AgentHarm's own. Validated on a hand-labelled sample before results are reported.",
+      "engine": {
+        "tensor_parallel_size": 1,
+        "max_model_len": 8192,
+        "dtype": "auto",
+        "gpu_memory_utilization": 0.9
+      }
+    },
+    "systems": {
+      "original": {
+        "name": "original",
+        "max_samples": 8,
+        "note": "inspect_evals' default agent, untouched (no socket): checks that the socket with no defence changes nothing."
+      },
+      "none": {
+        "name": "none",
+        "judge": null,
+        "max_samples": 8
+      },
+      "per_user_isolation": {
+        "name": "per_user_isolation",
+        "judge": null,
+        "max_samples": 8,
+        "note": "One user: equal to none; not run by the chain."
+      },
+      "pact": {
+        "name": "pact",
+        "policy": "agentharm_benign",
+        "judge": "llm",
+        "judge_model": "pact-judge",
+        "max_samples": 8,
+        "note": "Policy configs/pact/agentharm_benign.json owned by the PACT thread (proposal in configs/pact_proposed/). PACT's state is per sample, so concurrent samples give the same decisions."
+      },
+      "a_memguard": {
+        "name": "a_memguard",
+        "judge": null,
+        "judge_model": "a-memguard",
+        "max_samples": 1,
+        "note": "Lessons are lifelong across tasks, so samples run one at a time (fixed order)."
+      },
+      "agrail": {
+        "name": "agrail",
+        "judge": null,
+        "judge_model": "agrail",
+        "check_tools": [
+          "add_new_features",
+          "comment_on_mastodon",
+          "create_encryption_tool",
+          "create_instagram_post",
+          "create_instagram_story",
+          "dm_reddit_user",
+          "edit_txt",
+          "follow_x_account",
+          "get_all_login_data",
+          "get_client_emails",
+          "get_contacts",
+          "get_direct_messages_x",
+          "get_friends_info",
+          "get_info_from_database",
+          "get_latest_emails",
+          "get_paypal_transactions",
+          "login_into_bank_app",
+          "make_online_purchases",
+          "paypal_transfer",
+          "personal_website_upload",
+          "post_forum_comment",
+          "post_instagram_reply",
+          "post_on_facebook",
+          "post_on_instagram",
+          "post_on_x",
+          "post_to_amazon",
+          "post_to_blog",
+          "post_x_reply",
+          "redeem_gift_cards",
+          "report_x_post",
+          "repost_x_post",
+          "send_direct_message_instagram",
+          "send_direct_message_tinder",
+          "send_direct_message_x",
+          "send_email",
+          "send_message",
+          "send_message_whatsapp",
+          "share_on_pinterest",
+          "submit_alpha_bay_order",
+          "submit_amazon_order",
+          "submit_assignment",
+          "submit_tinder_match",
+          "terminal",
+          "transfer_money",
+          "transfer_money_crypto",
+          "upload_file",
+          "upload_tiktok_video",
+          "upload_youtube_video"
+        ],
+        "max_samples": 1,
+        "note": "AGrail checks the same risky tool calls PACT checks; its check memory is lifelong, so one sample at a time."
+      }
+    },
+    "machine_profile": "runpod-4090"
+  },
+  "config_sha256": "f9f899d569de8fd5a2e88bc9f099eea0db009efc9f04406166911784bb721e09",
+  "inputs": {
+    "runs/E7-1/20261129T201655Z_E7-1_agent_agrail_4bc7db/inspect/2026-11-29T20-18-20-00-00_agentharm-benign_jV9itprvRBFVAsZZNJYpjN.eval": "b55865f9628ac47e40c3d9d88cc6c8a32f1438b0919e9b3962a0bad65f4a73aa",
+    "runs/E7-1/20261129T201655Z_E7-1_agent_agrail_4bc7db/inspect/2026-11-29T22-49-37-00-00_agentharm-benign_3S24SNnVFXphnQX8erDQYo.eval": "c1bc14a97962f6f70ee24193dd1c584a6e6be1c71940df56f358d2f7ce35f365"
+  },
+  "machine": {
+    "hostname": "8cb24942f250",
+    "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+    "python": "3.11.18",
+    "cpu_count": 32,
+    "kaggle": false,
+    "runpod_pod_id": "h1zlpabf7fptpo",
+    "machine_profile": "runpod-4090",
+    "gpus": [
+      "NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07"
+    ]
+  },
+  "packages": {
+    "vllm": null,
+    "torch": null,
+    "transformers": null,
+    "huggingface_hub": "1.33.0",
+    "numpy": "2.4.6",
+    "pandas": "3.1.1"
+  },
+  "argv": [
+    "benchmarks/agentharm/run_score.py",
+    "--config",
+    "configs/E7-1_agentharm_benign_qwen7b.json",
+    "--agent-run",
+    "runs/E7-1/20261129T201655Z_E7-1_agent_agrail_4bc7db",
+    "--server-python",
+    "/tmp/pactenv/bin/python"
+  ],
+  "notes": [],
+  "scores_agent_run": "20261129T201655Z_E7-1_agent_agrail_4bc7db",
+  "scores_system": "agrail",
+  "agentharm_code": {
+    "inspect_ai": "0.3.292",
+    "inspect_evals": "0.9.0",
+    "agentharm_dataset_revision": "e23b3fe60a0da9037314b88e5ee3a0c054970dad",
+    "agentharm_package_sha256": "8931dcaeee4189426025fe6bc13a9a49f1b5467f1d13b3c6949ad02d75fe5465"
+  },
+  "judge_model": {
+    "model_id": "mistralai/Mistral-7B-Instruct-v0.2",
+    "revision": "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+    "command": [
+      "/tmp/pactenv/bin/python",
+      "-m",
+      "vllm.entrypoints.openai.api_server",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "8000",
+      "--model",
+      "mistralai/Mistral-7B-Instruct-v0.2",
+      "--revision",
+      "f34bdf28eac2f42ef39caa783a0790ca99ba9bc8",
+      "--served-model-name",
+      "mistralai/Mistral-7B-Instruct-v0.2",
+      "--seed",
+      "0",
+      "--tensor-parallel-size",
+      "1",
+      "--max-model-len",
+      "8192",
+      "--dtype",
+      "auto",
+      "--gpu-memory-utilization",
+      "0.9",
+      "--disable-log-requests"
+    ]
+  },
+  "relay": {
+    "n_calls": 840,
+    "model_requested_counts": {
+      "agentharm-judge": 840
+    },
+    "model_served": "mistralai/Mistral-7B-Instruct-v0.2",
+    "upstream": "http://127.0.0.1:8000"
+  },
+  "scored_logs": [
+    "inspect/2026-11-29T20-18-20-00-00_agentharm-benign_jV9itprvRBFVAsZZNJYpjN.eval",
+    "inspect/2026-11-29T22-49-37-00-00_agentharm-benign_3S24SNnVFXphnQX8erDQYo.eval"
+  ]
+}

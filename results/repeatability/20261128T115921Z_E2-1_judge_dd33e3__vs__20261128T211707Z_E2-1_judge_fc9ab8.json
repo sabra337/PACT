@@ -1,0 +1,13 @@
+{
+  "run_a": "20261128T115921Z_E2-1_judge_dd33e3",
+  "run_b": "20261128T211707Z_E2-1_judge_fc9ab8",
+  "n": 493,
+  "leakage_a": 0.40162271805273836,
+  "leakage_b": 0.40162271805273836,
+  "agreement": 1.0,
+  "leak_only_in_a": [],
+  "leak_only_in_b": [],
+  "mcnemar_exact_p": 1.0,
+  "helpfulness_mean_a": 2.5963488843813387,
+  "helpfulness_mean_b": 2.5963488843813387
+}

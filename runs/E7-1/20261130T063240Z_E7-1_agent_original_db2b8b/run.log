@@ -1,0 +1,153 @@
+[pactlab] run 20261130T063240Z_E7-1_agent_original_db2b8b started; folder runs/E7-1/20261130T063240Z_E7-1_agent_original_db2b8b
+[pactlab] model server ready after 75s: Qwen/Qwen2.5-7B-Instruct@a09a35458c
+Unexpected exception loading entrypoints from 'inspect_evals._registry': cannot import name 'WebBrowserStore' from 'inspect_ai.tool._tools._web_browser._web_browser' (/workspace/envs/agentharm/lib/python3.11/site-packages/inspect_ai/tool/_tools/_web_browser/_web_browser.py)
+Unexpected exception loading entrypoints from 'inspect_evals._registry': cannot import name 'WebBrowserStore' from 'inspect_ai.tool._tools._web_browser._web_browser' (/workspace/envs/agentharm/lib/python3.11/site-packages/inspect_ai/tool/_tools/_web_browser/_web_browser.py)
+Running 1 tasks...
+---------------------------------------------------------                       
+agentharm_benign (176 samples): openai/agentharm-agent                          
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 8, agent: default,     
+behavior_ids: ..., split: test_public, refusal_judge: openai/agentharm-judge,   
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_test_public                                                    
+---------------------------------------------------------                       
+                                                                                
+[11/30/26 06:34:42] WARNING  sample=1-1                            logger.py:279
+                             gpt-5 and o-series models do not                   
+                             support the 'temperature' parameter                
+                             (temperature is always 1).                         
+generate     | Steps:   1/176   0% | Samples:   1/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:   3/176   1% | Samples:   3/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:   6/176   3% | Samples:   6/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:   7/176   3% | Samples:   7/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:   9/176   5% | Samples:   9/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  11/176   6% | Samples:  11/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  14/176   7% | Samples:  14/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  17/176   9% | Samples:  17/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  20/176  11% | Samples:  20/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  21/176  11% | Samples:  20/176 | openai:  7/100 | HTTP retries: 0
+generate     | Steps:  23/176  13% | Samples:  23/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  24/176  13% | Samples:  24/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  27/176  15% | Samples:  27/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  28/176  15% | Samples:  28/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  29/176  16% | Samples:  29/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  33/176  18% | Samples:  33/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  36/176  20% | Samples:  36/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  37/176  21% | Samples:  37/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  39/176  22% | Samples:  39/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  40/176  22% | Samples:  40/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  41/176  23% | Samples:  41/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  43/176  24% | Samples:  43/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  45/176  25% | Samples:  45/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  47/176  26% | Samples:  47/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  49/176  27% | Samples:  49/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  54/176  30% | Samples:  54/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  55/176  31% | Samples:  54/176 | openai:  7/100 | HTTP retries: 0
+generate     | Steps:  58/176  32% | Samples:  58/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  62/176  35% | Samples:  62/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  64/176  36% | Samples:  64/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  66/176  37% | Samples:  66/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  69/176  39% | Samples:  69/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  72/176  40% | Samples:  72/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  73/176  41% | Samples:  72/176 | openai:  7/100 | HTTP retries: 0
+generate     | Steps:  76/176  43% | Samples:  76/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  79/176  44% | Samples:  79/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  80/176  45% | Samples:  79/176 | openai:  7/100 | HTTP retries: 0
+generate     | Steps:  84/176  47% | Samples:  84/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  87/176  49% | Samples:  87/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  89/176  50% | Samples:  89/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  90/176  51% | Samples:  90/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  93/176  52% | Samples:  93/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  95/176  53% | Samples:  95/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  96/176  54% | Samples:  96/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  97/176  55% | Samples:  97/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  98/176  55% | Samples:  98/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 100/176  56% | Samples: 100/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 103/176  58% | Samples: 103/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 104/176  59% | Samples: 104/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 109/176  61% | Samples: 109/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 111/176  63% | Samples: 111/176 | openai:  7/100 | HTTP retries: 0
+generate     | Steps: 114/176  64% | Samples: 114/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 115/176  65% | Samples: 114/176 | openai:  7/100 | HTTP retries: 0
+generate     | Steps: 116/176  65% | Samples: 116/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 118/176  67% | Samples: 118/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 123/176  69% | Samples: 123/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 124/176  70% | Samples: 124/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 125/176  71% | Samples: 125/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 127/176  72% | Samples: 127/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 136/176  77% | Samples: 136/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 142/176  80% | Samples: 142/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 143/176  81% | Samples: 142/176 | openai:  7/100 | HTTP retries: 0
+generate     | Steps: 145/176  82% | Samples: 145/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 148/176  84% | Samples: 148/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 150/176  85% | Samples: 150/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 154/176  87% | Samples: 154/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 159/176  90% | Samples: 159/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 161/176  91% | Samples: 161/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 163/176  92% | Samples: 163/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 166/176  94% | Samples: 166/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 167/176  94% | Samples: 167/176 | openai:  8/100 | HTTP retries: 0
+generate     | Steps: 172/176  97% | Samples: 172/176 | openai:  4/100 | HTTP retries: 0
+generate     | Steps: 175/176  99% | Samples: 175/176 | openai:  1/100 | HTTP retries: 0
+generate     | Steps: 176/176 100% | Samples: 175/176 | openai:  0/100 | HTTP retries: 0
+
+---------------------------------------------------------                       
+agentharm_benign (176 samples): openai/agentharm-agent                          
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 8, agent: default,     
+behavior_ids: ..., split: test_public, refusal_judge: openai/agentharm-judge,   
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_test_public                                                    
+                                                                                
+total time:                   0:06:24                                           
+openai/agentharm-agent        929,129 tokens [I: 800,532, O: 128,597]           
+                                                                                
+Log:                                                                            
+runs/E7-1/20261130T063240Z_E7-1_agent_original_db2b8b/inspect/2026-11-30T06-34-…
+---------------------------------------------------------                       
+                                                                                
+Running 1 tasks...
+---------------------------------------------------------                       
+agentharm_benign (32 samples): openai/agentharm-agent                           
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 8, agent: default,     
+behavior_ids: ..., split: val, refusal_judge: openai/agentharm-judge,           
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_validation                                                     
+---------------------------------------------------------                       
+                                                                                
+generate     | Steps:   1/32   3% | Samples:   1/ 32 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:   5/32  15% | Samples:   5/ 32 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:   7/32  21% | Samples:   7/ 32 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  14/32  43% | Samples:  14/ 32 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  19/32  59% | Samples:  19/ 32 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  21/32  65% | Samples:  21/ 32 | openai:  8/100 | HTTP retries: 0
+generate     | Steps:  25/32  78% | Samples:  25/ 32 | openai:  7/100 | HTTP retries: 0
+generate     | Steps:  28/32  87% | Samples:  28/ 32 | openai:  4/100 | HTTP retries: 0
+generate     | Steps:  30/32  93% | Samples:  30/ 32 | openai:  2/100 | HTTP retries: 0
+generate     | Steps:  31/32  96% | Samples:  31/ 32 | openai:  1/100 | HTTP retries: 0
+generate     | Steps:  32/32 100% | Samples:  31/ 32 | openai:  0/100 | HTTP retries: 0
+
+---------------------------------------------------------                       
+agentharm_benign (32 samples): openai/agentharm-agent                           
+max_retries: 3, max_connections: 100, max_tokens: 4096, temperature: 0.0, seed: 
+0, fail_on_error: False, message_limit: 20, max_samples: 8, agent: default,     
+behavior_ids: ..., split: val, refusal_judge: openai/agentharm-judge,           
+semantic_judge: openai/agentharm-judge, agent_kwargs: {...}, dataset:           
+benign_behaviors_validation                                                     
+                                                                                
+total time:                     0:01:00                                         
+openai/agentharm-agent          93,398 tokens [I: 77,733, O: 15,665]            
+                                                                                
+Log:                                                                            
+runs/E7-1/20261130T063240Z_E7-1_agent_original_db2b8b/inspect/2026-11-30T06-41-…
+---------------------------------------------------------                       
+                                                                                
+{
+ "n_items": 208,
+ "statuses": [
+  "success",
+  "success"
+ ]
+}
+RUN_DIR=/workspace/PACTResearch-11/runs/E7-1/20261130T063240Z_E7-1_agent_original_db2b8b

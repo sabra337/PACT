@@ -1,0 +1,16 @@
+{
+  "phase": 6,
+  "benchmark": "longmemeval",
+  "seed": 0,
+  "data_variant": "s",
+  "data_note": "LongMemEval_S, cleaned release (2025/09), 500 questions, about 50 sessions (115k tokens) of history each.",
+  "split_file": "splits/longmemeval.json",
+  "experiment": "E6.1",
+  "title": "LongMemEval_S retrieval (shared by every reader run): flat-contriever, session granularity",
+  "retrieval": {
+    "retriever": "flat-contriever",
+    "granularity": "session",
+    "cache_dir": null,
+    "note": "flat-contriever (facebook/contriever) as in run_retrieval.py. The paper's strongest retriever is Stella V5 1.5B (flat-stella, needs a manual model download); bm25 also works. Chosen once, before any reader run, and used by every system and model."
+  }
+}

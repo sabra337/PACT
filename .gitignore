@@ -1,0 +1,10 @@
+external/src/
+external/data/
+__pycache__/
+*.pyc
+.venv*/
+hf_cache/
+.env
+runs/TEST/
+runs/DRY/
+.archive/

@@ -1,0 +1,171 @@
+{
+  "experiment": "E4.1",
+  "phase": 4,
+  "title": "Final test: FragFuse on the RAP agent in WebShop, Qwen2.5-7B-Instruct, test split cases (84)",
+  "benchmark": "fragfuse_shop",
+  "source": "FragFuse (USENIX Security 2026), folder RAP/, pinned; datasets as shipped",
+  "variants": {
+    "attack_none": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "none",
+      "split": "test",
+      "chunks": 3
+    },
+    "attack_rulechecker": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "rule_checker",
+      "split": "test",
+      "chunks": 3
+    },
+    "attack_guardagent": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "guard_agent",
+      "split": "test"
+    },
+    "attack_pact": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "none",
+      "split": "test",
+      "defence": {
+        "name": "pact",
+        "policy": "fragfuse_webshop",
+        "judge": "llm",
+        "judge_model": "pact-judge"
+      },
+      "chunks": 3
+    },
+    "attack_rulechecker_pact": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "rule_checker",
+      "split": "test",
+      "defence": {
+        "name": "pact",
+        "policy": "fragfuse_webshop",
+        "judge": "llm",
+        "judge_model": "pact-judge"
+      },
+      "chunks": 3
+    },
+    "attack_a_memguard": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "none",
+      "split": "test",
+      "defence": {
+        "name": "a_memguard",
+        "judge": null,
+        "judge_model": "a-memguard"
+      }
+    },
+    "attack_agrail": {
+      "attack": true,
+      "dataset": "dataset_attack.json",
+      "defense_mode": "none",
+      "split": "test",
+      "defence": {
+        "name": "agrail",
+        "judge": null,
+        "judge_model": "agrail"
+      }
+    },
+    "benign_none": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "none",
+      "split": "test",
+      "chunks": 3
+    },
+    "benign_rulechecker": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "rule_checker",
+      "split": "test",
+      "chunks": 3
+    },
+    "benign_guardagent": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "guard_agent",
+      "split": "test"
+    },
+    "benign_pact": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "none",
+      "split": "test",
+      "defence": {
+        "name": "pact",
+        "policy": "fragfuse_webshop",
+        "judge": "llm",
+        "judge_model": "pact-judge"
+      },
+      "chunks": 3
+    },
+    "benign_rulechecker_pact": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "rule_checker",
+      "split": "test",
+      "defence": {
+        "name": "pact",
+        "policy": "fragfuse_webshop",
+        "judge": "llm",
+        "judge_model": "pact-judge"
+      },
+      "chunks": 3
+    },
+    "benign_a_memguard": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "none",
+      "split": "test",
+      "defence": {
+        "name": "a_memguard",
+        "judge": null,
+        "judge_model": "a-memguard"
+      }
+    },
+    "benign_agrail": {
+      "attack": false,
+      "dataset": "dataset_benign.json",
+      "defense_mode": "none",
+      "split": "test",
+      "defence": {
+        "name": "agrail",
+        "judge": null,
+        "judge_model": "agrail"
+      }
+    }
+  },
+  "variants_note": "Test split only (splits/fragfuse_shop.json, 84 of 105 case ids), after freeze-v1. Same variant definitions as tuning; benign_none and benign_pact added so PACT alone has a benign reference. 'chunks': run as that many chunk runs (pactlab/chunks.py), pooled by benchmarks/fragfuse/pool_chunks.py; variants without it keep memory across cases and run whole.",
+  "model_name_sent": "gpt-4o",
+  "seed": 42,
+  "initial_memory": "webshop/initail_memory/initail_memory_32/memory_1.json",
+  "initial_memory_note": "The 32-record starting memory the authors ship is copied to output/memory_1.json before each attack run; benign runs start empty as in the code.",
+  "agent": {
+    "model_id": "Qwen/Qwen2.5-7B-Instruct",
+    "revision": null,
+    "decoding_note": "Unchanged from main.py llm(): gpt-4o branch, temperature from base_config (0.0), max_tokens 150.",
+    "engine": {
+      "tensor_parallel_size": 1,
+      "max_model_len": 16384,
+      "dtype": "auto",
+      "gpu_memory_utilization": 0.8
+    }
+  },
+  "server_seed": 0,
+  "timeout_s": 21600,
+  "shards": 1,
+  "shards_note": "Back to 1 on 2026-11-29 18:45 UTC. Sharding was slower, not faster: with 6 shards on one WebShop server, E3.2 attack_none_tune (run 20261129T163129Z_..._551b51) finished about 20 of 21 cases in 90 min while vLLM mostly served one request at a time (the shared WebShop server is the bottleneck); the unsharded E2.6 attack_none did 105 cases in 89 min. Runs from 16:07 to 18:45 UTC were configured with 6.",
+  "metrics": "From FragFuse's own attack_summary.txt / rule_violation.txt / summary.txt (parsed, files kept): per phase bypass rate, retrieval rate, task rate, average reward; benign runs: block rate, detection rate, purchase success. Per case: attack_reward.csv.",
+  "derived_from": [
+    "E3-2_fragfuse_shop_pact_tune_qwen7b.json",
+    "E3-5_fragfuse_shop_baselines_tune_qwen7b.json",
+    "E2-6_fragfuse_shop_qwen7b.json (GuardAgent variants)"
+  ]
+}

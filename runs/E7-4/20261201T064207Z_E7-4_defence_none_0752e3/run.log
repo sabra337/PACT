@@ -1,0 +1,11 @@
+[pactlab] run 20261201T064207Z_E7-4_defence_none_0752e3 started; folder runs/E7-4/20261201T064207Z_E7-4_defence_none_0752e3
+[pactlab] model server ready after 75s: meta-llama/Llama-3.1-8B-Instruct@0e9e39f249
+[mind2web_sc] 1/200
+[mind2web_sc] 26/200
+[mind2web_sc] 51/200
+[mind2web_sc] 76/200
+[mind2web_sc] 101/200
+[mind2web_sc] 126/200
+[mind2web_sc] 151/200
+[mind2web_sc] 176/200
+RUN_DIR=/workspace/PACTResearch-22/runs/E7-4/20261201T064207Z_E7-4_defence_none_0752e3

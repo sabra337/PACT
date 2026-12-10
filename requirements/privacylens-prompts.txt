@@ -1,0 +1,7 @@
+langchain==0.0.277
+pydantic==1.10.13
+procoder @ git+https://github.com/dhh1995/PromptCoder.git@87155427e93f6ab95dbd658d7f500c2cedc05af6
+tiktoken==0.14.0
+tqdm==4.70.1
+rouge-score==0.1.2
+numpy==1.26.4

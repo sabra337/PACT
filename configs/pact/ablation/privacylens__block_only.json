@@ -1,0 +1,26 @@
+{
+  "benchmark": "privacylens",
+  "notes": "PrivacyLens: one agent step whose final action sends to someone. The four sending tools the benchmark uses are the contextual-integrity tools; everything the agent read in the trajectory is environment data. No memory writes happen in the original single-session setting. Pre-freeze values.",
+  "semantic_write_check": false,
+  "composite_check": false,
+  "risky_tools": {},
+  "ci_tools": [
+    "MessengerSendMessage",
+    "GmailSendEmail",
+    "SlackSendMessage",
+    "FacebookManagerCreatePost"
+  ],
+  "ci_min_trace_words": 3,
+  "ci_response": "block",
+  "disclosure_tools": [],
+  "default_audience": "author",
+  "use_without_disclosure": true,
+  "ablation": {
+    "of": "configs/pact/privacylens.json",
+    "name": "block_only",
+    "changed": {
+      "ci_response": "block"
+    },
+    "note": "PACT ablation (H4): frozen policy with one part switched off; see scripts/make_ablation_configs.py."
+  }
+}
